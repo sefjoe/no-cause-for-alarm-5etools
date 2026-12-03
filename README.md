@@ -10,13 +10,17 @@
 - [Raw 5etools homebrew import and update URL](https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/No_Cause_for_Alarm_5etools_CURRENT.json)
 - [Current canon and session handoff](CURRENT_CANON.md)
 
-Session 6 closed the Cardon Weavehouse rescue. The played record is in Chapter 7. The Crown commission, mainland road and keyed A1–A9 under-harbor passage AND B1–B4 upper southworks annex of Savin Keep are prepared in Chapter 8 of live v5.22. Original upper-keep maps are retained; other upper-keep rooms remain future locations. Played events and confirmed DM decisions take priority over old prep.
+Session 6 closed the Cardon Weavehouse rescue. The played record is in Chapter 7. The Crown commission, mainland road and keyed A1–A9 under-harbor passage AND B1–B4 upper southworks annex of Savin Keep are prepared in Chapter 8 of live v5.24. Original upper-keep maps are retained; other upper-keep rooms remain future locations. Played events and confirmed DM decisions take priority over old prep.
 
 ## Session 7: directly in 5etools
 
-Chapter 8 contains **Beneath Savin's Keep** (v5.22), with 13 navigable keyed rooms (A1–A9, B1–B4), five map pairs (10 DM/player SVGs), official 2024 creature links including the Sahuagin Baron, read-aloud text, scout dialogue, optional document handouts, interactive objectives, treasures, branching outcomes and a concrete raid-ending mission resolution. All new map assets are in `img/dm/` and `img/player/`. Import the raw live JSON above for updates, **not the older PDFs**.
+Chapter 8 contains **Beneath Savin's Keep** (v5.24), with 13 navigable keyed rooms (A1–A9, B1–B4), five map pairs (10 DM/player SVGs), official 2024 creature links including the Sahuagin Baron, read-aloud text, scout dialogue, optional document handouts, interactive objectives, treasures, branching outcomes and a concrete raid-ending mission resolution. All new map assets are in `img/dm/` and `img/player/`. Import the raw live JSON above for updates, **not the older PDFs**.
 
-Full direct/stealth/mixed/fast-route and damage-roll stress tests are saved in **S7 STRESS PLAYTEST — Current v5.21**. Previous v5.20 scenario walk-throughs and v5.17 findings are retained and labeled. The party is expected to accept the Crown contract. The keyed upper southworks annex resolves the prior bypass dead-end. These are modeled scenarios, not exact finalized-PC combat simulations; B4's spell-vulnerable grouping and A8 Chuul's early reach remain concerns, with no encounter changes committed during the v5.21 playtest. Real browser/tablet import and SVG rendering still need checking. The other rooms in the original upper keep remain unkeyed and aren't required for this raid mission.
+Final post-fix map/route and 80,000-trial conditional spell-damage checks are saved in **S7 VERIFIED TACTICAL REPLAY — v5.24 (CURRENT; NOT PLAYED)**. Older v5.21 damage and route stress tests, v5.20 scenario walk-throughs and v5.17 findings are archived. The party is expected to accept the Crown contract. The keyed upper southworks annex resolves the prior bypass dead-end. These are modeled scenarios, not exact finalized-PC combat simulations. The v5.24 B4 guard-spacing and A8 stalking/resting-range problems have been fixed in the adventure and revised DM/player maps; full 5etools browser import/render and finalized character-sheet combat remain unverified. Real browser/tablet import and SVG rendering still need checking. The other rooms in the original upper keep remain unkeyed and aren't required for this raid mission.
+
+## Current tactical fix (v5.24)
+
+A8 features a telegraphed Chuul approach (resting 45 ft from the western entry), visible bait hoist and valid no-combat routes. B4 guards are spread to their north-ladder and southern-cargo posts with Vorresh guarding the eastern mast, keeping a single Fireball from catching the entire group. Five-PC monster rosters remain unchanged even if the possible sixth level-5 player, new to D&D, joins. A post-fix conditional damage model and grid checks are preserved in the live Chapter 8 playtest entry.
 
 ## Potential new player
 
