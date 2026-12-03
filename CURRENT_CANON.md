@@ -132,6 +132,10 @@ All of these are **real location anchors**, with **no old adventure plot carried
 
 Existing maps stay in the repository; Cardon Weavehouse has an explicitly revised one-mat Session 5 layout. Former monsters, inhabitants, loot assignments, predetermined character arcs, property disputes, Council commissions, opposition chains and finale scripts do not.
 
+## Session 7 combat playtest — December 3, 2026
+
+**PREP TEST ONLY, NOT PLAYED.** The live v5.18 5etools Chapter 8 includes a navigable section **S7 PLAYTEST — DM Only** with 2024 rules-verified encounter and pacing checks. Against illustrative (NOT confirmed) level-5 builds, A5 tends to be an uneven 3–4 round fight depending on area spell use, and A8 from the drawn western entrance tends to be an underpowered 2–3 round encounter. Several single-turn threats remain possible from harpoons, grapples and hag abilities. Critical unresolved issue: A4 and A7 contain legitimate bypasses that let the party skip both fights and reach an UNKEYED upper keep too early. Also prepare a path if the party refuses the legitimate Crown writ. Do not call this an exact final-sheet DPR analysis, and do not imply these encounters are now rebalanced. No player choices or future play outcomes were forced or recorded.
+
 ## Session 7 5etools implementation — December 3, 2026
 
 **PREPARED / UNPLAYED:** Chapter 8 in the active `No_Cause_for_Alarm_5etools_CURRENT.json` is now **v5.17**. The Session 7 content from the former eight-page DM PDF and optional document handouts has been consolidated INTO 5etools as nine separate, navigable room headings **A1–A9**. A new maps heading embeds six repository-hosted SVGs: lower-access connection schematics (DM and player), A5 tactical maps (DM/player), and A8 tactical maps (DM/player). The original upper Savin Keep map assets remain untouched.
@@ -156,4 +160,4 @@ The DM approved **two optional indirect documents inside the keep**, one old fol
 
 ## Where to pick up
 
-The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.17. The 5etools source ID remains NCFA.
+The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.18. The 5etools source ID remains NCFA.
