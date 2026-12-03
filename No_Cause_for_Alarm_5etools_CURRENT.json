@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.17",
+        "version": "5.18",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796327317,
-        "_dateLastModifiedHash": "ncfa-v5.17-5etools-complete-lower-access"
+        "dateLastModified": 1796327662,
+        "_dateLastModifiedHash": "ncfa-v5.18-session7-playtest-notes"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796327317,
-    "_dateLastModifiedHash": "ncfa-v5.17-5etools-complete-lower-access"
+    "dateLastModified": 1796327662,
+    "_dateLastModifiedHash": "ncfa-v5.18-session7-playtest-notes"
   },
   "adventure": [
     {
@@ -130,6 +130,7 @@
             "S7 HANDOUT — Optional Old Harbor Watch Log",
             "S7 HANDOUT — Optional Crown Officer Circular",
             "S7 RUNNING THE CREATURES — 2024 Rules Reminders",
+            "S7 PLAYTEST — DM Only (December 3, 2026; simulated, not played)",
             "S7 SESSION WRAP — Consequences and Ledger",
             "After the Weavehouse — Long Rest and Milestone",
             "Venn’s Visit to Ledger House — The Crown’s First Commission",
@@ -1580,6 +1581,25 @@
                 "{@b BUDGET CAUTION:} Five level-5 PCs: 2024 low 2,500 XP, moderate 3,750 XP, high 5,500 XP. A5 = 1,200 XP, A8 = 1,300 XP; Nessa present and fighting = 1,750 XP. These are BELOW the low budget. This is deliberate light-to-moderate raw enemy pressure, with movement/grapples adding risk. Do not label these 'hard' or 'playtested for this exact group.' If the party demolishes a fight rapidly, do not add hidden HP or arbitrary spawns.",
                 "{@b SESSION 7 PARTY CHECK:} Jarrock (Dragonborn Rogue), Aaron (Dhampir Fighter/Warlock), Arunem (World Tree Barbarian), Pepper (Light Cleric) and Detritus (Rock Gnome Wizard). Their actual level-5 sheet/spell choices need confirmation before any claimed exact DPR or survivability playtest. Pepper and Detritus may gain powerful third-level magic; Arunem gains Extra Attack if Barbarian 5; don't assume player tactics.",
                 "{@b PHYSICAL PULL:} 2 Large Merrow, 5 Sahuagin Warriors, 1 Large Chuul, 1 Sea Hag, 1 Calis token and 5 PCs. These are token or proxy requirements, NOT confirmed collection ownership. 36 × 48 TIDYBOSS mat fits each arena independently. Stone walls, scatter crates, stairs, ropes and blue dry-erase water markers suffice. The delivered Telltale Tavern is optional for Ledger House roleplay, not required below the harbor."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S7 PLAYTEST — DM Only (December 3, 2026; simulated, not played)",
+              "entries": [
+                "{@b STATUS:} TESTED AS PREP ONLY, not an actual table event. Reviewed live v5.17 with 2024 Monster Manual/Basic Rules, a representative five-PC level-5 party and multiple roleplay/exploration paths. Exact final level-5 character sheets, especially multiclass progression and prepared Wizard spells, are NOT on file, so the combat model is an estimate, not a proven live difficulty. DO NOT mark anything below as PLAYED or award items.",
+                "{@b PARTY ASSUMPTIONS FOR DAMAGE SCREEN:} Jarrock is a dual-wielding Rogue progressing to level 5 (Sneak Attack potentially 3d6; one hit can swing enemy HP); Aaron remains Fighter/Warlock with ranged cantrips and psychic weapons (his level-5 class split and invocations unknown); Arunem likely gains Barbarian Extra Attack at level 5; Pepper, if Cleric 5 Light Domain, has Fireball automatically prepared; Detritus, if Wizard 5, has level-3 spell access but his precise preparations are unknown. Representative AC/HP and weapon bonuses, not confirmed sheets, were used in a limited simulated turn model. Assumed example spell save DC 15 for quick estimates.",
+                "{@b TEST 1 — STRAIGHT ROAD AND ASSAULT:} Venn's commission, Della's wagon, scout evidence, A1-A4 exploration and both fights generally support roughly 3–4 hours with ordinary roleplay and exploration. Two encounters plus negotiation can fit. However, leveling all five characters DURING the opening may overrun the planned 20–30-minute Ledger House scene; schedule the actual level-up work accordingly.",
+                "{@b TEST 2 — A5 WITH 3RD-LEVEL SPELLS:} At level 5 Pepper's Light Domain gains Fireball (8d6, 28 mean on failed Dex save). Against a visible, dry Sahuagin Warrior (AC12, HP22, Dex +0), a DC 15 Fireball defeats it outright in about 64% of cases; its saved damage can still leave it badly hurt. The A5 DM map places some Sahuagin within Fireball proximity, but the Merrow occupy far-separated channels; DO NOT unrealistically include every opponent in one 20-foot radius. Merrow entirely underwater have Resistance to Fire; see 2024 Playing the Game/Underwater Combat. One Fireball plus targeted PC attacks removes much of the smaller enemies' action economy. Lightweight illustrative dice sampling predicts about three rounds under aggressive spell use; conserving area spells can stretch to around four. Do not mistake these figures for a complete position-by-position simulator.",
+                "{@b TEST 3 — A5 WORST-FEEL RISK:} If Merrow win initiative within harpoon range and concentrate two Harpoon attacks apiece on a low-AC target such as Jarrock, the 11-average hits and 15-foot pulls are dangerous, even with a modest encounter XP budget. At the drawn starting positions, they must swim/move toward the western entrance before shooting: don't grant opening attacks from outside 60-foot maximum range or skip line of sight. Sahuagin attack twice but must actually reach their target. They can exploit Blood Frenzy only against already wounded creatures. The result is SWINGY rather than a dependable major challenge: the encounter can end quickly or suddenly strand a vulnerable character in water.",
+                "{@b TEST 4 — A8 FROM THE WESTERN THRESHOLD:} The Chuul's DM token is about 75 feet east of the initial player token. With Swim 30 feet and Pincer reach 10 feet, it cannot make a first-turn pincer attack against a party that stays near the western entry. The Chuul may investigate noise or sensed magic and approach before initiative IF that follows actual observation, not because the DM wants a surprise. It has only 76 HP and two 22-HP Sahuagin allies; with ranged offense and concentrated damage this is likely about two or three rounds, sometimes less. Treat monster positions as plausible, not fixed scripts. With fully submerged enemies, apply underwater Fire resistance. This encounter is likely TOO LIGHT for a memorable finale from the advertised western starting position.",
+                "{@b TEST 5 — CLOSE-RANGE CISTERN / HAG:} If PCs enter deep water or the Chuul starts within reach after credible exploration movement, two pincer attacks can grapple; Paralyzing Tentacles may Paralyze a grappled creature after failed DC13 Con save, followed by an end-of-turn save. Nessa's Vile Appearance requires a Beast or Humanoid to START its turn within 30 ft seeing her TRUE form and fail DC11 Wis. Death Glare is an action targeting an ALREADY Frightened creature; do not chain it instantly onto a target before that condition is established. This creates isolated dangerous moments but should not be used as a mandatory, hidden multi-monster ambush.",
+                "{@b TEST 6 — WEAVEHOUSE-STYLE CLEVER BYPASS (CRITICAL FAILURE):} A4 offers an elevated ledge bypassing A5. A7 provides a DC15 service hatch bypassing A8. Clever stealth, creative spell use or loud distraction can avoid both large combats legitimately; this is GOOD agency. But then the party reaches A9 and the upper keep is NOT keyed: a fast party can exhaust prepared material well short of 3–4 hours. DO NOT railroad them back to force a fight. PREP BEFORE GAME: add several mapped, fully keyed upper-keep chambers or a valid ending that reacts to this fast route.",
+                "{@b TEST 7 — NEGOTIATION / REFUSAL:} Hat of Disguise, Minor Illusion, spellcasting, covert scouting and nonverbal deals can plausibly alter both encounters. Merrow speak Abyssal/Aquan; Sahuagin speak Sahuagin, so a convincing disguise does NOT automatically provide language. Nessa's bell is physically obtainable in A5 even if raiders surrender; if party skipped A5, her demand can motivate backtracking but cannot compel it. If characters REFUSE Venn's writ, the adventure currently stops advancing, with only her one-day open offer. PREP BEFORE GAME: a non-coercive fallback adventure hook or alternate immediate activity, preserving the genuine (non-trap) commission.",
+                "{@b TEST 8 — WORLD CONTINUITY GAPS:} Calis's quoted line says Holt ran toward old charts, while his body is keyed immediately beside A6 in the drainage. Explain that he returned wounded or was dragged there; otherwise the party may understandably ask. Clarify in-world transit time through the under-harbor tunnel, and whether the Sahuagin station sent scouts to the mainland earlier; no new Crown knowledge about the Well is needed.",
+                "{@b 2024 RULES NOT TO MISS:} Underwater creatures have Fire resistance. A creature lacking a Swim Speed attacks with a non-Piercing melee weapon underwater at Disadvantage. Underwater ranged WEAPON attack rolls suffer Disadvantage within normal range, automatically missing beyond it. Those weapon restrictions do not automatically apply to spell attack rolls. Merrow Bite causes Poisoned until end of the Merrow's next turn. Sahuagin have Acid/Cold Resistance, Aquatic Charge and +5 Perception; Chuul has Sense Magic out to 120 feet, but not a Well-specific sensor. Open the linked full 2024 stat blocks while running.",
+                "{@b DIFFICULTY BUDGET (2024):} Five level-5 PCs: Low 2,500 XP; Moderate 3,750 XP; High 5,500 XP. Actual A5 roster = 1,200 XP; A8 = 1,300 XP; Nessa joins = 1,750 XP. Both are well below low, but terrain, pulling and paralysis can be volatile. Do not fix these by covertly inflating HP mid-fight or spawning enemies with no in-world cause.",
+                "{@b NEXT FIXES, NOT YET APPLIED:} (1) Prepare 2–3 fully keyed upper-keep rooms or comparable branching continuation before the next game, especially for fast bypass. (2) Rework the A8 scenario so its danger comes from meaningful activity, movement, objectives and terrain, not an isolated 76-HP target too far from the entry. (3) Give A5 a genuine raider objective and flexible position-based tactics rather than increasing HP. (4) Add a voluntary contingency for declining the Crown job. (5) Resolve Calis/Holt wording and verify in 5etools browser. (6) Replace estimated PC assumptions with actual level-5 HP/AC/attacks/spells when available, then rerun combat. This is a TEST REPORT, not approval to force an outcome."
               ]
             },
             {
