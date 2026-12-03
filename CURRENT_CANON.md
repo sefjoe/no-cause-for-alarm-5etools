@@ -1,7 +1,7 @@
 # No Cause for Alarm — Current Canon
 **Status:** Active campaign, after Session 6  
 **Primary source:** [Live 5etools adventure JSON](No_Cause_for_Alarm_5etools_CURRENT.json)  
-**Next prepared material:** The Crown commission and road to Savin Keep (Chapter 8)  
+**Next prepared material:** Session 7 - Crown commission, mainland road and under-harbor tunnel to Savin Keep (Chapter 8)  
 **Prior full file:** branch `archive/pre-nov-2026-canon-reset` (historical reference only)
 
 This document is a quick canon lock, not a replacement for the live JSON's chapter details, maps, shop stock or session records.
@@ -124,6 +124,18 @@ All of these are **real location anchors**, with **no old adventure plot carried
 
 Existing maps stay in the repository; Cardon Weavehouse has an explicitly revised one-mat Session 5 layout. Former monsters, inhabitants, loot assignments, predetermined character arcs, property disputes, Council commissions, opposition chains and finale scripts do not.
 
+## Session 7 prep - Beneath Savin's Keep (December 3, 2026)
+
+**PREPARED, not played.** The DM approved a 3-4 hour next session that **enters Savin's Keep**, rather than stopping at the doorway. The first encounter area is an underground military access tunnel joining mainland and island. Savin's Keep stays on its island guarding Bellweather's harbor; no bridge, causeway or boat is the intended access. The **wagon road remains on the mainland and continues toward villages**. Its mile-12 spur leads down to the tunnel on foot. Monsters emerging from the island's lower chambers raid the mainland road, so eliminating their threat restores safety for wagon traffic without unrealistically moving wagons down stairs beneath the sea.
+
+The preserved Crown commission, Iona Venn's genuine terms and existing Della/scout road beats remain active. At Ledger House the party should take its planned Long Rest and advance to level 5 if not already played. The underground supplement is keyed A1-A9; the original keep maps are retained for its upper portions. This is all preparation, not a played event.
+
+The new lower-level inhabitants are Merrow and Sahuagin raiders, a territorial Chuul, and independent sea hag Nessa Brinevein. Clever avoidance, negotiation, scout rescue and tactical environmental manipulation are viable. The design emphasizes distinctive 2024 monsters without arbitrary HP inflation. Two uncommon permanent rewards are prepared: an Immovable Rod in A3 and Cloak of the Manta Ray in A7. Neither has been acquired by any character. A Pearl of Power is a possible future upper-keep reward, not placed or awarded.
+
+The DM approved **two optional indirect documents inside the keep**, one old folklore account and one general Crown information-collection circular. They do **not** reveal the Radiant Well or give the Crown knowledge of the Well's power. The ultimate BBEG remains Jord, the Crown retains its independent wrongdoing, and the required big dragon remains for the long-term finale rather than this session.
+
+**The previous unplayed plan to finish at the southern doors has been superseded.** The lower-access encounters are now prepared in the live Chapter 8. The upper keep's encounter roster and final consequences are not yet keyed; no upper-keep victory is assumed.
+
 ## Where to pick up
 
-The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is in Chapter 8. The 5etools source ID remains NCFA.
+The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.16. The 5etools source ID remains NCFA.
