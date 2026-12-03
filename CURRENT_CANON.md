@@ -6,6 +6,14 @@
 
 This document is a quick canon lock, not a replacement for the live JSON's chapter details, maps, shop stock or session records.
 
+## DM delivery format — REQUIRED
+
+**The campaign is run in 5etools, not PDFs.** Whenever asked to prepare a session, expand or audit an adventure, produce a table-ready, navigable **5etools-compatible homebrew adventure** in the active `No_Cause_for_Alarm_5etools_CURRENT.json`, with the established `NCFA` source and all links, chapters, headers, maps, mechanics, and references working in 5etools. The live JSON / raw import URL is the default deliverable and source of truth.
+
+Do **not** create or substitute PDF DM packets, PDF adventure books, or a collection of standalone PDFs as the primary format. Only make a PDF when the DM explicitly requests one for a specific purpose. Any optional supplementary handout must not displace the 5etools session.
+
+**Table-ready means:** playable and navigable from 5etools without relying on a separate PDF; complete keyed area content, actionable NPC responses, 2024 mechanics and available statblock references, maps (including new sections), treasure, branching outcomes, and at-table decisions, plus combat playtesting as needed. Preserve played history and distinguish PREPARED details from PLAYED. Don't claim a session is fully ready before this standard is met.
+
 ## Latest played checkpoint — Session 6
 
 The party cleared Cardon Weavehouse after about three hours at the table. The building was empty at the end. Pepper burned the files with Fire Bolt. Jarrock and Aaron drew the Iron Covenant symbol in Jaroood’s office to direct Crown suspicion away from the party. **Nothing ties the party to the raid.**
