@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.21",
+        "version": "5.22",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796329047,
-        "_dateLastModifiedHash": "ncfa-v5.21-s7-full-stress-playtest"
+        "dateLastModified": 1796329349,
+        "_dateLastModifiedHash": "ncfa-v5.22-possible-novice-sixth-pc"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796329047,
-    "_dateLastModifiedHash": "ncfa-v5.21-s7-full-stress-playtest"
+    "dateLastModified": 1796329349,
+    "_dateLastModifiedHash": "ncfa-v5.22-possible-novice-sixth-pc"
   },
   "adventure": [
     {
@@ -134,6 +134,7 @@
             "B4 — Signal Terrace and Baron Vorresh (climactic choice)",
             "S7 HANDOUT — Optional Old Harbor Watch Log",
             "S7 HANDOUT — Optional Crown Officer Circular",
+            "S7 SIXTH PC — First-Time Player (POSSIBLE; No Encounter Scaling)",
             "S7 RUNNING THE CREATURES — 2024 Rules Reminders",
             "S7 PLAYTEST ARCHIVE — v5.17 findings (SUPERSEDED by v5.20)",
             "S7 REVISED PLAYTEST — DM Only (v5.20; scenarios, not actual play)",
@@ -1340,7 +1341,8 @@
                 "{@b GEOGRAPHY:} Savin Keep is on its island guarding Bellweather's harbor. The mainland wagon road passes the tunnel spur at mile 12 and continues toward villages beyond the keep. Wagons stay on the MAINLAND road; monsters based inside the island keep have been raiding the road, making travel dangerous. A short walking spur leads to an old military supply tunnel under the channel into the keep's lower southern chambers. No causeway, bridge or ferry. The mission is to eliminate attacks so wagons can continue on the mainland, NOT to move wagons through steps under the harbor. The original Savin Keep DM/player maps remain the upper keep; the newly keyed underground access and lower cistern are a supplement, not a rewrite of the approved map.",
                 "{@b WORLD RULES:} The Crown does not know the Radiant Well has power or that it is the source of strange magic; Jord is not involved in this commission. Jord is the ultimate BBEG in the longer campaign, but this is an independent coastal threat. The Crown remains corrupt and dangerous in its own right. Keep optional magic documents indirect.",
                 "{@b CONTRACT ACCEPTANCE:} Players are expected to accept Venn's offer. Do not spend prep or table time on an alternate refusal storyline. Negotiating payment and discussing the Crown's motives remain available as described in Venn's current briefing. The adventure proceeds to the established mainland route after the party accepts.",
-                "{@b DUNGEON COMPLETION SCOPE:} B1–B4 provide the ready-to-run culmination of the road-raider operation; the pre-existing broad upper-keep map remains an optional future location, not a mandatory unexplored floor to clear for Venn's specific road-safety contract. Players may pursue deeper mysteries later, but do not require it for this job."
+                "{@b DUNGEON COMPLETION SCOPE:} B1–B4 provide the ready-to-run culmination of the road-raider operation; the pre-existing broad upper-keep map remains an optional future location, not a mandatory unexplored floor to clear for Venn's specific road-safety contract. Players may pursue deeper mysteries later, but do not require it for this job.",
+                "{@b POSSIBLE NEWCOMER:} One additional level-5 character may attend with a player brand-new to D&D. This is unconfirmed and does NOT alter the stable five-PC party roster or increase enemies. See 'S7 SIXTH PC' for an optional first-timer onboarding plan; retain baseline encounters and allow extra time for rules help."
               ]
             },
             {
@@ -1701,6 +1703,20 @@
                 "{@i Distinguish witness accounts from speculation. Forward copies to the royal registry.}",
                 "{@i Do not delay ordinary security or trade duties.}",
                 "{@b DM ONLY:} General intelligence-gathering instruction, unrelated to Venn's security writ. This does not mean the Crown knows the Well's location, properties or power."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S7 SIXTH PC — First-Time Player (POSSIBLE; No Encounter Scaling)",
+              "entries": [
+                "{@b CONDITIONAL ONLY:} An additional level-5 PC MAY join; this person would be playing D&D for the first time. This does NOT establish a sixth party member in played canon. Class, character name, player, mechanics, background and attendance are all unconfirmed. The five established PCs remain Jarrock, Aaron, Arunem, Pepper and Detritus. If the guest attends, introduce them in a player-approved way in Ledger House or at the beginning of the journey; do not invent past relationship, predetermined role, mandatory rescue or backstory.",
+                "{@b DM DECISION — KEEP ORIGINAL FIVE-PC ROSTERS:} Do NOT scale A5, A8 or B4 upward simply because a sixth novice character attends. A5 remains 2 Merrow + 3 Sahuagin Warriors (1200 XP). A8 remains 1 Chuul + 2 Sahuagin Warriors (1300 XP); Nessa remains an independent Sea Hag, not a mandatory enemy. B4 remains 1 Sahuagin Baron + 2 Sahuagin Warriors (2000 XP). No extra waves, HP increases or extra guards. Observe how the newcomer participates first. Their extra actions may help, but proficiency with turns and class abilities cannot be assumed.",
+                "{@b EXPECTED TABLE TIME:} A first-time player can need more time on their turns even with experienced companions. Reserve 10–15 minutes for an optional character/rules overview before play, and take a short one-on-one example turn before initiative. Keep the session flexible at 3–4 hours: Della's wagon and Calis are natural low-pressure introductions; if the group spends time learning, end at the A8 or B4 cliffhanger rather than rushing anyone.",
+                "{@b FIRST TURN SUPPORT:} Prepare a short character-specific card AFTER their class and sheet are known: 'move up to X feet; choose ONE default reliable action; optional bonus action; reaction to remember; one emergency choice.' Present no more than two practical choices at once in first combat, e.g. 'do you want to attack that raider or protect/help this ally?' Explain dice and bonuses when needed; avoid commanding their character. It is fine if the novice does something creative instead of maximizing damage.",
+                "{@b LOW-PRESSURE CONTRIBUTIONS:} At Della's broken wagon, one clear task is helping brace the axle while someone fits the spare pin, with no required skill check when a sensible lever is used. At A4, turning the flood wheel or keeping watch gives a real contribution without complex combat. At A6, Calis can directly address the newcomer with a simple question about whether the route is safe, if this fits the scene. At B2/B3, holding a wheel, carrying the pin, recognizing a cargo mark, or disabling a signal cable matters. None of these interactions are mandatory spotlight scripts.",
+                "{@b ENCOUNTER FAIRNESS:} Enemies should react to actual positioning, sound, threats and goals, not detect that the novice is inexperienced. Telegraph Merrow harpoon pulls, underwater danger, Chuul grapples and Vorresh's multiple attacks. Don't make the first-time character the default focus-fire target, but don't grant unexplained invulnerability either. Give them informed choices, a retreat path, and opportunities for allies to help.",
+                "{@b ROLEPLAY ETIQUETTE:} Invite the player to make their own decisions. Experienced players may offer one quick suggestion when asked; avoid competing instructions, optimization lectures or giving the novice's turn to another player. If their character does something clever, let it work under the normal rules, even if it isn't the 'ideal' combat choice.",
+                "{@b BOOKKEEPING AND DESIGN GATES:} The 2024 mathematical Low encounter budget is 2500 XP for five level-5 PCs and 3000 XP for six, but the new player is NOT presumed equivalent to a fully optimized veteran. Existing v5.21 B4 spell-clustering and A8 Chuul-position concerns remain outstanding; do not use this possible newcomer as the justification for tougher numbers or claim exact character-sheet playtesting. Once their actual class/build is available, reassess action economy and whether any safety tutorial or character card is needed."
               ]
             },
             {
