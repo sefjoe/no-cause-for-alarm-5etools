@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.16",
+        "version": "5.17",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796319000,
-        "_dateLastModifiedHash": "ncfa-v5.16-session-7-undertide-access-prep"
+        "dateLastModified": 1796327317,
+        "_dateLastModifiedHash": "ncfa-v5.17-5etools-complete-lower-access"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796319000,
-    "_dateLastModifiedHash": "ncfa-v5.16-session-7-undertide-access-prep"
+    "dateLastModified": 1796327317,
+    "_dateLastModifiedHash": "ncfa-v5.17-5etools-complete-lower-access"
   },
   "adventure": [
     {
@@ -117,10 +117,20 @@
             "Savin Keep Commission — Run of Show (Prepared)",
             "SESSION 7 — CURRENT RUN SHEET: Beneath Savin's Keep (Prepared)",
             "SESSION 7 — ROUTE / ACTORS / RULES",
-            "SESSION 7 — KEYED TUNNEL A1-A4",
-            "SESSION 7 — KEYED RAIDER AND SCOUT ROOMS A5-A7",
-            "SESSION 7 — CISTERN, NPC CHOICES, HANDOFF A8-A9",
-            "SESSION 7 — COMBAT / BALANCE / TREASURE / TABLE",
+            "S7 MAPS — Keyed Lower Dungeon and Tactical Arenas",
+            "A1 — Mainland Arch",
+            "A2 — Dry Junction",
+            "A3 — Quartermaster Cache (optional permanent item)",
+            "A4 — Tideworks Gate and Dry-Ledge Bypass",
+            "A5 — Raider Shelf (combat, stealth or bargain)",
+            "A6 — Scout Niche (Calis and Holt)",
+            "A7 — Chart Room (treasure and OPTIONAL documents)",
+            "A8 — Flooded Cistern (Chuul; Nessa optional)",
+            "A9 — Lower South Gate and Handoff",
+            "S7 HANDOUT — Optional Old Harbor Watch Log",
+            "S7 HANDOUT — Optional Crown Officer Circular",
+            "S7 RUNNING THE CREATURES — 2024 Rules Reminders",
+            "S7 SESSION WRAP — Consequences and Ledger",
             "After the Weavehouse — Long Rest and Milestone",
             "Venn’s Visit to Ledger House — The Crown’s First Commission",
             "Player Handout — Royal Commission for Savin Keep",
@@ -1310,7 +1320,7 @@
               "entries": [
                 "The Weavehouse rescue and reunion are played; Long Rest and level-5 advancement remain planned until played. CURRENT SESSION 7 DECISION: run the genuine Crown commission, wagon road and underground mainland-to-island tunnel. Enter the lower Savin Keep in this session and continue for a 3-4 hour tabletop session with a cliffhanger if appropriate. The original 'end at the south door without entering' plan was PREP ONLY and is superseded. See the SESSION 7 sections immediately below.",
                 "{@b Table time.} Writ 15–20 min. Road 30–50 min with room to expand. Short on time: run the wagon scene in a single choice and fold the scout post into the approach.",
-                "{@b Maps.} The city overview visibly labels the Radiant Well and is for DM reference. The Savin Keep map sets the south entrance for the road sequence. Keep its interior off the player side until they enter."
+                "{@b 5ETOOLS TABLE NAVIGATION:} Open 'S7 MAPS' and use A1–A9 headings directly in Chapter 8. The original upper-keep gallery is retained later in this chapter. The old PDF handouts are not required; their two optional document texts now appear under S7 HANDOUT headings. No NPC or ancient-magic information on the mainland road requires a hidden Royal discovery."
               ]
             },
             {
@@ -1327,7 +1337,7 @@
               "type": "entries",
               "name": "SESSION 7 — ROUTE / ACTORS / RULES",
               "entries": [
-                "{@b ROUTE DIAGRAM:} A1 mainland arch -> A2 dry junction -> A4 tideworks -> A5 raider shelf -> A6 scout niche -> A7 chart room -> A8 flooded cistern -> A9 lower south gate / upper-keep stair. A2 -> A3 quartermaster cache -> A4 is an optional loop. A7 -> A9 is a jammed service hatch (DC 15 Strength or appropriate tools), allowing avoidance of A8.",
+                "{@b KEYED ROUTE:} A1 mainland arch → A2 dry junction → A4 tideworks → A5 raider shelf → A6 scout niche → A7 chart room → A8 flooded cistern → A9 lower south gate. LOOP: A2→A3 quartermaster cache→A4. BYPASSES: A4's narrow elevated dry ledge leads directly to A6 (avoids A5); A6's drain crawls into A8; A7 has a jammed DC 15 service hatch leading directly to A9 (avoids A8). SEE 'S7 MAPS' and individual room headings. These are distinct traversable exits, not forced routes.",
                 "{@b ENVIRONMENT:} Unlit below A1 except Calis's shielded lamp at A6. Water brackish and cold. High tide is the starting state; A4 sluice lowers exposed water by about 2 feet over ten minutes without fully drying the sea fissure. A5 channels 10 feet deep, A8 cistern 12 feet deep. Water never instantly kills a dragged character. PCs can use ladders, ropes, leverage and spells. Noise alerts only creatures who could actually perceive it, and they act on plausible evidence.",
                 "{@b FACTIONS:} 3 Sahuagin Warriors plus 2 Merrow at A5, 2 more Sahuagin Warriors at A8, a territorial Chuul in A8, and Nessa Brinevein the Sea Hag observing from an A8 side recess. The raiders want cargo, food and the lower access route; Merrow are violent partners paid in salvage, not perfectly obedient troops. Nessa exploits shipwreck commerce; she is neither Jord's agent nor the Crown's agent and has no Well knowledge. The Chuul independently detects magic and attacks when threatened or when creatures intrude into its territory; its sense does not grant omniscience or special connection to the Radiant Well.",
                 "{@b SCOUTS:} Calis Fen and Holt Senn are the two missing Crown scouts. Calis survives at A6, 5 HP, shaken, no combat role; Holt is dead in nearby drainage. They know what they saw (raiders, claws, old service route) and nothing about Jord or the Well. Venn's writ remains only about travel safety and missing scouts.",
@@ -1336,41 +1346,250 @@
             },
             {
               "type": "entries",
-              "name": "SESSION 7 — KEYED TUNNEL A1-A4",
+              "name": "S7 MAPS — Keyed Lower Dungeon and Tactical Arenas",
               "entries": [
-                "{@b A1 MAINLAND ARCH:} 10-ft-wide 60-ft stair descends below the harbor. Rusted vents, military stone seal, dried weeds, claw scrapes and a damp footprint. Part-open iron grille, no lock or forced check. DC 12 Intelligence (Investigation) identifies its original military supply purpose. Does not reveal Well knowledge.",
-                "{@b A2 DRY JUNCTION:} 20x20-ft landing; west A3, east A4. Drag marks and salt crust. DC 12 Wisdom (Perception) hears grinding metal from A4. Hanging warning gong may attract A5's raiders, but does not alert every monster by magic.",
-                "{@b A3 QUARTERMASTER CACHE:} 15x20-ft storeroom, supply crates, rotted grain, old maintenance rig. An actual {@item Immovable Rod|XDMG} (uncommon, no attunement) forms the rig's horizontal support; anyone may remove and keep it. DC 12 Arcana identifies the item if needed; experimentation works. No trap. Pry maintenance hatch to A4 with tools or DC 12 Athletics. Permanent magic is findable without winning a battle.",
-                "{@b A4 TIDEWORKS GATE:} 20x25-ft grated chamber with 4-foot water and jammed flood wheel. DC 14 Athletics or DC 13 Dexterity with suitable tools releases wheel; failure makes a squeal and costs five minutes, but can be retried or solved by leverage, an item or a spell. Opening lowers A5/A8 water levels 2 feet over ten minutes and reveals a chest key on a submerged hook. Not mandatory; there are alternative traversable ledges and paths."
+                "{@b DM NAVIGATION:} Start with the lower-access schematic; then go directly to A1–A9 using Chapter 8's room headings. The schematic establishes CONNECTIVITY, not exact lengths or a player-reveal fog-of-war system. Only show the player route reference after its information has been explored. The original Savin Keep map elsewhere in this chapter represents the upper keep and has NOT been replaced.",
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_lower_access_dm.svg"
+                      },
+                      "imageType": "map",
+                      "title": "Lower under-harbor access — DM connections, hidden routes",
+                      "grid": {
+                        "type": "none"
+                      }
+                    },
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_lower_access_player.svg"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "Lower under-harbor access — player reference (reveal gradually)",
+                      "grid": {
+                        "type": "none"
+                      }
+                    }
+                  ]
+                },
+                "{@b TACTICAL MAP: A5 Raider Shelf.} 26 × 18 squares, 5 ft per square, fits the 36 × 48 table mat; tokens show POSSIBLE starting positions, not a compulsory reveal. M1/M2 = Merrow; S1/S2/S3 = Sahuagin; western entry is from A4. Player map omits monster tokens.",
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_a5_raider_shelf_dm.svg"
+                      },
+                      "imageType": "map",
+                      "title": "A5 Raider Shelf — DM tactical positions",
+                      "grid": {
+                        "type": "none"
+                      }
+                    },
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_a5_raider_shelf_player.svg"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "A5 Raider Shelf — player terrain, no tokens",
+                      "grid": {
+                        "type": "none"
+                      }
+                    }
+                  ]
+                },
+                "{@b TACTICAL MAP: A8 Flooded Cistern.} 24 × 18 squares, 5 ft per square; C = Chuul, S4/S5 = Sahuagin, H? = optional Nessa position. Player map omits monsters. The tactical maps are REFERENCE layouts; revise creature positions if the party's earlier choices logically changed the situation.",
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_a8_cistern_dm.svg"
+                      },
+                      "imageType": "map",
+                      "title": "A8 Flooded Cistern — DM tactical positions",
+                      "grid": {
+                        "type": "none"
+                      }
+                    },
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_a8_cistern_player.svg"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "A8 Flooded Cistern — player terrain, no tokens",
+                      "grid": {
+                        "type": "none"
+                      }
+                    }
+                  ]
+                }
               ]
             },
             {
               "type": "entries",
-              "name": "SESSION 7 — KEYED RAIDER AND SCOUT ROOMS A5-A7",
+              "name": "A1 — Mainland Arch",
               "entries": [
-                "{@b A5 RAIDER SHELF:} Combat grid 26x18 5-ft squares; party enters west center. North/south water strips 10 ft deep; central 15-ft-wide ledge and cargo stacks grant cover. Two net traps are clearly suspended (AC 12, HP 5; if cut above a creature, DC 13 Dexterity or restrained, then action/DC12 Strength or Dexterity to free; applies to monsters and PCs). Water ledge 5-foot drop, ladder or DC 10 Athletics to climb if blocked. STOCK CR: 2 {@creature Merrow|XMM} (CR2, 450 XP ea) + 3 {@creature Sahuagin Warrior|XMM} (CR1/2, 100 XP ea) = 1200 XP. Merrow harpoons pull targets toward water; sahuagin flank wounded targets to use Blood Frenzy. They withdraw if both Merrow fall or credible safe exit is offered. They know salvage raids, not Jord or the Well. Loot if sought: 35 gp, mundane cargo and lamp oil.",
-                "{@b A6 SCOUT NICHE:} Jammed dry sliding door opens with DC 13 Athletics, DC 14 thieves tools, or good lever (no roll). Calis Fen hides inside with 5 HP and a shielded lamp. Holt Senn's body is in adjacent drainage. Calis can point toward A7/A9 and warn of claws in deep water but cannot identify the Well. Rescuing her earns goodwill and evidence, not automatic contract completion. Narrow drain toward A8 can fit Small PCs or be squeezed through.",
-                "{@b A7 CHART ROOM:} 20x25-ft dry room with chart table, old records and Holt's oilcloth satchel. OPTIONAL historic journal in locked drawer (DC13 thieves tools or pry hinge): Bellweather crews told inconsistent stories of altered dreams or strange impulses; the observer did not know the cause. OPTIONAL Crown circular in Holt's satchel: officers should collect FIRST-HAND accounts of unexplained magic, artifacts or legends, distinguish rumor from observation, and not obstruct ordinary security duties. Neither document identifies the Radiant Well or proves the Crown knows the Well's power. Watertight trunk (DC14 thieves tools, the A4 key, or pry over five minutes) holds {@item Cloak of the Manta Ray|XDMG}, uncommon and requiring attunement; grants underwater breathing and Swim Speed 60 ft. Also 30 gp in nautical instruments. These discoveries are independent; none is mandatory."
+                "{@b REVEAL / READ ALOUD:} {@i The wagon road continues along the wind-scoured coast. A narrow side trail ends beneath a faded military seal. Damp stone steps disappear below the harbor, while Savin's Keep rises from its island across the choppy water. The tide knocks hollowly somewhere below.}",
+                "{@b GEOMETRY:} 10-foot-wide descending staircase extending 60 feet to an old grille. Rusty ventilation slots, military studs in the stone and seaweed snagged near the upper steps. The grille hangs partly ajar: no lock, check or trap.",
+                "{@b INSPECTION:} DC 12 Intelligence (Investigation) or suitable masonry/tool experience identifies an old supply passage used to move troops and goods beneath the channel without exposing them to the harbor. On failure, describe the visible military construction anyway. Oily smears, a wet boot print and claw scrapes point toward A2. Nothing establishes the Radiant Well's location or power.",
+                "{@b EXITS:} Back to the mainland road; down to A2. Players may retreat without an imposed encounter."
               ]
             },
             {
               "type": "entries",
-              "name": "SESSION 7 — CISTERN, NPC CHOICES, HANDOFF A8-A9",
+              "name": "A2 — Dry Junction",
               "entries": [
-                "{@b A8 FLOODED CISTERN:} Combat grid 24x18, west/north ledges and central basin 12 feet deep; ladders and boom chain, east exit toward A9. A valve can temporarily expose a dry corridor along the west edge with two actions or one action and DC14 Athletics. Creatures: 1 {@creature Chuul|XMM} CR4, XP1100 + 2 {@creature Sahuagin Warrior|XMM} CR1/2, XP100 each = 1300 XP. The raiders attempt to lure PCs into the Chuul, but Chuul is not allied and can attack them as well. Its 10-foot pincer reach grapples targets (escape DC14); paralyzing tentacles call for DC13 Constitution on grappled creatures. Beware of two PCs simultaneously locked down.",
-                "{@b NESSA BRINEVEIN:} {@creature Sea Hag|XMM}, CR2 XP450, watches from an air-pocket alcove. Wants salvage and her stolen harbor bell, and primarily seeks to survive. Can bargain, retreat, flee into water or fight if cornered. Don't automatically add her because combat began. If she joins, A8 totals 1750 XP. Her true appearance can frighten humanoids/beasts (DC11 Wisdom) and her rechargeable Death Glare can drop a frightened target with 20 HP or fewer to 0 on failed DC11 Wisdom save. TELEGRAPH the danger. Do not force a battle or tie her to the Crown's magical search.",
-                "{@b A9 LOWER SOUTH GATE:} Iron lower gate and stair connect to the original keep's retained upper map. DC15 Strength to force after releasing the floodwheel, or bypass via A7 service hatch. Securing the lower tunnel is not yet proof the whole keep is safe. The old Crown warrant requires attacks to cease and the road to be safe for ordinary travelers, verified by a Crown road officer. If the party pushes into upper halls before the 4-hour mark, give a brief watch room and sea-wet equipment; plan further monster inhabitants in the following session rather than spontaneous respawns. Reserve an uncommon {@item Pearl of Power|XDMG} for a later UPPER keep cache, not yet granted."
+                "{@b REVEAL:} {@i This square landing is crusted with salt. Heavy tracks drag across the dry stones. A loose brass gong hangs near two passages, and somewhere beyond the eastern passage metal scrapes against metal.}",
+                "{@b SPACE:} 20 × 20 feet, no standing water. A storeroom door to A3 branches off; the main passage to A4 is visible. Drag marks indicate something large has moved through this junction.",
+                "{@b CHECKS AND CHOICES:} DC 12 Wisdom (Perception) hears a grinding mechanism at A4. The hanging warning gong can be rung, removed or disabled with ordinary handling. If struck loudly, A5 raiders may send one cautious scout toward the junction, provided sound has a route to reach them; no global dungeon alarm or automatic reinforcement.",
+                "{@b EXITS:} A1 behind; optional A3; A4 ahead. A3 reconnects to A4."
               ]
             },
             {
               "type": "entries",
-              "name": "SESSION 7 — COMBAT / BALANCE / TREASURE / TABLE",
+              "name": "A3 — Quartermaster Cache (optional permanent item)",
               "entries": [
-                "{@b OFFICIAL 2024 MONSTERS:} Merrow AC13 HP45, swim40, harpoon +6 to hit/11 piercing pulls 15 feet (Large or smaller), 2 attacks per turn, CR2 XP450. Sahuagin Warrior AC12 HP22, swim40, 2 claws +3/4 slashing each, Blood Frenzy advantage vs injured targets, CR1/2 XP100. Chuul AC16 HP76, swim30, two Pincers +6/9 bludgeoning with grapple escape DC14, Paralyzing Tentacles DC13 Con, CR4 XP1100. Sea Hag AC14 HP52, disguised or true form, Vile Appearance fear DC11 Wis, Death Glare recharge 5-6 DC11 Wis vs frightened creature; CR2 XP450. For complete 2024 stat blocks consult D&D Beyond Basic Rules/Monster Manual.",
-                "{@b XP SANITY CHECK:} For five level-5 PCs, 2024 single-encounter XP budgets are low 2500, moderate 3750, high 5500. A5=1200; A8=1300 (1750 if Nessa joins). These are BELOW the LOW single-encounter budget, but underwater movement, pincer paralysis and Hag Death Glare create tactically dangerous moments. Do not combine A5 and A8 into one uncontrolled fight or inflate monster HP. If fights are brief because the party uses powerful level-5 abilities, reward their mastery and let the adventure move forward.",
-                "{@b TREASURE:} A3 Immovable Rod (permanent), A7 Cloak of the Manta Ray (permanent); 35 gp A5; 30 gp A7. Pearl of Power is a FUTURE upper-keep item only if discovered in later play. The Crown's 500gp (or negotiated amount) is due only after mission verification, not automatically on dungeon entry or a kill.",
-                "{@b TABLE:} Use 36x48 dry erase mat; A5 26x18 and A8 24x18, only draw one encounter zone at a time. Large Merrow/Chuul 2x2 bases; Sahuagin and Sea Hag 1x1. Pull 2 Merrow, 5 Sahuagin, 1 Chuul, 1 Sea Hag and Calis token total. These are miniature REQUIREMENTS, not confirmed ownership; proxies are okay. Existing modular stone walls, crates, ropes and flat water labels work; the new Dungeons Pop Telltale Tavern is ready to play but is unnecessary for this cave.",
-                "{@b ENDING OPTIONS:} On a rushed night, end with huge jointed claw rising from A8 and a human voice from the darkness. If diplomacy resolves A8 or they bypass with A7 service hatch, continue into A9. Record whether the rest/level up happened, writ terms, scout outcome, raider escapes, sluice operation, Nessa status, magic clues discovered, items actually taken and whether any part of the road/keep is verified safe. No forced Jord reveal, dragon fight or Radiant Well revelation here."
+                "{@b REVEAL:} {@i Rotted supply chests barricade a storeroom. Grain husks lie under military repair tags. A remarkably solid iron rod hangs unsupported across a collapsed supply frame.}",
+                "{@b SPACE AND DISCOVERY:} 15 × 20 feet. An old emergency support uses a genuine {@item Immovable Rod|XDMG}, uncommon and not requiring attunement. Any character may physically free the rod and keep it. A DC 12 Intelligence (Arcana) check suggests its magic, but pressing the button, testing it or identifying the item by other means can reveal its function without a successful roll.",
+                "{@b NO TRAP:} The cargo is rotten and the brass logbook records only mundane military repairs. There is no fake Well clue. The room is OPTIONAL; skipping it does not block the rest of the dungeon.",
+                "{@b SECOND EXIT:} A narrow maintenance hatch leads from A3 to A4. Pry with DC 12 Strength (Athletics) or use suitable leverage/tools without a roll. Players may travel A2 → A4 directly instead.",
+                "{@b ITEM LEDGER:} Immovable Rod is PREPARED here, not acquired unless someone actually takes it. Record the owner at the table."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "A4 — Tideworks Gate and Dry-Ledge Bypass",
+              "entries": [
+                "{@b REVEAL:} {@i A great handwheel stands above a grated floor drowned in green-brown water. Salt has crusted the spokes. Beyond it, one damp passage descends toward the sound of voices, while a narrow ledge disappears along the wall.}",
+                "{@b SPACE:} 20 × 25 feet; water about 4 feet deep around the grated machinery. Main exit goes to A5. An elevated, narrow maintenance ledge leads toward A6 without going through the central raider shelf. The loop from A3 ends here.",
+                "{@b OPERATE SLUICE:} DC 14 Strength (Athletics) or DC 13 Dexterity with suitable tools frees the seized wheel in roughly one minute. Failure costs five minutes and makes a squeal that nearby creatures could investigate; retries, leverage, spells and the Immovable Rod are viable. The wheel then turns without another check.",
+                "{@b EFFECTS:} Opening the sluice lowers exposed water in A5 and A8 by approximately two feet over ten minutes, improving ledge access and exposing a submerged locker key on a hook. It does not dry the sea fissure or trap occupants. Without operating it, all routes remain traversable by ladders, movement and alternate exits.",
+                "{@b BYPASS:} The elevated dry ledge skirts A5 and reaches A6. It is narrower and exposed to the sounds of the raiders below, not a guaranteed stealth success: use characters' actual noise and visibility. There is no compulsory combat."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "A5 — Raider Shelf (combat, stealth or bargain)",
+              "entries": [
+                "{@b READ ALOUD:} {@i The tunnel widens into a cargo shelf. Cold water channels border both sides, and crates of salt and lamp oil are stacked behind old ship chains. Something heavy moves below the surface as wet claws click on stone.}",
+                "{@b MAP:} See 'S7 MAPS' directly above. 26 × 18 five-foot squares. West entrance from A4; east exit to A6. Two water strips along north and south edges, 10 feet deep at high tide. Central raised shelf, cargo pile granting Half Cover, chain-covered crossing constriction about 15 feet wide. The shelf drops five feet to the water; ladders are available or DC 10 Athletics climbs a blocked edge.",
+                "{@b TRAPS:} Two visibly suspended rope nets; a character may cut a net (AC 12, HP 5) with an attack or suitable tool. Falling net covers a 10-foot square. DC 13 Dexterity save or {@condition Restrained}; a creature can spend its action and succeed on DC 12 Strength or Dexterity check to free itself. A cut net affects ANY creature in that square, not just PCs. The traps do not secretly trigger without cause.",
+                "{@b ROSTER:} 2 {@creature Merrow|XMM} (CR 2, 450 XP each; DM positions M1/M2 in opposite channels) and 3 {@creature Sahuagin Warrior|XMM} (CR 1/2, 100 XP each; S1–S3 around crates). Total 1,200 XP. There are no built-in reinforcement waves. Roster changes only through earlier scouting, noise, movement or actual surviving opponents.",
+                "{@b ACTIONS:} Merrow harpoon exposed isolated targets, potentially pulling them toward the channel. Sahuagin flank injured targets to exploit Blood Frenzy. After fighting begins, apply the actual published 2024 movement, reach and conditions. The raiders guard profitable cargo rather than fight to extinction. They can retreat east if both Merrow fall or if a safe exit is offered. Opponents who survive and flee may reappear later as the SAME tracked creatures, not duplicates.",
+                "{@b PARLEY:} The Merrow speak Abyssal and Primordial (Aquan); Sahuagin speak Sahuagin. Translation magic, signs, credible threats or a bargain over stolen goods may avoid combat. Raiders understand cargo and territorial control; they know the deeper cistern is dangerous but do not know Jord or the Radiant Well. Failure to communicate never forces the party into a scripted attack.",
+                "{@b LOOT AND HAG HOOK:} The salvage holds 35 gp in mixed coins/jewelry, three sealed lamp-oil flasks, salt and a damaged ordinary signal whistle. A wrapped, nonmagical bronze harbor bell marked 'NORTH WATCH' is among the seized cargo. Nessa at A8 claims this bell as hers; whether her claim is truthful is not settled, but physically returning it is a concrete bargaining option. If the party never looks for it, they need not solve Nessa's problem.",
+                "{@b SHORTCUT CONSEQUENCES:} Party bypasses? Keep enemies where logic places them. Raiders surrendered? Allow collection of supplies with surrender terms honored. Loud battle? Some A8 occupants may hear a disturbance, but not learn exact PC positions or identities."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "A6 — Scout Niche (Calis and Holt)",
+              "entries": [
+                "{@b READ ALOUD:} {@i Behind a warped service door, a muffled voice answers your approach. A shielded lamp shines through the crack, illuminating a pair of shaking hands.}",
+                "{@b DOOR:} Jammed sliding panel; DC 13 Strength (Athletics), DC 14 Dexterity using thieves' tools, or an obvious effective lever with no roll. The narrow cubby is dry and defensible for a possible rest if the party secures the approaches.",
+                "{@b CALIS FEN:} Missing Crown scout, 5 HP, dehydrated but stable and able to walk with assistance. She is frightened, not hostile, and does not become a combatant. She will leave for the mainland if offered a safe route. Her partner Holt Senn died in the adjacent drainage during an attempted escape; retrieving his body is optional.",
+                "{@b CALIS — SAY:} {@i 'We made it under the island. I heard the claws in the water and Holt ran toward the old charts. I shut myself in here. I wasn't brave. I was alive.'}",
+                "{@b WHAT SHE KNOWS:} She saw Merrow/Sahuagin movement, heard a clawed creature in deep water and knows the route toward A7/A9. She may have overheard a strange old voice bargaining, but does not know Nessa's identity. No dragon, Jord, Radiant Well, royal conspiracy or knowledge outside what she witnessed. A fragment of Holt's chart indicates a jammed dry service hatch between A7 and A9.",
+                "{@b OUTCOMES:} Returning Calis and, if chosen, Holt's body provides evidence of the danger but is not automatically sufficient to complete the Crown's road-safety writ. She can leave on her own once the tunnel is secure. A narrow drain offers an alternate squeeze toward A8."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "A7 — Chart Room (treasure and OPTIONAL documents)",
+              "entries": [
+                "{@b READ ALOUD:} {@i The first dry office lies above the flood line. Old harbor charts curl across a stone table. One drawer is stuck fast, and a newer oilcloth satchel hangs from a broken drawer pull.}",
+                "{@b SPACE:} 20 × 25 feet, accessed through A6 or the narrow wall passage past A5. Old chart table, sealed cabinet, recent satchel recovered from Holt and a watertight chest. Searchable items have separate locations and checks: nobody needs to find the magical clues to claim treasure.",
+                "{@b OLD DOCUMENT:} A locked chart drawer (DC 13 Dexterity with thieves' tools or pry its hinge) contains the optional 'Extract from a Harbor Watch Log' reproduced in its own navigation heading below. This reports contradictory folklore of strange behavior. No author can prove a cause or identify the Well.",
+                "{@b CROWN DOCUMENT:} Holt's oilcloth satchel holds the optional 'Officer Circular' reproduced below. It calls generally for reports of unexplained magic and legends; it does not disclose any special knowledge about the Radiant Well, and it is separate from Venn's legitimate road-safety commission.",
+                "{@b PERMANENT TREASURE:} A watertight trunk holds a {@item Cloak of the Manta Ray|XDMG} (uncommon, requires attunement) and approximately 30 gp worth of nautical instruments. Open with the key recovered at A4, DC 14 Dexterity using thieves' tools, or five minutes prying. The cloak grants underwater breathing and 60-foot Swim Speed. Record the item only if taken; no player automatically acquires it.",
+                "{@b EXITS:} A8 through main passage; A9 through the jammed dry service hatch (DC 15 Strength or appropriate tools). The hatch lets players bypass the cistern if they can open and use it. A narrow drainage crawl from A6 connects to A8 and can admit Small characters easily or Medium characters squeezing with normal space rules."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "A8 — Flooded Cistern (Chuul; Nessa optional)",
+              "entries": [
+                "{@b READ ALOUD:} {@i A broad basin swallows the lamplight. Water touches the stone stairs and a heavy chain hangs over the far channel. Somewhere below, a shell scrapes rock; a wet, human-sounding voice speaks from a recess, but you cannot yet see its owner.}",
+                "{@b MAP AND FEATURES:} See 'S7 MAPS'. 24 × 18 five-foot squares. West and north stone ledges, central deep basin 12 feet deep, two ladders, overhead boom chain and eastern rise to A9. At the west valve, spend two actions working it, or an action and DC 14 Strength (Athletics), to temporarily uncover the western dry corridor. Announce likely effects before turning it. A4's main floodwheel also lowers exposed water by two feet over ten minutes.",
+                "{@b STOCK ROSTER:} 1 {@creature Chuul|XMM} (CR 4, 1,100 XP; DM token C), 2 {@creature Sahuagin Warrior|XMM} (CR 1/2, 100 XP each; S4/S5); total 1,300 XP. These are NOT a unified team. Sahuagin know the cistern is dangerous and try to steer intruders near the Chuul. Chuul protects its territory, investigates magic through its ordinary species sense, and may attack raiders as readily as PCs. A party using the ledge, valve, hatch or a retreat might avoid it.",
+                "{@b CHUUL TACTICS:} Move into 10-foot pincer reach, attack twice, grapple (escape DC 14), then use Paralyzing Tentacles against grappled creatures (DC 13 Constitution). Failure causes Poisoned with paralysis while Poisoned; the target repeats its save at the end of each turn and automatically recovers after one minute. Its sense is comparable to Detect Magic within 120 feet, NOT a secret Well tracker. Do not run it as a speaking, plotting foe: the human voice belongs to Nessa.",
+                "{@b NESSA BRINEVEIN:} {@creature Sea Hag|XMM}, CR 2/450 XP (H? on DM map), initially disguised/hidden in an air-pocket alcove. She wants wreck salvage and, specifically, the nonmagical NORTH WATCH harbor bell at A5. A party can offer the bell, safe passage and/or her goods in exchange for information about A9 or her withdrawal. She speaks Common, Giant and Aquan. She is self-interested and need not fight; if threatened, cornered or exposed, she can flee or use frightening abilities. If she joins the existing fight, the encounter totals 1,750 XP plus tracked surviving reinforcements from A5, if any.",
+                "{@b NESSA — PARLEY:} {@i 'They stole my little bell, the tide-thieves. Bring me what was taken, and I will tell you which iron door breathes dry air.'} She can identify the A7→A9 service hatch or reveal when the cistern's valve exposes the corridor. She does not know the Crown's wider search, Jord's role or the source of Bellweather magic.",
+                "{@b HAG WARNING:} Her exposed face can frighten nearby humanoids/beasts; Death Glare targets frightened creatures and can drop a target at 20 HP or fewer to 0 on failed DC 11 Wisdom save. A frightened target above 20 HP takes psychic damage instead. Telegraph the grotesque visage and attention before using these abilities. See complete linked stat block, including Illusory Appearance and Death Glare's recharge.",
+                "{@b TRACK SURVIVORS:} Raiders fleeing A5 do not respawn at full HP. If they logically entered the cistern, add their actual remaining bodies/HP/positions to the situation. Do not silently combine all monsters into an untelegraphed mandatory super-encounter.",
+                "{@b ENDING CHOICE:} If table time is ending, stop after the first unmistakable sight/sound of claws in the flooded hall, with player choices intact. If they bypass or negotiate, let them reach A9 rather than invent another guard wave."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "A9 — Lower South Gate and Handoff",
+              "entries": [
+                "{@b REVEAL:} {@i A thick iron gate closes the upper passage. Beyond its bars, narrow stairs climb into the old keep, and a dry watchroom lies just out of sight. There are no tracks indicating that wagons ever came through here.}",
+                "{@b ACCESS:} Heavy lower gate, inner opening wheel; DC 15 Strength (Athletics) to force after releasing the floodwheel, or use the A7 service hatch bypass. If the party has another credible solution, allow it. The route goes from the under-harbor tunnel into the island's old upper keep. No bridge, ferry or causeway.",
+                "{@b IMMEDIATE CONTINUATION:} The first watchroom is dusty, with sea-wet gear, a Crown scout's old chalk arrow and an abandoned watch stool. It is unoccupied on arrival unless actual survivors moved there. The stair continues onto the RETAINED upper Savin Keep map, which is not fully keyed for this session. This room provides a safe, tangible transition if the party reaches A9 earlier than expected; do not invent monster waves as a time filler.",
+                "{@b MISSION CHECK:} Securing A1–A9 is strong evidence of the raiding route being cleared but does not, by itself, establish that the entire keep cannot threaten mainland traffic. Check actual remaining raiders/escapees, upper approaches, and whether Crown verification by a road officer can honestly confirm safety. The 500 gp (or negotiated rate) and Pepper's service credit require verified completion at Koven House.",
+                "{@b NOT YET AWARDED:} An {@item Pearl of Power|XDMG} is merely a possible future upper-keep cache reward; it has not been placed in a keyed room or discovered. Do not award it during this session just because the party reaches A9."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S7 HANDOUT — Optional Old Harbor Watch Log",
+              "entries": [
+                "{@b PLAYER-FACING EXTRACT FROM A HARBOR WATCH LOG (A7):}",
+                "{@i Some crews returned from Bellwether with the same odd tales: dreams, tempers unaccountably changed, a feeling that decisions did not fully belong to them. Those who argued over it agreed on nothing else.}",
+                "{@i We recorded the stories, not their cause.}",
+                "{@b DM ONLY:} Undated eyewitness folklore. The author had no knowledge of the Radiant Well or its mechanism. Discoverable independently of all other documents."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S7 HANDOUT — Optional Crown Officer Circular",
+              "entries": [
+                "{@b PLAYER-FACING OFFICER CIRCULAR (A7):}",
+                "{@i Regional officers: collect first-hand reports of unexplained magical events, unusual artifacts, or persistent local legends.}",
+                "{@i Distinguish witness accounts from speculation. Forward copies to the royal registry.}",
+                "{@i Do not delay ordinary security or trade duties.}",
+                "{@b DM ONLY:} General intelligence-gathering instruction, unrelated to Venn's security writ. This does not mean the Crown knows the Well's location, properties or power."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S7 RUNNING THE CREATURES — 2024 Rules Reminders",
+              "entries": [
+                "{@b ALWAYS OPEN FULL MONSTER LINKS:} {@creature Merrow|XMM}, {@creature Sahuagin Warrior|XMM}, {@creature Chuul|XMM}, {@creature Sea Hag|XMM}. The linked official 2024 stat blocks are the rules source. The notes below are memory aids and tactics, NOT copied substitute stat blocks.",
+                "{@b MERROW (CR 2, AC 13, HP 45):} Amphibious; Swim 40 ft but sluggish land movement. Multiattack allows two attacks. Harpoon can pull a Large-or-smaller creature 15 feet toward the attacker on hit; Bite inflicts Poisoned through end of its next turn. Prefers water and isolated targets. Track the actual path through water and cover.",
+                "{@b SAHUAGIN WARRIOR (CR 1/2, AC 12, HP 22):} Swim 40; two Claw attacks; Blood Frenzy gives Advantage against creatures below maximum HP. Acid and Cold resistance; Aquatic Charge bonus-action swims directly toward a visible enemy; Shark Telepathy works with sharks only. Limited Amphibiousness means submersion at least every four hours. Can flank, but doesn't magically gain Pack Tactics.",
+                "{@b CHUUL (CR 4, AC 16, HP 76):} Immune to Poison and the Poisoned condition. Sense Magic within 120 ft otherwise resembles Detect Magic. Two 10-foot Pincer attacks can Grapple (escape DC 14); it also uses Paralyzing Tentacles against a grappled target (DC 13 Con). Failed save means Poisoned and Paralyzed while Poisoned; repeat save at end of turns, automatic recovery after one minute. Not an ally of sahuagin.",
+                "{@b SEA HAG (CR 2, AC 14, HP 52):} Uses Illusory Appearance/Disguise Self lasting up to 24 hours. Vile Appearance saves DC 11 Wisdom for Beast/Humanoid seeing true face and starting turn nearby; successful creatures gain temporary immunity. Death Glare (recharge 5–6) requires a Frightened creature within 30 ft to fail DC 11 Wisdom: 20 HP or less goes to 0, otherwise psychic damage. Coven Magic requires at least two hag allies: Nessa is ALONE, so no coven casting.",
+                "{@b TRACKING:} Position / current HP / conditions / escaped status, especially A5 survivors returning toward A8. No forced 'second phase' or secretly refilled monsters. If the players obtain tactical advantage with spells or the floodwheel, let that work.",
+                "{@b BUDGET CAUTION:} Five level-5 PCs: 2024 low 2,500 XP, moderate 3,750 XP, high 5,500 XP. A5 = 1,200 XP, A8 = 1,300 XP; Nessa present and fighting = 1,750 XP. These are BELOW the low budget. This is deliberate light-to-moderate raw enemy pressure, with movement/grapples adding risk. Do not label these 'hard' or 'playtested for this exact group.' If the party demolishes a fight rapidly, do not add hidden HP or arbitrary spawns.",
+                "{@b SESSION 7 PARTY CHECK:} Jarrock (Dragonborn Rogue), Aaron (Dhampir Fighter/Warlock), Arunem (World Tree Barbarian), Pepper (Light Cleric) and Detritus (Rock Gnome Wizard). Their actual level-5 sheet/spell choices need confirmation before any claimed exact DPR or survivability playtest. Pepper and Detritus may gain powerful third-level magic; Arunem gains Extra Attack if Barbarian 5; don't assume player tactics.",
+                "{@b PHYSICAL PULL:} 2 Large Merrow, 5 Sahuagin Warriors, 1 Large Chuul, 1 Sea Hag, 1 Calis token and 5 PCs. These are token or proxy requirements, NOT confirmed collection ownership. 36 × 48 TIDYBOSS mat fits each arena independently. Stone walls, scatter crates, stairs, ropes and blue dry-erase water markers suffice. The delivered Telltale Tavern is optional for Ledger House roleplay, not required below the harbor."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "S7 SESSION WRAP — Consequences and Ledger",
+              "entries": [
+                "{@b MARK ONLY WHAT ACTUALLY HAPPENS:} Long Rest and level-5 advancement, who signed the writ and for what rate, Della's wagon, whether scouts were rescued, who died or escaped at A5/A8, Nessa's bargain or fate, sluice state, whether the bell was taken or returned, document discovery, magic items actually claimed/assigned, status of upper keep and Crown road verification.",
+                "{@b WITNESS LIMITS:} Calis knows only what she encountered. Venn knows about the road and missing scouts. Neither knows the Weavehouse raid was done by the party; nobody discovers Jord's ultimate role or Radiant Well source through this adventure automatically.",
+                "{@b PLAYER AGENCY:} Repeated rounds of roleplay are okay. Compress Della's wagon and scout post if needed, but don't delete the consequences. Stealth, bargains, sabotage, short rests, retreat, magical solutions or skipping rooms can reshape the dungeon. Short night: end at A8's approach; fast night: reach A9 watchroom and preserve an unkeyed upper-keep boundary rather than invent a plot or monster wave.",
+                "{@b REWARDS STATUS:} Immovable Rod (A3) and Cloak of the Manta Ray (A7) are discoverable, not auto-received. Pearl of Power is NOT placed or granted. Crown's original payment is 500 gp total after independent road-safety verification. One paid service credit for Pepper on completion, not on signing."
               ]
             },
             {
@@ -1411,10 +1630,10 @@
                 "{@b Route (new prep outside the approved city map).} 12 road miles from Storen Gate to Savin Keep, about 4 hours on foot at normal pace before stops. Follow the wagon road away from Bellweather. Mile 4: the stalled wagon. Mile 9: the abandoned scout post. Mile 12: a side trail to the mainland tunnel arch overlooking Savin Keep's island. After a morning departure, ordinarily arrive early to midafternoon.",
                 "Mile 4 — The wagon. Della Rook, a short halfling teamster in a patched blue coat with a missing front tooth, keeps a thumb in her belt when she’s annoyed. An ordinary rut broke a wheel pin. She’s bringing salt and lamp oil from Bellweather to the villages beyond the keep, and plans to unload at a nearby farm until the road is safe. She’s lost two trips already. “The oil’s spoken for. The salt was meant for the pork they’ve already slaughtered.” She saw a large shape crossing the road near dusk yesterday and heard a mule scream, but couldn’t identify the creature.",
                 "Wagon resolution. Della has a spare pin and a sound wheel. If the party supports the axle with leverage or an appropriate spell, she fits it without a check (10 minutes in-world). Brute lift without leverage: DC 13 Strength (Athletics). On failure, Della and anyone willing unload the wagon and use her jack (25 minutes total). If the party passes, she unloads and fixes it herself later. If helped, she offers a water refill and marks the keep’s south approach on the back of the writ. No money or extra quest.",
-                "Mile 9 — Scout post. A low dry-stone shelter overlooks the wagon road. The bedrolls are gone, but there’s a Crown-marked mess tin and a wax slate under the capstone, left for a relief patrol. Anyone checking the shelter finds the slate: “Large shapes on the road after dusk. South door still stands. We’ll look from there at first light.” The note doesn’t name the creatures or explain what happened to the scouts. A character checking the muddy turnout with DC 13 Wisdom (Survival) can tell two sets of bootprints lead toward the keep. There’s no clear sign they came back. On failure the road and landmark are still obvious. Short on time: put this note at the roadside and skip the roll.",
+                "Mile 9 — Scout post. A low dry-stone shelter overlooks the wagon road. The bedrolls are gone, but there’s a Crown-marked mess tin and a wax slate under the capstone, left for a relief patrol. Anyone checking the shelter finds the slate: “Large shapes on the road after dusk. The lower service gate still stands. We’ll look down the tunnel at first light.” The note doesn’t name the creatures or explain what happened to the scouts. A character checking the muddy turnout with DC 13 Wisdom (Survival) can tell two sets of bootprints lead toward the keep. There’s no clear sign they came back. On failure the road and landmark are still obvious. Short on time: put this note at the roadside and skip the roll.",
                 "Optional stretch — The washed-out culvert beyond the post. The road is undercut for eight feet. The stock path gets the party around in 20 minutes with no check. A running jump that comfortably clears the gap reaches the far side. If a character takes the crumbling edge or a marginal landing under pressure, DC 13 Dexterity (Acrobatics). Failure slides them onto the muddy bank, soaks their pack and costs ten minutes to get back to the road. No damage. Run only if the table has time for another road choice.",
                 "Mile 12 — At the mainland tunnel spur. The wagon road turns along the mainland coast toward villages beyond the keep. A short side path leads to an arched old military tunnel descending under the harbor channel into the island's lower works. The same raiders who threaten the road use that tunnel to reach the mainland. Ask how the party proceeds; they can enter A1 onward in Session 7. No bridge, causeway, boat or ferry.",
-                "{@b Dungeon boundary.} Neither clue appears on the road or in the party’s writ. The old plan to stop outside the keep is superseded by the approved Session 7 dungeon entry. Keep the approved old folklore record and separate Crown information-gathering directive inside Savin Keep. Neither identifies the Radiant Well or establishes a royal survey program. Monster roster, interior key and placement of both documents remain Session 7 prep."
+                "{@b Dungeon boundary.} Neither clue appears on the road or in the party’s writ. The old plan to stop outside the keep is superseded by the approved Session 7 dungeon entry. Keep the approved old folklore record and separate Crown information-gathering directive inside Savin Keep. Neither identifies the Radiant Well or establishes a royal survey program. The new Session 7 lower tunnel roster, room keys and optional A7 documents are now prepared in the individual keyed entries. The upper keep remains future prep."
               ]
             },
             {
@@ -1520,11 +1739,11 @@
                 "{@b PLANNED TRANSITION:} The Weavehouse rescue and reunion are played. The Long Rest, genuine Crown commission, and road sequence remain preparation. Session 7 now enters the keep through the under-harbor military tunnel. The earlier 'stop at the south entrance' instruction was unplayed prep and is retired.",
                 "{@b CROWN ASSIGNMENT:} Savin Keep is occupied by monsters dangerous enough that ordinary Crown soldiers have not cleared it; clearing it would allow the Crown to resume taxation and commerce, and would also help real people whose trade and travel have been disrupted. The road, scouts, and Crown contract are keyed above. The UNDERGROUND ACCESS monster roster is now PREPARED for Session 7; upper keep still remains OPEN.",
                 "{@b DUNGEON FORMAT:} Savin Keep should be a traditional dungeon crawl for the level-5 party with meaningful exploration, multiple substantial monster encounters, and discoverable secrets. Reuse the established location and maps where practical. The new lower access A1-A9 has PREPARED details, mechanics, treasure and tactical zones; the original upper keep remains unkeyed for future prep.",
-                "{@b NEW ENCOUNTER PRIORITY — ESTABLISHED:} Use interesting, unusual monsters with memorable mechanics, movement, control, or terrain interactions rather than another sequence of ordinary guards or purely inflated HP. Match level-5 party capabilities and 2024 rules; exact monsters, tactics, and placements remain future Session 7 prep.",
+                "{@b NEW ENCOUNTER PRIORITY — ESTABLISHED:} Use interesting, unusual monsters with memorable mechanics, movement, control, or terrain interactions rather than another sequence of ordinary guards or purely inflated HP. Match level-5 party capabilities and 2024 rules; lower-tunnel monsters, tactics and placements are prepared in A1–A9; upper keep remains open.",
                 "{@b APPROVED CLUE 1 — HISTORICAL RECORD:} A genuinely old record preserved at Savin Keep recounts local Bellweather rumors of strange magic, potentially including the recurring folklore about influence over people's minds. It is folklore/testimony, not proof of a mechanism or knowledge of the Radiant Well.",
                 "{@b APPROVED CLUE 2 — CROWN DIRECTIVE:} A more recent Crown instruction directs personnel to gather accounts of unexplained magical phenomena, local legends, and unusual artifacts in the Bellweather region. The directive shows the Crown is searching for mysterious magic, not that it has identified the Radiant Well, located its source, measured it, or built magical surveying devices. No advance royal discovery or experiments are canon.",
                 "{@b DISCOVERY AND PLAYER KNOWLEDGE:} The players know rumors of mysterious magic, but do NOT know the Radiant Well is its source. They may discover one, both, or neither of these documents through dungeon exploration. The clues should suggest that the Crown is searching for something that may relate to the rumors, without giving away the answer. Do not make either clue a mandatory prerequisite for completing the Crown's contract.",
-                "{@b CANON BOUNDARY:} The Radiant Well is the underlying source of the magic the Crown wants to control, but the Crown itself does not know this. The nature/mechanism of the Well, the location of any access, and whether it can be controlled remain open. These clue concepts are approved for design; exact document text, placement and dungeon architecture are not yet written."
+                "{@b CANON BOUNDARY:} The Radiant Well is the underlying source of the magic the Crown wants to control, but the Crown itself does not know this. The nature/mechanism of the Well, the location of any access, and whether it can be controlled remain open. These clue concepts are approved for design; the two OPTIONAL document texts and placement are now keyed in A7; the upper keep architecture is still future prep."
               ]
             }
           ]
