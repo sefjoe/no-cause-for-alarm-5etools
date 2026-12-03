@@ -132,7 +132,13 @@ All of these are **real location anchors**, with **no old adventure plot carried
 
 Existing maps stay in the repository; Cardon Weavehouse has an explicitly revised one-mat Session 5 layout. Former monsters, inhabitants, loot assignments, predetermined character arcs, property disputes, Council commissions, opposition chains and finale scripts do not.
 
-## Session 7 expanded playtest — current v5.21 (December 3, 2026)
+## Possible first-time sixth player — December 3, 2026
+
+**POSSIBLE, NOT CONFIRMED:** The DM may have one additional LEVEL-5 CHARACTER at Session 7, played by someone who has NEVER played D&D before. The DM does not expect the newcomer to contribute like a tactically practiced sixth PC. **Keep the existing five-character encounter rosters** for A5, A8 and B4; do NOT automatically add monsters, increase HP, treat the guest as an optimized veteran, or change the core five-PC roster. The DM expects the party to accept Venn's genuine Crown job.
+
+The live 5etools JSON **v5.22** adds a navigable **S7 SIXTH PC — First-Time Player** section for a short first-turn guide, accessible contributions outside combat (wagon, flood wheel, Calis and signal stations), and realistic pacing. Actual attendance, character name, class, AC/HP/spells and connection to the party remain OPEN. No arrival, item, reward, or performance by this character is recorded as played. This is a conditional prep note, NOT a new campaign character canon lock. v5.21 B4 clustering and A8 Chuul concerns persist unchanged.
+
+## Session 7 expanded playtest — v5.21 (December 3, 2026)
 
 **PREPARATION TEST; NO PLAYED EVENTS.** User explicitly confirmed the party will **accept** Iona Venn's real Crown commission; decline branches should not be planned. The fully keyed v5.20 design (A1–A9 plus B1–B4) was tested across direct assault, stealth/sabotage, mixed-alert/negotiation and fastest-bypass paths. The complete DM-only findings are saved in **S7 STRESS PLAYTEST — Current v5.21** within Chapter 8 of the live JSON. This v5.21 version changes only playtest documentation, NOT the prepared encounter rosters or rewards.
 
@@ -180,4 +186,4 @@ The DM approved **two optional indirect documents inside the keep**, one old fol
 
 ## Where to pick up
 
-The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.21. The 5etools source ID remains NCFA.
+The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.22. The 5etools source ID remains NCFA.
