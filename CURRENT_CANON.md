@@ -21,6 +21,18 @@ Elowen returned to Tulcornix. **Her rescue arc is closed.** The played record, i
 
 Played events and the DM's explicit later decisions prevail over older outlines. World inhabitants have independent motives, schedules and knowledge. Preparing the world's *DNA* thoroughly is an established part of how the DM runs; do not substitute thin scene scripts for table-ready prep.
 
+## Locked long-arc decisions — December 3, 2026
+
+**ESTABLISHED / DM-ONLY.** The following are firm decisions for future NCFA story and encounter design. They are not discoveries the player characters have made and do not change played history.
+
+- **Crown ignorance of the Radiant Well:** The Crown seeks strange or ancient power reported in and around Bellweather, but does **not** know the Radiant Well is the source; it does **not even know the Well has power**. The Crown's actual exploitation and cruelty are independent of this ignorance. Do not give royal NPCs knowledge, surveys, or experiments identifying the Well without subsequent play or an explicit DM decision.
+- **Jord is the ultimate BBEG:** Jord is secretly corrupt and has been so from the beginning. He brokered the sale of Bellweather between its former Council and the Crown, and makes money brokering sales of goods produced by the Crown's indentured workers. He genuinely likes the party and values their friendship while hedging his bets between them and the Crown. His business and friendship are real; they do not make him innocent. He did **not** orchestrate Tulcornix's request to rescue Elowen, and the party's successful Weavehouse raid remains its own accomplishment. No evidence connects the party to that raid.
+- **The Stucky Crown remains independently evil:** King Hendrix, Prince Reginald, Princess Narcia and their administration are ruthless and exploitative by their own decisions. Jord's hidden agenda must not turn the Crown into innocent puppets or undo its responsibility for fabricated debt and forced servitude.
+- **A major dragon in the campaign finale:** The eventual endgame must include a **big dragon** as a climactic encounter. Species, age, personality, lair, connection to Jord and precise place in the finale are **OPEN**. Do not presume Jord is secretly the dragon or that he commands it.
+- **More interesting monsters going forward:** Starting with Savin Keep, prioritize distinctive creatures and encounters with unusual mechanics, tactical choices, interactive terrain, movement, control or other memorable behavior. The party is damage-heavy; challenge them through encounter design, not arbitrary HP inflation or unfair counters. Exact encounters and monster rosters remain **OPEN** until prepped.
+
+**Still OPEN:** What Jord knows of the Radiant Well (if anything), what he believes he can gain from the Crown's search, the Well's mechanism or access, the exact betrayal and dragon setup, and how the party ultimately responds. No new clues, villain knowledge, or outcomes have been retroactively added to played sessions.
+
 ## Bellweather now
 
 The city's Council sold Bellweather to the Crown while the party was at Kellan's Well. The Council, **including Perrin Cardon**, left. The characters did not cause the sale.
@@ -69,7 +81,7 @@ Brakkus is a retired half-orc **Oath of Devotion paladin of Oghma**. His Hall of
 
 Brakkus **knows Aaron is a dhampir**. In Session 5, he agreed not to reveal Aaron’s nature to others. Brakkus implied **Oghma might have brought Aaron to Ledger House**, but divine intervention is *not* established.
 
-Brakkus told the party a legend concerning possible mind-influencing magic in Bellweather. **DM ONLY:** the real magical phenomenon behind that legend is the **Radiant Well**, which exists **below the surface**. Brakkus and the party do not know its identity or location. The power's exact workings, entry route, and any royal knowledge or involvement are OPEN. The abandoned possessing-villain plot is **not active canon**.
+Brakkus told the party a legend concerning possible mind-influencing magic in Bellweather. **DM ONLY:** the real magical phenomenon behind that legend is the **Radiant Well**, which exists **below the surface**. Brakkus and the party do not know its identity or location. The power's exact workings and entry route are OPEN. The Crown explicitly does not know the Radiant Well is the source of the ancient magic and does not know the Well has power. The abandoned possessing-villain plot is **not active canon**.
 
 ## Played campaign history
 
