@@ -132,6 +132,16 @@ All of these are **real location anchors**, with **no old adventure plot carried
 
 Existing maps stay in the repository; Cardon Weavehouse has an explicitly revised one-mat Session 5 layout. Former monsters, inhabitants, loot assignments, predetermined character arcs, property disputes, Council commissions, opposition chains and finale scripts do not.
 
+## Session 7 5etools implementation — December 3, 2026
+
+**PREPARED / UNPLAYED:** Chapter 8 in the active `No_Cause_for_Alarm_5etools_CURRENT.json` is now **v5.17**. The Session 7 content from the former eight-page DM PDF and optional document handouts has been consolidated INTO 5etools as nine separate, navigable room headings **A1–A9**. A new maps heading embeds six repository-hosted SVGs: lower-access connection schematics (DM and player), A5 tactical maps (DM/player), and A8 tactical maps (DM/player). The original upper Savin Keep map assets remain untouched.
+
+Ported material includes location read-aloud text, room geometry, bypasses and flood controls, creature tactics and 2024 links/conditions, scout Calis's dialogue, full texts of both optional indirect documents, loot decisions, DM table setup and session-wrap ledger. Nessa's optional bell bargain is now actionable: a mundane NORTH WATCH harbor bell is among the stolen cargo in A5. These are **new prepared details only**; they were not played, and the DM may revise them.
+
+**Boundaries and verification:** All 24 chapter titles and contents headings were verified in JSON, all nine room headings were verified unique, and the six GitHub SVG files were read back. Actual import and map rendering **in the user's 5etools browser/tablet have not been personally verified**. The original upper-keep floor is still not fully keyed; entering its watchroom via A9 is the prepared Session 7 handoff. Individual encounter difficulty has not been rigorously simulated with the final level-5 character sheets. Do NOT claim final upper-keep completion or actual playtesting.
+
+The **live 5etools import/update URL** remains `https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/No_Cause_for_Alarm_5etools_CURRENT.json`. No PDF is needed for Session 7.
+
 ## Session 7 prep - Beneath Savin's Keep (December 3, 2026)
 
 **PREPARED, not played.** The DM approved a 3-4 hour next session that **enters Savin's Keep**, rather than stopping at the doorway. The first encounter area is an underground military access tunnel joining mainland and island. Savin's Keep stays on its island guarding Bellweather's harbor; no bridge, causeway or boat is the intended access. The **wagon road remains on the mainland and continues toward villages**. Its mile-12 spur leads down to the tunnel on foot. Monsters emerging from the island's lower chambers raid the mainland road, so eliminating their threat restores safety for wagon traffic without unrealistically moving wagons down stairs beneath the sea.
@@ -146,4 +156,4 @@ The DM approved **two optional indirect documents inside the keep**, one old fol
 
 ## Where to pick up
 
-The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.16. The 5etools source ID remains NCFA.
+The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.17. The 5etools source ID remains NCFA.
