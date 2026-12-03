@@ -10,7 +10,13 @@
 - [Raw 5etools homebrew import and update URL](https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/No_Cause_for_Alarm_5etools_CURRENT.json)
 - [Current canon and session handoff](CURRENT_CANON.md)
 
-Session 6 closed the Cardon Weavehouse rescue. The played record is in Chapter 7. The Crown commission and road to Savin Keep are prepared in Chapter 8. Played events and confirmed DM decisions take priority over old prep.
+Session 6 closed the Cardon Weavehouse rescue. The played record is in Chapter 7. The Crown commission, mainland road and keyed A1–A9 lower tunnel of Savin Keep are prepared in Chapter 8 of live v5.17. Original upper-keep maps are retained; its remaining rooms are still future work. Played events and confirmed DM decisions take priority over old prep.
+
+## Session 7: directly in 5etools
+
+Chapter 8 contains **Beneath Savin's Keep** (v5.17), with nine navigable keyed room entries, a full lower access route schematic, two tactical maps in both DM and player versions, monster links and tactics, optional document handouts, loot and consequences. All new map assets are in `img/dm/` and `img/player/`. Import the raw live JSON above for updates, **not the older PDFs**.
+
+The lower dungeon is prepared but has not been playtested against finalized level-5 PCs or live-tested in the user's 5etools browser; the upper keep remains partially unkeyed.
 
 ## Weavehouse encounter reference
 
