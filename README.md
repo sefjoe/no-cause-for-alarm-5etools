@@ -14,9 +14,9 @@ Session 6 closed the Cardon Weavehouse rescue. The played record is in Chapter 7
 
 ## Session 7: directly in 5etools
 
-Chapter 8 contains **Beneath Savin's Keep** (v5.17), with nine navigable keyed room entries, a full lower access route schematic, two tactical maps in both DM and player versions, monster links and tactics, optional document handouts, loot and consequences. All new map assets are in `img/dm/` and `img/player/`. Import the raw live JSON above for updates, **not the older PDFs**.
+Chapter 8 contains **Beneath Savin's Keep** (v5.18), with nine navigable keyed room entries, a full lower access route schematic, two tactical maps in both DM and player versions, monster links and tactics, optional document handouts, loot and consequences. All new map assets are in `img/dm/` and `img/player/`. Import the raw live JSON above for updates, **not the older PDFs**.
 
-The lower dungeon is prepared but has not been playtested against finalized level-5 PCs or live-tested in the user's 5etools browser; the upper keep remains partially unkeyed.
+Playtest findings are in the navigable **S7 PLAYTEST — DM Only** heading in Chapter 8. The scenarios are simulated using representative level-5 capabilities, not finalized PC sheets. The upper keep remains unkeyed, and the browser import/render has not been verified.
 
 ## Weavehouse encounter reference
 
