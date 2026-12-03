@@ -1,5 +1,9 @@
 # No Cause for Alarm — 5etools Assets
 
+## Delivery format — 5etools first
+
+**All NCFA session preparation is delivered in the active 5etools homebrew adventure JSON. PDFs are NOT the default DM format.** Maintain complete navigable chapter entries, keyed maps, NPCs, combat references, treasure and encounters in 5etools itself. Only create PDFs if expressly requested. See [Current Canon](CURRENT_CANON.md#dm-delivery-format--required) for the full table-ready standard.
+
 ## Active campaign
 
 - [Live 5etools adventure JSON](No_Cause_for_Alarm_5etools_CURRENT.json)
