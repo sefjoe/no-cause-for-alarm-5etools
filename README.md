@@ -10,13 +10,13 @@
 - [Raw 5etools homebrew import and update URL](https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/No_Cause_for_Alarm_5etools_CURRENT.json)
 - [Current canon and session handoff](CURRENT_CANON.md)
 
-Session 6 closed the Cardon Weavehouse rescue. The played record is in Chapter 7. The Crown commission, mainland road and keyed A1–A9 lower tunnel of Savin Keep are prepared in Chapter 8 of live v5.17. Original upper-keep maps are retained; its remaining rooms are still future work. Played events and confirmed DM decisions take priority over old prep.
+Session 6 closed the Cardon Weavehouse rescue. The played record is in Chapter 7. The Crown commission, mainland road and keyed A1–A9 under-harbor passage AND B1–B4 upper southworks annex of Savin Keep are prepared in Chapter 8 of live v5.20. Original upper-keep maps are retained; other upper-keep rooms remain future locations. Played events and confirmed DM decisions take priority over old prep.
 
 ## Session 7: directly in 5etools
 
-Chapter 8 contains **Beneath Savin's Keep** (v5.18), with nine navigable keyed room entries, a full lower access route schematic, two tactical maps in both DM and player versions, monster links and tactics, optional document handouts, loot and consequences. All new map assets are in `img/dm/` and `img/player/`. Import the raw live JSON above for updates, **not the older PDFs**.
+Chapter 8 contains **Beneath Savin's Keep** (v5.20), with 13 navigable keyed rooms (A1–A9, B1–B4), five map pairs (10 DM/player SVGs), official 2024 creature links including the Sahuagin Baron, read-aloud text, scout dialogue, optional document handouts, interactive objectives, treasures, branching outcomes and a concrete raid-ending mission resolution. All new map assets are in `img/dm/` and `img/player/`. Import the raw live JSON above for updates, **not the older PDFs**.
 
-Playtest findings are in the navigable **S7 PLAYTEST — DM Only** heading in Chapter 8. The scenarios are simulated using representative level-5 capabilities, not finalized PC sheets. The upper keep remains unkeyed, and the browser import/render has not been verified.
+Revised scenario walk-throughs are in **S7 REVISED PLAYTEST — DM Only (v5.20)**; older v5.17 findings remain explicitly archived. The party is expected to accept the Crown contract. The keyed upper southworks annex resolves the prior bypass dead-end. These are modeled scenarios, not exact finalized-PC combat simulations. Real browser/tablet import and SVG rendering still need checking. The other rooms in the original upper keep remain unkeyed and aren't required for this raid mission.
 
 ## Weavehouse encounter reference
 
