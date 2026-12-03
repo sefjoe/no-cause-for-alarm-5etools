@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.14",
+        "version": "5.15",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1794808501,
-        "_dateLastModifiedHash": "ncfa-v5.14-session-6-played-record"
+        "dateLastModified": 1796315400,
+        "_dateLastModifiedHash": "ncfa-v5.15-jord-dragon-monster-design-canon"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1794808501,
-    "_dateLastModifiedHash": "ncfa-v5.14-session-6-played-record"
+    "dateLastModified": 1796315400,
+    "_dateLastModifiedHash": "ncfa-v5.15-jord-dragon-monster-design-canon"
   },
   "adventure": [
     {
@@ -190,6 +190,8 @@
           "name": "Appendix A: Canon Ledger and Open Decisions",
           "headers": [
             "Campaign Checkpoint — After Session 6",
+            "Long-Arc Villain and Crown — ESTABLISHED / DM ONLY",
+            "Dragon Finale and Encounter Design — ESTABLISHED / DM ONLY",
             "Explicitly OPEN"
           ]
         },
@@ -1452,6 +1454,7 @@
                 "{@b PLANNED TRANSITION:} The Weavehouse rescue and reunion are played. The Long Rest, genuine Crown commission, and road sequence remain preparation. The road sequence stops at the south entrance.",
                 "{@b CROWN ASSIGNMENT:} Savin Keep is occupied by monsters dangerous enough that ordinary Crown soldiers have not cleared it; clearing it would allow the Crown to resume taxation and commerce, and would also help real people whose trade and travel have been disrupted. The road, scouts, and Crown contract are keyed above. The monster roster and specifics of the keep’s occupation are open.",
                 "{@b DUNGEON FORMAT:} Savin Keep should be a traditional dungeon crawl for the level-5 party with meaningful exploration, multiple substantial monster encounters, and discoverable secrets. Reuse the established location and maps where practical. The dungeon layout, monsters, traps, treasure and outcomes are NOT yet locked.",
+                "{@b NEW ENCOUNTER PRIORITY — ESTABLISHED:} Use interesting, unusual monsters with memorable mechanics, movement, control, or terrain interactions rather than another sequence of ordinary guards or purely inflated HP. Match level-5 party capabilities and 2024 rules; exact monsters, tactics, and placements remain future Session 7 prep.",
                 "{@b APPROVED CLUE 1 — HISTORICAL RECORD:} A genuinely old record preserved at Savin Keep recounts local Bellweather rumors of strange magic, potentially including the recurring folklore about influence over people's minds. It is folklore/testimony, not proof of a mechanism or knowledge of the Radiant Well.",
                 "{@b APPROVED CLUE 2 — CROWN DIRECTIVE:} A more recent Crown instruction directs personnel to gather accounts of unexplained magical phenomena, local legends, and unusual artifacts in the Bellweather region. The directive shows the Crown is searching for mysterious magic, not that it has identified the Radiant Well, located its source, measured it, or built magical surveying devices. No advance royal discovery or experiments are canon.",
                 "{@b DISCOVERY AND PLAYER KNOWLEDGE:} The players know rumors of mysterious magic, but do NOT know the Radiant Well is its source. They may discover one, both, or neither of these documents through dungeon exploration. The clues should suggest that the Crown is searching for something that may relate to the rumors, without giving away the answer. Do not make either clue a mandatory prerequisite for completing the Crown's contract.",
@@ -2328,10 +2331,28 @@
             },
             {
               "type": "entries",
+              "name": "Long-Arc Villain and Crown — ESTABLISHED / DM ONLY",
+              "entries": [
+                "{@b CROWN IGNORANCE:} The Crown is searching for Bellweather's strange ancient magical power, but DOES NOT KNOW that the Radiant Well is the source and DOES NOT KNOW the Well has power. Its own ruthlessness, fabricated debts, forced labor and political decisions are real, not a charade engineered by Jord.",
+                "{@b JORD — FINAL BBEG:} Jord is the campaign's ultimate Big Bad Evil Guy and has secretly been corrupt throughout the events already played. He helped broker the sale of Bellweather between the Council and the Stucky Crown, and earns money brokering sales of goods manufactured by the Crown's indentured servants. The Crown remains independently responsible for its cruelty.",
+                "{@b JORD AND THE PARTY:} Jord genuinely likes the adventurers, considers their relationship valuable and hedges his bets between the party and the Crown. Friendly encounters, his real business, his 20% shop discount and his gifted Hat of Disguise remain genuine, not retrospectively faked. His presence when Tulcornix requested Elowen's rescue does not mean he orchestrated it. The party independently planned and accomplished the raid; nothing ties them to it.",
+                "{@b STILL OPEN:} Jord's precise knowledge or beliefs about the Radiant Well, his endgame use for ancient power, the timing and circumstances of revelation, and his reaction to the party remain undecided. Do not retroactively make him omniscient or remove player agency."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Dragon Finale and Encounter Design — ESTABLISHED / DM ONLY",
+              "entries": [
+                "{@b FINALE DRAGON:} A BIG DRAGON is required as a major climactic element of the campaign's endgame. Its type, age, lair, agenda, connection to Jord and exact role in the final sequence are OPEN. Neither a dragon transformation for Jord nor a dragon under his control is assumed.",
+                "{@b MONSTER DESIGN GOING FORWARD:} Starting with Savin Keep, give the party more interesting, distinctive monsters. Favor unusual powers, varied tactical roles, interactive terrain, surprising movement, control effects and creatures with motives or behavior beyond a static hit-point exchange. Account for the five-person party's strong damage output while preserving fair telegraphs, agency and 2024 rules accuracy. Do not increase difficulty solely by inflating hit points. Exact creature selections are OPEN until an encounter is designed."
+              ]
+            },
+            {
+              "type": "entries",
               "name": "Explicitly OPEN",
               "entries": [
                 "Exact custody papers for Pepper and details of the developing resistance. The DM confirmed no evidence ties the party to the Weavehouse raid.",
-                "The Radiant Well's mechanism, access and full relationship to future sites; how the Crown intends to find or control the mysterious Bellweather magic it seeks; and what, if anything, it has found so far. Neither the Crown nor the PCs know the Radiant Well is the source.",
+                "The Radiant Well's mechanism, access and relationship to future sites; how the Crown will pursue the ancient magic it seeks; and what, if anything, it has found so far. The Crown does NOT know that the Radiant Well is the power's source or that the Well has power. The PCs and Brakkus do not know the Well's role. Jord's precise knowledge of the Well is OPEN.",
                 "The party's eventual relationship with the Stucky monarchy and all future chapter events.",
                 "Character destinies and unresolved backstories unless the players establish them."
               ]
