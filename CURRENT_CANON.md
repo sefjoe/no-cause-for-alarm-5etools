@@ -14,6 +14,29 @@ Do **not** create or substitute PDF DM packets, PDF adventure books, or a collec
 
 **Table-ready means:** playable and navigable from 5etools without relying on a separate PDF; complete keyed area content, actionable NPC responses, 2024 mechanics and available statblock references, maps (including new sections), treasure, branching outcomes, and at-table decisions, plus combat playtesting as needed. Preserve played history and distinguish PREPARED details from PLAYED. Don't claim a session is fully ready before this standard is met.
 
+## Permanent NCFA session-readiness requirements — revised December 3, 2026
+
+These are the DM's binding **per-session** preparation standards. They supersede earlier, looser assumptions that three fitting maps or optional abstract tokens satisfy readiness.
+
+1. **Live 5etools:** Complete navigable adventure maintained directly in the main `No_Cause_for_Alarm_5etools_CURRENT.json`; no default PDFs. A separate detailed DM run sheet is **NOT required**.
+2. **NPC readiness:** Appearance, intent, what each knows and does not know, concise roleplay cues, fair responses to unexpected questions and negotiation, and coherent surrender/withdrawal.
+3. **Encounter completeness and 2024 RAW:** Accurate linked 2024 monsters, triggers, positions, tactics, terrain checks, conditions, movement, sight, alarms, retreat, and objective reactions.
+4. **Playtesting:** Audit branching paths, actual party abilities when sheets exist, action economy, strong spells, encounter pacing, resource attrition, first-time guest and unpredictable plans; distinguish modeled from truly tested.
+5. **Exact numbered miniature pull:** Use the user's indexed 161-entry Arcknight binder manifest, with physical number_label AND binder page/side/pocket, exact count, size, identified realistic stand-in where the exact monster is not owned; never invent tokens.
+6. **ONE drawn physical location MAXIMUM PER SESSION** on the owner's TIDYBOSS 36×48 one-inch mat. **Prefer that one scene to be reusable for multiple encounters** through enemies, movement or objectives; all other scenes, including their fights, use theater of the mind. No second drawn combat map, drawing during play, erasing to replace a location, or arranging three drawn scenes on one mat. **Sole exception:** the owned Dungeons Co. Telltale Tavern pop-up may deploy as **Ledger House** because it is quick to assemble. It is NOT a general extra battlefield for Savin Keep or other dungeons.
+7. **Physical terrain/equipment pulls:** Only owned terrain, minis/stands, existing marker case, 36×48 mat, condition rings, AoE templates, and necessary equipment; give an encounter-specific placement plan that minimizes setup/repacking.
+8. **Player agency:** Combat, parley, stealth, rescue, bypass, betrayal, improvise, rest or retreat should not break the prepared geography or plot; no essential clue/entrance behind a single failed check; factions know only what they really learn.
+9. **Rewards, previous played state and closing conditions:** Distinguish loot from patron pay and service credit; specify how mission success/failed or delayed verification works, and never retcon PREPARED as PLAYED.
+10. **Live technical + tabletop verification:** Validate JSON and TOC, named creature/item references, DM/player map correspondence and physical space, exact binder-number lookups, one-map constraint, plausible test routes, and import/render in actual 5etools when available. Do not claim unperformed browser/tablet testing.
+
+**Readiness states:** In Preparation (essential work missing), Ready for Final Audit (content prepared but checks remain), Ready to Run (all required elements demonstrated; no basic missing details to invent or locate). This is a strict gate, not a mere story-writing checklist.
+
+### Session 7 compliance — current v5.28, PREPARED only
+
+The live Chapter 8 now starts with the post-Weavehouse state, Iona Venn's genuine Crown contract, player writ and mainland wagon road. It contains all 13 keyed A1–A9/B1–B4 rooms and a one-map B4 battle plan (24×18), while A5 and A8 are theater-of-the-mind encounters with reference-only digital maps. A8's player and DM SVGs show a dry north-ledge-to-A9 stair. A1 is explicitly LOCKED with several valid ways inside. Faction alarms/rest, Edda Marn's Crown certification, the optional sixth 100-gp signatory, NPC responses, physical owned-terrain pull and a 16-entry exact NUMBERED binder/proxy pull are keyed near the chapter's start.
+
+Historical v5.17–v5.24 playtests and old run-of-show are preserved OUTSIDE the live chapter at `archive/NCFA_Session7_Prior_Playtests_Through_v5.24.md`. The current chapter has a new v5.28 one-map rehearsal. **No session 7 outcome has been played.** Source-level JSON/TOC and image-asset checks do not replace a literal user tablet import or completed level-5 sheet review.
+
 ## Latest played checkpoint — Session 6
 
 The party cleared Cardon Weavehouse after about three hours at the table. The building was empty at the end. Pepper burned the files with Fire Bolt. Jarrock and Aaron drew the Iron Covenant symbol in Jaroood’s office to direct Crown suspicion away from the party. **Nothing ties the party to the raid.**
@@ -196,4 +219,4 @@ The DM approved **two optional indirect documents inside the keep**, one old fol
 
 ## Where to pick up
 
-The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.24. The 5etools source ID remains NCFA.
+The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.28. The 5etools source ID remains NCFA.
