@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.29",
+        "version": "5.30",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796396939,
-        "_dateLastModifiedHash": "ncfa-v5.29-combined-tideworks-map"
+        "dateLastModified": 1796397011,
+        "_dateLastModifiedHash": "ncfa-v5.30-full-tideworks-map-9routes-test"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796396939,
-    "_dateLastModifiedHash": "ncfa-v5.29-combined-tideworks-map"
+    "dateLastModified": 1796397011,
+    "_dateLastModifiedHash": "ncfa-v5.30-full-tideworks-map-9routes-test"
   },
   "adventure": [
     {
@@ -145,7 +145,7 @@
             "B4 — Signal Terrace and Baron Vorresh (climactic choice)",
             "S7 RUNNING THE CREATURES — 2024 Rules Reminders",
             "S7 SESSION WRAP — Consequences and Ledger",
-            "S7 GEOMETRY AUDIT — v5.29 Tideworks Bastion (CURRENT; PREP ONLY)",
+            "S7 EXACT-MAP REHEARSAL — v5.30 Tideworks Bastion (CURRENT; NOT PLAYED)",
             "Savin Keep — Interior Maps (Future Session)",
             "Savin Keep — Legacy Map and Scenario Notes",
             "Savin Keep — Approved Dungeon Direction (Future Session)"
@@ -1375,7 +1375,7 @@
               "name": "SESSION 7 — Scope and Canon Boundaries (Not a Separate Run Sheet)",
               "entries": [
                 "{@b CURRENT APPROVED SCOPE:} Start at Ledger House after Session 6. The rescued Elowen is with Tulcornix; no Elowen scene. Take the planned Long Rest and level up five PCs to level 5, if not already done in actual play. Iona Venn offers the genuine Crown writ; take the already-prepared mainland wagon road (which continues past the keep's tunnel spur to the villages) and enter Savin's Keep through a mainland UNDERGROUND TUNNEL reaching the island fortress's lower south works. Play 3-4 hours, with an optional cliffhanger. This supersedes the unplayed old plan to end outside the keep. The commission's wagon road is on the mainland; the monsters emerge from the island access to attack it, so the party does not need to route carts through the stairs.",
-                "{@b GEOGRAPHY:} Savin Keep is on its island guarding Bellweather's harbor. The mainland wagon road passes the tunnel spur at mile 12 and continues toward villages beyond the keep. Wagons stay on the MAINLAND road; monsters based inside the island keep have been raiding the road, making travel dangerous. A short walking spur leads to an old military supply tunnel under the channel into the keep's lower southern chambers. No causeway, bridge or ferry. The mission is to eliminate attacks so wagons can continue on the mainland, NOT to move wagons through steps under the harbor. The original Savin Keep DM/player maps remain the upper keep; the newly keyed underground access and lower cistern are a supplement, not a rewrite of the approved map.",
+                "{@b GEOGRAPHY:} Savin Keep is on its island guarding Bellweather's harbor. The mainland wagon road passes the tunnel spur at mile 12 and continues toward villages beyond the keep. Wagons stay on the MAINLAND road; monsters based inside the island keep have been raiding the road, making travel dangerous. A short walking spur leads to an old military supply tunnel under the channel into the keep's lower southern chambers. No causeway, bridge or ferry. The mission is to eliminate attacks so wagons can continue on the mainland, NOT to move wagons through steps under the harbor. The original Savin Keep DM/player maps remain the upper keep; the single newly keyed island Tideworks Bastion combines the old southern access, cargo, cistern, winch and signal areas without altering the retained broader legacy upper-keep image.",
                 "{@b WORLD RULES:} The Crown does not know the Radiant Well has power or that it is the source of strange magic; Jord is not involved in this commission. Jord is the ultimate BBEG in the longer campaign, but this is an independent coastal threat. The Crown remains corrupt and dangerous in its own right. Keep optional magic documents indirect.",
                 "{@b CONTRACT ACCEPTANCE:} Players are expected to accept Venn's offer. Do not spend prep or table time on an alternate refusal storyline. Negotiating payment and discussing the Crown's motives remain available as described in Venn's current briefing. The adventure proceeds to the established mainland route after the party accepts.",
                 "{@b DUNGEON COMPLETION SCOPE:} B1–B4 provide the ready-to-run culmination of the road-raider operation; the pre-existing broad upper-keep map remains an optional future location, not a mandatory unexplored floor to clear for Venn's specific road-safety contract. Players may pursue deeper mysteries later, but do not require it for this job.",
@@ -1731,13 +1731,16 @@
             },
             {
               "type": "entries",
-              "name": "S7 GEOMETRY AUDIT — v5.29 Tideworks Bastion (CURRENT; PREP ONLY)",
+              "name": "S7 EXACT-MAP REHEARSAL — v5.30 Tideworks Bastion (CURRENT; NOT PLAYED)",
               "entries": [
                 "{@b CHANGE OF MAP DESIGN:} The 44×32 Tideworks Bastion supersedes v5.28's 24×18 B4-only mat and theater-of-the-mind A5/A8 fights. All three encounters, the independent hag, winches, stores and signal dais now occupy ONE physical location. Previous v5.28 scene keys were archived separately before overwrite. Mainland A1–A4 + 600-foot tunnel are still off-map.",
                 "{@b SCRIPTED POSITION VALIDATION:} There are 12 total potential hostile standees (7 Sahuagin Warriors, 2 Merrow, 1 Chuul, 1 independent Sea Hag and 1 Baron) with coordinates. All occupied footprints are inside C1–44/R1–32 and DO NOT OVERLAP. All four Large creatures have 2×2 placements (M1, M2, CH, BR). No new actors, hit points, magic items or rewards are created by making the map bigger.",
                 "{@b BOSS FIREBALL GEOMETRY:} BR x40–41/y10–11, G1 x31/y5, G2 x36/y22. Their minimum occupied-space separations are ~44.7, ~52.2 and ~82.5 ft, so a 20-ft-radius Fireball cannot touch any TWO at their normal stations. A quarter-cell scan of 22,833 candidate spell centers found maximum ONE of the three affected. They can move; do not claim these distances always hold after initiative.",
                 "{@b CONNECTION LOGIC:} W1 west tunnel goes to cargo. W2 alternative entrance reaches A6/A7 along dry high walkway. West service walk has a 15-ft gap C23–25/R3–6, allowing normal jumping/creative bypass or A7 DC15 hatch returning at H beyond A9. A5 cargo→B2/B3 uses the C25 wall opening, B3→B4 uses ST3, and A8 east wet basin→upper works uses dry ST4. The bulkhead remains OFF-MAP on mainland, remote B2 controls do not teleport people.",
-                "{@b REMAINING TESTS:} Combined-location combat sequencing, full retreat/chase clock, final level-5 sheets and the possible newcomer remain to be playtested against THIS new layout; prior v5.24 damage-model percentages refer to the old B4 map and must not be reused as new victory probabilities. Live SVG rendering in the user's actual 5etools browser and physical mat/base fitting are also not yet verified. Status: PREPARED MAP, NOT FULL SESSION APPROVAL."
+                "{@b REMAINING TESTS:} Combined-location combat sequencing, full retreat/chase clock, final level-5 sheets and the possible newcomer remain to be playtested against THIS new layout; prior v5.24 damage-model percentages refer to the old B4 map and must not be reused as new victory probabilities. Live SVG rendering in the user's actual 5etools browser and physical mat/base fitting are also not yet verified. Status: PREPARED MAP, NOT FULL SESSION APPROVAL.",
+                "{@b ROUTE VALIDATION — NINE PHYSICAL PATHS:} On the combined 44×32 square walkability grid, with crates, collapsed north gap, four partial walls and water categories accounted for, path checks passed 9/9: W1→cargo (10 cells); W1→B2 winch (30); B2→B3 stores (6); B3→B4 signal (16); W2→A6 niche (12); A6→A7 chart room (7); A7 hatch exit H→B2 winch (7); basin→east stair by swim (13); and east stair→B2 controls on dry ground (10). These distances count grid steps in simplified terrain; in play use individual movement/conditions, walls and height. The A7 concealed hatch itself is an OFF-MAP link, not a free across-map teleport.",
+                "{@b FIREBALL AND FOOTPRINT VALIDATION:} All 12 hostile starting rectangles are disjoint, in bounds; M1/M2/CH/BR have 2×2 Large footprints. Boss-guard minimum occupied-space separations are 44.72/52.20/82.46 ft, so a 20-ft-radius circle hits no more than ONE of BR/G1/G2 at default positions; a quarter-square scan checked 22,833 candidate centers. This does not show every player spell or initiative outcome will be easy or hard.",
+                "{@b END-TO-END TABLE CONDITIONS:} No split tactical maps remain in the active chapter's map galleries, and the opening road/commissions, optional A6/A7 off-map rooms, existing handouts, A3 Rod/A7 Cloak/B4 Pearl, realistic NPC knowledge, B2 return-to-mainland bulkhead steps, and named XP rosters remain prepared. Full six-PC sheet-specific balancing, true group pacing and the actual 5etools tablet import/render are NOT established by this geometry test. Do not label the entire upcoming session PLAYED or technically fully verified."
               ]
             },
             {
@@ -1835,7 +1838,7 @@
               "entries": [
                 "{@b PLANNED TRANSITION:} The Weavehouse rescue and reunion are played. The Long Rest, genuine Crown commission, and road sequence remain preparation. Session 7 now enters the keep through the under-harbor military tunnel. The earlier 'stop at the south entrance' instruction was unplayed prep and is retired.",
                 "{@b CROWN ASSIGNMENT:} Savin Keep is occupied by monsters dangerous enough that ordinary Crown soldiers have not cleared it; clearing it would allow the Crown to resume taxation and commerce, and would also help real people whose trade and travel have been disrupted. The road, scouts, and Crown contract are keyed above. The UNDERGROUND ACCESS monster roster is now PREPARED for Session 7; B1–B4 southworks annex is now keyed; other upper keep areas remain OPEN.",
-                "{@b DUNGEON FORMAT:} Savin Keep should be a traditional dungeon crawl for the level-5 party with meaningful exploration, multiple substantial monster encounters, and discoverable secrets. Reuse the established location and maps where practical. The new lower access A1-A9 has PREPARED details, mechanics, treasure and tactical zones; the B1–B4 upper southworks annex is now fully keyed, while OTHER rooms of the original upper keep remain future prep.",
+                "{@b DUNGEON FORMAT:} Savin Keep should be a traditional dungeon crawl for the level-5 party with meaningful exploration, multiple substantial monster encounters, and discoverable secrets. Reuse the established location and maps where practical. The A1–A4 mainland and 600-ft under-harbor tunnel remain off-map; island-side A5, A8 and B1–B4 are now keyed as tactical zones on ONE 44×32 Tideworks Bastion map, with A6/A7 tiny side rooms described off-map. Other areas of the original upper keep remain future prep.",
                 "{@b NEW ENCOUNTER PRIORITY — ESTABLISHED:} Use interesting, unusual monsters with memorable mechanics, movement, control, or terrain interactions rather than another sequence of ordinary guards or purely inflated HP. Match level-5 party capabilities and 2024 rules; lower-tunnel monsters, tactics and placements are prepared in A1–A9; B1–B4 are keyed; other upper-keep rooms remain open.",
                 "{@b APPROVED CLUE 1 — HISTORICAL RECORD:} A genuinely old record preserved at Savin Keep recounts local Bellweather rumors of strange magic, potentially including the recurring folklore about influence over people's minds. It is folklore/testimony, not proof of a mechanism or knowledge of the Radiant Well.",
                 "{@b APPROVED CLUE 2 — CROWN DIRECTIVE:} A more recent Crown instruction directs personnel to gather accounts of unexplained magical phenomena, local legends, and unusual artifacts in the Bellweather region. The directive shows the Crown is searching for mysterious magic, not that it has identified the Radiant Well, located its source, measured it, or built magical surveying devices. No advance royal discovery or experiments are canon.",
