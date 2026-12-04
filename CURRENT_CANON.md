@@ -31,7 +31,7 @@ These are the DM's binding **per-session** preparation standards. They supersede
 
 **Readiness states:** In Preparation (essential work missing), Ready for Final Audit (content prepared but checks remain), Ready to Run (all required elements demonstrated; no basic missing details to invent or locate). This is a strict gate, not a mere story-writing checklist.
 
-### Session 7 compliance — current v5.28, PREPARED only
+### Session 7 prior B4-only compliance — v5.28, SUPERSEDED
 
 The live Chapter 8 now starts with the post-Weavehouse state, Iona Venn's genuine Crown contract, player writ and mainland wagon road. It contains all 13 keyed A1–A9/B1–B4 rooms and a one-map B4 battle plan (24×18), while A5 and A8 are theater-of-the-mind encounters with reference-only digital maps. A8's player and DM SVGs show a dry north-ledge-to-A9 stair. A1 is explicitly LOCKED with several valid ways inside. Faction alarms/rest, Edda Marn's Crown certification, the optional sixth 100-gp signatory, NPC responses, physical owned-terrain pull and a 16-entry exact NUMBERED binder/proxy pull are keyed near the chapter's start.
 
@@ -155,7 +155,17 @@ All of these are **real location anchors**, with **no old adventure plot carried
 
 Existing maps stay in the repository; Cardon Weavehouse has an explicitly revised one-mat Session 5 layout. Former monsters, inhabitants, loot assignments, predetermined character arcs, property disputes, Council commissions, opposition chains and finale scripts do not.
 
-## Session 7 tactical corrections and verification — current v5.24 (December 3, 2026)
+## Session 7 exact full-mat layout — Tideworks Bastion v5.30 (December 4, 2026)
+
+**PREPARED; NOT PLAYED.** User explicitly requested a redesign so that the **only drawn location** fills most of the 36×48 mat and can support many encounters without erasing or redrawing. Full-size **Tideworks Bastion 44×32** covers **81.48%** of the 48×36 gridded squares, leaving an exact two-square margin. The pair of DM/player SVG maps is at `img/dm/savin_keep_tideworks_bastion_dm.svg` and `img/player/savin_keep_tideworks_bastion_player.svg`. In the live Chapter 8, the navigable heading **TIDEWORKS BASTION — Exact 44×32 Map Drawing Key** contains draw order, inclusive coordinates, wall openings, color/depth legend, six cargo stacks, two nets, four stair structures, west W1/W2 entrances, A6/A7 side-room doors, A9 gate/hatch, remote B2 control, B3 supplies and B4 mast. One physical location, not three maps placed together.
+
+**Geography:** A1–A4 and the 600-ft under-harbor tunnel stay OFF-MAP on the mainland. Two branches of the same tunnel terminate at W1 and W2 on the ISLAND west side. A5 cargo (3 Sahuagin + 2 Merrow), A8 deep basin (Chuul + 2 Sahuagin, independent Nessa), B2 winch, B3 cargo and B4 signal dais (Baron Vorresh + 2 guards) now occupy a connected 220×160-foot island stronghold battlefield. A6 scout niche and A7 chart room remain keyed off-map side rooms, with an A7 service hatch to H beyond A9's gate. W2 maintains the stealth bypass. The old individual A5/A8/B4 tactical SVGs are **retired, not used at the table**; their room keys were archived in `archive/NCFA_Session7_v5.28_PreCombined_Battlefield_Keys.md`. Original broad upper keep remains future work.
+
+**Physical inventory:** 12 antagonists (2 Large Merrow, 7 Medium Sahuagin, 1 Large Chuul, 1 Medium independent Sea Hag, 1 Large Baron), using earlier verified binder PROXIES and numbers, plus up to four noncombat NPC standees. The only physical scene is this 44×32 gridded island bastion, with the sole extra deployment exception the Ledger House Telltale Tavern. No tokens, no new purchases, no separate DM run sheet.
+
+**Map validation:** 9/9 designated physical access routes passed a tile walkability screen; all 12 antagonist footprints within bounds and not overlapping, all four Large are 2×2. BR–G1/G2 boss-defense separations exceed 40 ft at initial posts; a quarter-square scan of 22,833 Fireball-origin points found that no 20-ft radius circle hits two of those three. This is geometry/range validation, not a completed comprehensive new-layout combat simulation; actual sheet-specific results and live 5etools browser rendering remain unverified. The session must not be marked played or fully approved solely on this basis.
+
+## Session 7 tactical corrections and verification — historical v5.24 (December 3, 2026)
 
 **PREPARED AND TESTED, NOT PLAYED.** The live 5etools Chapter 8 has a new navigable heading **S7 VERIFIED TACTICAL REPLAY — v5.24 (CURRENT; NOT PLAYED)**. This supplements and supersedes the older pre-fix geometry tests. Session 7 retains 13 keyed areas (A1–A9, B1–B4), original upper-keep map references, and the **same five-PC monster rosters**, even if one unconfirmed first-time level-5 player joins. The party is expected to accept Venn's real commission. No PDF.
 
@@ -219,4 +229,4 @@ The DM approved **two optional indirect documents inside the keep**, one old fol
 
 ## Where to pick up
 
-The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.28. The 5etools source ID remains NCFA.
+The Session 6 played record is at the top of Chapter 7. Its encounter maps and mechanics are retained for reference. The next prepared material is Session 7 in Chapter 8: the Crown commission, mainland road and new underground approach to Savin Keep. The live source is version 5.30. The 5etools source ID remains NCFA.
