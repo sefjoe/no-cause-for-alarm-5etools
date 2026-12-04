@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.27",
+        "version": "5.28",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796363031,
-        "_dateLastModifiedHash": "ncfa-v5.27-session-ready-clean-nav"
+        "dateLastModified": 1796363069,
+        "_dateLastModifiedHash": "ncfa-v5.28-map-safe-geography"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796363031,
-    "_dateLastModifiedHash": "ncfa-v5.27-session-ready-clean-nav"
+    "dateLastModified": 1796363069,
+    "_dateLastModifiedHash": "ncfa-v5.28-map-safe-geography"
   },
   "adventure": [
     {
@@ -144,7 +144,7 @@
             "B4 — Signal Terrace and Baron Vorresh (climactic choice)",
             "S7 RUNNING THE CREATURES — 2024 Rules Reminders",
             "S7 SESSION WRAP — Consequences and Ledger",
-            "S7 FINAL REHEARSAL — v5.27 One-Map Session (CURRENT, NOT PLAYED)",
+            "S7 FINAL REHEARSAL — v5.28 One-Map Session (CURRENT, NOT PLAYED)",
             "Savin Keep — Interior Maps (Future Session)",
             "Savin Keep — Legacy Map and Scenario Notes",
             "Savin Keep — Approved Dungeon Direction (Future Session)"
@@ -1821,7 +1821,7 @@
                 "{@b SPREAD DEFENSE / REAL ALERT STATES:} NORMAL: S1 watches B2's service ladder (5,3); S2 inspects south cargo approach (9,15); Vorresh stays near the mast on the high dais (17,5), about 80 ft from B3's west entrance. The northern guard sees the ladder; the southern guard sees the cargo route; both react to actual sight and sounds, not DM metagaming. If A5's signal arrives, S1 checks the ladder and S2 braces behind the south crates, still FAR APART: moving them together just creates a Fireball target. No blanket bonus surprise rounds. Vorresh can ring his LOCAL mast by spending an action within reach; an existing allied group may later respond ONLY if it is alive and has realistic travel time, not from thin air. He may use trident attacks from legal range (20/60 ranged), close on a wounded enemy with Blood Frenzy, or choose negotiation/withdrawal when B2/B3/B4 objectives are lost. Disabling the mast does not instantly kill creatures or erase their knowledge of the road.",
                 "{@b WIN / WITHDRAW / PURSUIT:} If defeated, surrendered or credibly driven from the keep after the mast and supplies are disabled, the raiding operation collapses. Surviving lower raiders can retreat to sea if travel is safe for them; nobody regenerates or respawns to pad combat. If Vorresh escapes with stores and an intact mast, raiding may continue and a later encounter remains open. Chase him only if players choose to. If the party sneaks in, breaks the mast, ruins the stores and secures A4 without a single fight, that's a valid success and deserves credit.",
                 "{@b MAGIC REWARD:} A locked weatherproof cabinet under the signal dais (DC14 Dexterity with thieves' tools, DC15 Strength to pry, or Baron has the key) holds an uncommon {@item Pearl of Power|XDMG} (requires attunement), wrapped in mundane sailcloth. It is NOT attached to defeating Vorresh; clever explorers may take it while the leader is distracted. This was an earlier PROPOSED upper-keep reward, now placed as PREP, not played or awarded.",
-                "{@b END OF PREPARED ANNEX:} An old guard passage beyond the east wall connects to the retained upper Savin's Keep map for a subsequent adventure if the party insists on further clearing. Do not invent a mandatory monster here. The whole official contract concerns ending the road raids, not wiping out every lifeform in the old fortress. The DM can end this session after road threat is resolved and verification is pending, or on B4's threatening reveal when time runs out.",
+                "{@b END OF KEYED SOUTHWORKS:} The eastern edge of this 24×18 terrace is an OPEN PARAPET OVER TIDAL SURF, NOT a hidden stone exit. B4 has the west arch from B3 and north ladder from B2 as its keyed connections; the rest of the old upper keep is reachable by other, older interior routes that are OUTSIDE this specific raid-ending contract and not drawn on the B4 battle map. The separate approved legacy upper-keep image remains future prep. If the party pursues the rest of the fortress instead of finishing the road operation, finish on the discovery of that broader route as a cliffhanger rather than pretending an unseen east passage exists. Do not force that exploration to claim the commission.",
                 "{@b NO SECOND DRAWN AREA:} B4 is the ONLY physical battle-map location for Session 7. Use it for reconnaissance, ladder-sentry engagement, sabotage, negotiation, Vorresh's final stand, and any later pursuit that physically RETURNS to this SAME terrace. If the party starts a fight in B1, B2, B3, A5 or A8, resolve THAT location by theater of the mind; never relabel the B4 map as another room or draw a second battlefield. Reuse B4 exactly as it is for separate tactical beats when the story naturally supplies them; no compulsory enemy waves.",
                 "{@b VORRESH'S PRACTICAL NEGOTIATION / EXIT:} His only spoken language is Sahuagin, so use three readily understood pictograms from B3's cargo slate: WAGON (the mainland route), FISH (his raiding crew) and CRATES (supplies). He scratches a line over the wagon when offering to cease mainland raids; the party can cross out CRATES, point to the surf and gesture that he and surviving raiders should leave. He can comprehend an obvious exchange even without magical translation; do not make that require a translator NPC. If stores intact and his mast working, he insists the raiding passage remain his and postures from cover. If the mast alone fails, he may attempt to salvage the cargo and flee; ending the bell signal by itself is not mission victory. If B2 access is cut, B3 stocks sabotaged and his position threatened, he offers withdrawal without an automatic Persuasion roll. He can retreat east over the 10-ft parapet into the sea at normal movement/jump costs, then Swim 50 ft; a fast party might stop him. Don't narrate an inescapable scripted exit. If defeated or captured, guards decide whether to surrender, rescue him or flee according to what they can actually see."
               ]
@@ -1854,7 +1854,7 @@
             },
             {
               "type": "entries",
-              "name": "S7 FINAL REHEARSAL — v5.27 One-Map Session (CURRENT, NOT PLAYED)",
+              "name": "S7 FINAL REHEARSAL — v5.28 One-Map Session (CURRENT, NOT PLAYED)",
               "entries": [
                 "{@b TEST SCOPE:} Preparation simulation ONLY; no party action has happened in canon. Five experienced level-5 PC baseline with an OPTIONAL sixth level-5 novice whose class is unknown and who is not assumed to add optimized damage. Live Chapter 8 is in actual play order. Only B4 (24×18) is drawn on the full TIDYBOSS 36×48 grid; Ledger House may use the Telltale Tavern pop-up. This is not a separate DM run sheet.",
                 "{@b TEST 1: LOCKED ACCESS:} Contract signed, party goes 12 miles by road to mainland A1. Its grille is genuinely locked; pick DC13, break DC15, use 10-minute hinge-pin removal, or plausible spell to enter. Failures cost time/noise, not a dead-end. A4 sluice and optional A3 connect. Result: PASS.",
@@ -1867,7 +1867,8 @@
                 "{@b TEST 8: PHYSICAL EQUIPMENT:} Library binder manifest supplies all SIXTEEN specific catalog number labels and pockets for 12 monster standee PROXIES and 4 NPC options, rather than imaginary exact Merrow/Sahuagin/Chuul miniatures. B4 normal map requires exactly 1 Large #148 Troll stand-in (Baron) plus 2 Medium #55/#58 orc stand-ins (Warriors); rest stay in case unless physically encountered. The one battle mat, owned markers/case, condition rings and optional 2 crates/4 walls suffice. No tokens, no extra maps, no purchase. Result: PASS for PREP; physical base-fit check by user remains to be done.",
                 "{@b TEST 9: 5ETOOLS DATA / NAVIGATION:} JSON was serialized and re-parsed; every Chapter 8 heading cross-copies to its 5etools TOC; A1–A9 and B1–B4 each remain keyed exactly once. SVG player and DM A8 terrain contain drawn eastern dry stairs. B4 DM map still retains tested spread and Large commander. Exact browser import/rendering and final character-sheet-level DPR have NOT been exercised in the user's local tablet client. Result: STRUCTURE PASS, LIVE IMPORT UNVERIFIED.",
                 "{@b CONCLUSION:} The one-map hard rule and eight prior usability gaps have concrete preparation solutions. If all three major fights happen, an evening can exceed 4 hours; keep an earned cliffhanger, do not railroad or delete player choices. Physical pull IDs are verified against a binder CSV but proxies are deliberately labeled, and real standee/base packing remains a user-side final check. Nothing here overrides actual PLAYED canon.",
-                "{@b LIVE NAVIGATION CLEANUP:} Six obsolete or redundant Session 7 headings have been REMOVED from the active 5etools Chapter 8 and preserved verbatim in repository archive/NCFA_Session7_Prior_Playtests_Through_v5.24.md. Current location keys and current rehearsal remain in the main chapter. There is no separate detailed run sheet or PDF."
+                "{@b LIVE NAVIGATION CLEANUP:} Six obsolete or redundant Session 7 headings have been REMOVED from the active 5etools Chapter 8 and preserved verbatim in repository archive/NCFA_Session7_Prior_Playtests_Through_v5.24.md. Current location keys and current rehearsal remain in the main chapter. There is no separate detailed run sheet or PDF.",
+                "{@b FINAL GEOGRAPHY CLARIFICATION:} The B4 east edge is the surf drop, not a usable upper-keep door. The prepared southworks annex ends at the court. The retained older upper keep is separate and remains outside this 3–4-hour commission. The A8 north ledge now correctly reaches A9 via the drawn east stair."
               ]
             },
             {
