@@ -1384,16 +1384,59 @@
             },
             {
               "type": "entries",
-              "name": "SESSION 7 — ONE-MAP TABLE SETUP (REQUIRED)",
+              "name": "SESSION 7 — ONE FULL-MAT BATTLEFIELD (REQUIRED)",
               "entries": [
-                "{@b HARD RULE:} Draw exactly ONE physical location on the TIDYBOSS 36×48 one-inch battle mat: B4 SIGNAL TERRACE, 24×18 squares at 5 feet/square. Pre-draw B4 BEFORE starting and NEVER erase/redraw it into a different place during Session 7. A5 and A8 have digital DM/player reference maps for geography only and MUST be run in theater of the mind, including combat if triggered. A1–A4, A6–A7, A9, B1–B3 and travel are theater of the mind as well. If players never fight on B4, leaving the prepared tactical map unused is fine. Do not force the party onto it to justify setup.",
-                "{@b ONLY EXCEPTION:} The separately owned Dungeons Co. Telltale Tavern pop-up may be deployed at LEDGER HOUSE without counting as another drawn map. It is not a generic second battlefield for the coast. If it is not useful for Venn's Ledger House visit, leave it packed; no other pop-up or redrawn site is authorized.",
-                "{@b DRAW B4 ONCE:} In one corner/center of the full 36×48 grid, outline a 24-column by 18-row court. From the PLAYER B4 SVG: mark the WEST B3 arch at grid (1,8), NORTH B2 service-ladder opening near (3,0), EAST SURF/drop occupying about columns 21–24, raised eastern DAIS across columns 14–20/rows 4–13, SIGNAL MAST roughly (17,8), north crate stack columns 6–9/rows 4–7, south cargo stack columns 7–11/rows 12–14, and low WINCH around columns 3–5/rows 13–16. Mark the 10-ft parapet drop and two stack outlines. One pass with existing EXPO markers is enough. Do not draw every undersea room or multiple layouts side by side.",
-                "{@b MINI PLACEMENT ON B4:} Start with the player map empty. When encountered, DM map NORMAL locations: B4 S1 guard at (5,3), B4 S2 guard at (9,15), Large BR Vorresh 2×2 beginning (17,5). Reveal only creatures that can actually be seen. These are initial posts, not forced stationary tokens; alarm, stealth and player actions move them logically. If original raiders physically follow into B4, add ONLY actual surviving miniatures with their remaining HP at a realistic entry.",
-                "{@b MULTIPLE ENCOUNTERS, SAME LOCATION:} B4 can host first contact with a ladder sentry, a later mast sabotage confrontation, pursuit by surviving raiders and Vorresh's decisive response without changing the drawn environment. They occur only if player choices and NPC movement make them happen. This is a preference, NOT permission to conjure additional waves. A battle elsewhere remains theater of the mind rather than a second drawing.",
-                "{@b OWNED TERRAIN / PACK LIST:} TIDYBOSS mat; EXPO markers, black/red dry-erase case and eraser/spray; Antner binder and acrylic stands; normal PC miniatures; condition rings and AoE template. Physical accents if wanted: TWO owned STAHLHAMMERS or AUSPDICE crate/barrel pieces for the two cargo stacks and up to FOUR STAHLHAMMERS modular stone wall sections for the west arch/northern parapet. The DAIS, mast, winch and coast-edge hazards are fine as drawn shapes; no need to buy or print scenery. Large standees need room for their proper 2×2 footprint; check bases BEFORE leaving home. Do not assume tokens are available.",
-                "{@b PACE:} Venn and Della early, then A1–A9 exploration without map changes, B1–B3 sabotage, B4 physically staged at first use. A5 or A8 may be skipped entirely. A 3–4-hour session can end before B4, with its already-drawn battlefield still ready for next session; never force extra combat for scenery. For a novice sixth PC add simple choices and instruction time without increasing enemies.",
-                "{@b SOURCE OF HISTORICAL PLAYTESTS:} Old v5.17–v5.24 preparation tests and obsolete run-of-show are archived in GitHub under archive/NCFA_Session7_Prior_Playtests_Through_v5.24.md. They are intentionally not extra adventure headings or required table reading. The current one-map rehearsal remains at the end of active Session 7 notes."
+                "{@b EXACTLY ONE DRAWN LOCATION:} TIDEWORKS BASTION is a single connected ISLAND-SIDE stronghold drawn once at 44 columns x 32 rows (each 5 ft). On the TIDYBOSS 48×36-square mat leave a 2-square margin on ALL sides, so map cell (1,1) is physical mat cell (3,3). This covers 1408/1728 squares = 81.48% of available mat area. A5 cargo, A8 water, B2 controls, B3 stores and B4 signal are TACTICAL ZONES OF THIS SAME location, never separate battle maps or redrawn scenes. A1–A4 and the 600-foot under-harbor tunnel remain OFF-MAP. The island-end W1 main entrance and W2 maintenance bypass are separate western entrances from the SAME tunnel.",
+                "{@b ONLY EXCEPTION:} The owned Dungeons Co. Telltale Tavern may be popped up for LEDGER HOUSE, not the island or other sites. Travel, the mainland underground approach, side niches A6/A7 and any tiny room outside the battlefield remain theater of the mind. Do not deploy a second drawn location or interpret a pair of DM/player images as two maps.",
+                "{@b DRAW ONCE BEFORE SESSION:} Use the two definitive full-size Tideworks Bastion maps in the next heading, not the superseded A5/A8/B4 diagrams. First outline 44×32. Second mark the WEST tunnel exits and the elevated NORTH walkway. Third outline the CARGO area and two-color shallow/deep water. Fourth add winch/control area, B3 stores, eastern signal dais and each connecting stair. Fifth draw the six cargo/cover stacks, two hanging nets, alarm cord, bait boom, A9 gate, service hatch, winch, mast and sea parapet. The exact inclusive square coordinates and order are in 'TIDEWORKS BASTION — Exact 44×32 Map Drawing Key'.",
+                "{@b REVEAL / MULTIPLE ENCOUNTERS:} You may cover undiscovered portions of the pre-drawn mat with paper, uncovering them as exploration proceeds; that is NOT another drawn map. Don't place hidden actors until discovered. Cargo raiders, the independent Chuul and hag, and Vorresh's separated guards can all interact with the SAME terrain if the fiction makes it happen. No enemy spawns, teleportation or waves to justify the giant map. If a stealthy party avoids a group, it remains there until it has a real reason to move.",
+                "{@b ACTUAL OWNED TABLE KIT:} TIDYBOSS 36×48 mat, EXPO markers, dedicated dry-erase case/eraser/spray, indexed Arcknight standees and bases, current PC figures, and available condition rings/templates. Optional physical accents: two STAHLHAMMERS/AUSPDICE crates at marked C1/C4 and up to four STAHLHAMMERS wall modules along the marked partial interior walls. Everything else is drawn. No new terrain, tokens, 3D printing or purchases required.",
+                "{@b LAST-MILE PREPARATION:} Check the 2×2 bases for Merrow M1/M2, Chuul CH, and Baron BR against your physical squares. Player sixth PC remains unconfirmed and does not justify increasing monster counts. A full direct-attack route may exceed a 3–4-hour session; stop naturally rather than skipping decisions. This is a single location the party may revisit next session without redrawing."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "TIDEWORKS BASTION — Exact 44×32 Map Drawing Key",
+              "entries": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_tideworks_bastion_dm.svg"
+                      },
+                      "imageType": "map",
+                      "title": "Tideworks Bastion 44x32 — DM coordinates and 12 exact standee starts",
+                      "grid": {
+                        "type": "none"
+                      }
+                    },
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_tideworks_bastion_player.svg"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "Tideworks Bastion 44x32 — Player terrain, no monster positions",
+                      "grid": {
+                        "type": "none"
+                      }
+                    }
+                  ]
+                },
+                "{@b 1-BASED COORDINATES, INCLUSIVE:} The printed x-axis is columns 1–44 WEST→EAST. The y-axis is rows 1–32 NORTH→SOUTH. When a region is listed C7–24 / R9–21, those cells are included. Physical TIDYBOSS mat coordinates = displayed column + 2 and displayed row + 2 (e.g. Vorresh BR begins on map C40/R10, physical C42/R12). The full location covers 220 ft × 160 ft. Light blue = 10-ft-deep cargo channel, dark blue = 12-ft-deep Chuul basin; the water connects to the east sea outflow at C35–44/R29–31. West is ISLAND tunnel exit, NOT mainland A1.",
+                "{@b DRAW ORDER 1 — BASE FOOTPRINT AND LAND:} Outline C1–44/R1–32. Mark W1 MAIN under-harbor tunnel arch C1–3/R14–17 and W2 DRY A4 maintenance-bypass exit C1–3/R4–6. Draw NORTH +10-ft stone walkway C3–35/R3–6; C23–25/R3–6 is a collapsed 15-ft span (no dry stone there), which can be jumped using normal movement/long-jump rules, crossed with equipment or bypassed via A7. Draw A5 cargo deck C7–24/R9–21; B2 winch/control floor C26–34/R10–19 (+5 ft); B3 seized cargo area C25–32/R17–20; B4 signal dais C36–43/R8–19 (+10 ft). All unmarked cells are ordinary stone ground unless marked as sea/water.",
+                "{@b DRAW ORDER 2 — TWO JOINED WATER ZONES:} Trace an irregular channel shoreline through GRID INTERSECTIONS (column,row), using the outer boundary vertices (10,22)→(16,21)→(22,22)→(26,21)→(32,22)→(35,25)→(35,29)→(45,29)→(45,32)→(33,33)→(11,33)→(9,29)→back to (10,22). Boundary coordinates C45/R33 denote the OUTSIDE right/bottom edges of the 44×32 area, not additional squares to draw. Shade western water light blue (10-ft channel), eastern water dark blue (12-ft cistern), dividing around C22–24 from R22–32. The sea is visible in column C44 on the east and connects to the southern outflow. Lowering the off-map A4 sluice changes depth by 2 ft after ten minutes, NOT the outlined shoreline or the printed map.",
+                "{@b DRAW ORDER 3 — STAIRS / CONTINUITY:} ST1 C8–10/R7–10 climbs from A5 cargo to north +10-ft walk. ST2 C29–31/R7–10 descends from the north walk to B1/B2 controls (gate A9 at C29–31/R8). ST3 C34–36/R12–15 climbs east from controls/stores to B4 dais. ST4 C33–35/R19–23 is the DRY eastern stair linking water's east rim to the upper works. A6 scout niche door at C12–14/R3 and A7 chart room door at C19–21/R3 open into keyed SMALL OFF-MAP side rooms, without requiring any new drawing. A7's DC15 service hatch takes an old concealed passage to H at C32/R8, beyond A9's gate. B2 and B3 are reachable from the cargo side through the open C25 wall gap R13–16. Keep all openings physically traversable.",
+                "{@b DRAW ORDER 4 — FOUR PARTIAL WALLS:} At C25 draw stone partitions across R9–12 and R17–21, leaving R13–16 OPEN from cargo to controls. At C36 draw partitions across R8–11 and R16–19, leaving R12–15 OPEN to the raised B4 dais by ST3. The east parapet/surf drop lies at C43/R8–19: a 10-ft drop into tidal water, not a stone doorway. The western tunnel mouths W1 and W2 stay OPEN once the party has defeated the A1 mainland lock; the off-map A4 bulkhead can later close the mainland route.",
+                "{@b DRAW ORDER 5 — COVER AND HAZARDS:} Draw cover stacks: C1 C11–13/R11–12; C2 C16–18/R16–17; C3 C21–23/R18–19; C4 C26–28/R18–19 (B3 stores); C5 C37–39/R15–16 (signal approach); C6 C26–28/R4–5 (north walk). Each can grant Half Cover when the crate actually blocks the attack's line. Two visible hanging nets N1 C12–13/R17–18 and N2 C20–21/R12–13: cut net AC12 HP5, 10-ft area, DC13 Dex or Restrained, action DC12 Str/Dex to escape. Existing 2024 rules and individual room key govern hits and conditions. No automatic ceiling collapse.",
+                "{@b DRAW ORDER 6 — OBJECTIVES:} A5 RAIDER SIGNAL POST (!) C23/R13 (cord AC12 HP5); B2 bulkhead WHEEL (W) C30/R13, signal cable coupling (X) C28/R13 (AC12 HP8), removable bronze DRIVE PIN (P) C32/R14; B4 MAST (M) C42/R12 (tension cable AC15 HP15, pin/brake alternatives in B4 key); A8 bait hoist (B) C29/R23 and weighted BOOM along C22/R23–29 (one action/DC13 Athletics or tools to reposition). Nessa's dry air alcove C35–38/R26–28. If the upper bulkhead drive pin is removed while the A4 route remains open, the party can RETURN mainland and manually lock A4 safely. Warn the players before closing it while they are still on the island.",
+                "{@b STARTING MINIS — DO NOT PLACE UNTIL SEEN:} A5 S1 #65 C11/R14; S2 #66 C18/R18; S3 #67 C22/R13; Large Merrow M1 #142 C13–14/R24–25 and M2 #143 C19–20/R25–26. A8 independent Chuul CH Large #149 C27–28/R27–28; S4 #64 C26/R21 and S5 #62 C33/R23; optional hag Nessa H? #11 C36/R27 (no mandatory combat). B4 guard G1 #55 C31/R5 (north walk), guard G2 #58 C36/R22 (south approach), Large Baron BR #148 C40–41/R10–11 (mast dais). These are INVENTORY-IDENTIFIED PROXIES, not exact depictions. NPC Calis #25 and Holt #27 belong to optional A6 side scene, Venn #44 to Ledger House and Della #18 to the road.",
+                "{@b TACTICAL TERRAIN TEST RESULTS:} All 12 potential hostile standee footprints are within the 44×32 grid, disjoint at their normal stations, with all 4 Large creatures occupying valid 2×2 spaces. Measured from occupied square edges, BR↔G1 ≈44.7 ft, BR↔G2 ≈52.2 ft, and G1↔G2 ≈82.5 ft, so a 20-ft-radius Fireball can strike at most ONE of these three normally separated boss defenders. This is not proof of survivability against focused level-5 spells. Cover/blocked sight depend on actual walls/crates. Stealth through W2 to A6/A7, A7 hatch to H, and independent access through W1→cargo→B2/B3→B4 are all physically plausible.",
+                "{@b PHYSICAL SETUP:} The only things the DM must draw are outer footprint, land/water partitions, walks/gap/stairs, four partial walls, six crate outlines, two nets, and five clearly labeled controls. Use optional existing crates/walls where they naturally fit; moving an owned crate MINI between existing outlines is not drawing a second map. If more than 3–4 hours of play happens in the same fortress, leave the mat intact for the next session. Ledger House Telltale Tavern remains the only off-mat deployable exception."
               ]
             },
             {
@@ -1454,109 +1497,20 @@
               "type": "entries",
               "name": "SESSION 7 — ROUTE / ACTORS / RULES",
               "entries": [
-                "{@b COMPLETE KEYED ROUTE:} A1 mainland entrance → A2 junction → A4 tideworks → A5 raiders → A6 scout → A7 charts → A8 cistern → A9 stair → B1 watchroom → B2 winch gallery → B3 cargo ledger → B4 signal terrace. OPTIONAL A3 cache loops A2→A3→A4. LOWER BYPASSES: A4 narrow dry ledge → A6, and A7 hatch DC15 → A9; A6 drain squeeze → A8. UPPER BYPASS: B2 latched service ladder DC12 → B4, avoiding B3. B4 connects onward to the RETAINED, previously approved upper keep, but the SOUTHWORKS annex B1–B4 is the fully keyed continuation for this session. Neither lower fight is compulsory.",
-                "{@b GEOGRAPHY / TEMPO:} High tide, cold brackish water. A1–A4 are mainland-side workings; a 600-foot unlit military supply run between A4 and A5 passes beneath the narrow harbor channel with occasional dry inspection niches (approximately 2–5 minutes on foot when unopposed). A5–A9 lie under the island. At A4, operating the old sluice lowers A5 and A8 water two feet over ten minutes. A8 basin is 12 feet deep at high tide; A5 channels are 10 feet deep. Water does not instantly kill a dragged PC; adjudicate movement, visibility, breath-holding and submerged attacks using 2024 rules. Sounds and vibrations travel imperfectly through old stone: alert only creatures able to detect them.",
-                "{@b CREATURE AND COMMAND STRUCTURE:} A5 has 2 Merrow and 3 Sahuagin Warriors seeking stolen trade goods; they work for Sahuagin Baron Vorresh, who commands the organized raids from the upper B4 signal terrace and controls stolen stores in B3. A8 has a territorial Chuul plus 2 Sahuagin Warriors trying to avoid and exploit it. Nessa Brinevein, independent Sea Hag, bargains over a stolen harbor bell, not over the Crown's magic. The Crown and Jord are uninvolved in the infestation. Track fleeing raiders: they retain HP and injuries and cannot duplicate themselves as reinforcements.",
-                "{@b SCOUTS:} Calis Fen and Holt Senn are the two missing Crown scouts. Calis survives at A6, 5 HP, shaken, no combat role; Holt is dead in nearby drainage. They know what they saw (raiders, claws, old service route) and nothing about Jord or the Well. Venn's writ remains only about travel safety and missing scouts.",
-                "{@b TIME / AGENCY:} Stealth, parley, sabotage, escape and combat all work. If A5 opponents flee toward A8, carry the SAME survivors forward; never silently respawn. If the party retreats or rests, change monster positions only through their plausible observations. Monster motivations matter more than room triggers.",
-                "{@b WIN CONDITION (NOT 'KILL ALL'):} To make the mainland wagon road safe, the crew must lose its ability and incentive to raid: disrupt the B4 signal and B3 supply/launch stores, drive Vorresh's organizers away OR secure their surrender/evacuation, and control the A4 under-harbor exit so surviving lower denizens cannot keep using it. Different player plans may achieve equivalent results; don't enforce one exact sequence. Saving Calis and finding documents are optional. A road officer later verifies no continuing road attacks and confirms the abandoned/closed raid route before paying the agreed fee and crediting Pepper. Securing A1–A9 alone is not automatically completion."
+                "{@b ONE CONNECTED ISLAND BASTION:} Mainland A1–A4 (and optional A3) are still keyed OFF-MAP. Beyond A4 the 600-ft under-harbor tunnel forks near the ISLAND terminus. W1 C1–3/R14–17 opens onto the A5 cargo floor; W2 C1–3/R4–6 is the elevated dry bypass to A6/A7 on the NORTH walkway. The named A5 raiders, A8 deep basin, A9 gate, B1 watch, B2 controls, B3 stores and B4 dais are tactical zones of the SINGLE 44×32 Tideworks Bastion location. A6 scout niche and A7 chart room are small off-map keyed side rooms reached from the north walkway at C13/R3 and C20/R3. A7 hatch reaches A9 beyond gate via H C32/R8. The old separate A5/A8/B4 tactical SVGs are archived and no longer govern movement.",
+                "{@b PLAYER ROUTES:} Direct assault: W1→A5 cargo→C25 gap R13–16→B2/B3→ST3→B4; optional water branch A8 accessible along cargo's southern channel. Dry stealth: W2→north walk→A6/A7→A7 hatch H beyond A9→B1/B2 or ST2, then B4. North walkway has a 15-ft collapsed gap C23–25/R3–6 which can be jumped or bypassed, not a mandatory wall. Water route: swim/descend into A8 deep basin, reach the DRY eastern ST4 C33–35/R19–23 and enter upper controls. None of these routes requires fighting the Chuul. If a party jumps, flies, climbs, swims or breaks a real barrier, preserve the actual geography rather than forcing a room order.",
+                "{@b CREATURE ROLES / NO NEW WAVES:} A5 = 2 {@creature Merrow|XMM} + 3 {@creature Sahuagin Warrior|XMM}, 1200 XP. A8 = independent territorial {@creature Chuul|XMM} + 2 separate {@creature Sahuagin Warrior|XMM}, 1300 XP, with OPTIONAL independently motivated {@creature Sea Hag|XMM} Nessa (do not force her into initiative). B4 = {@creature Sahuagin Baron|XMM} Vorresh + 2 {@creature Sahuagin Warrior|XMM}, 2000 XP. The five established level-5 PCs remain the balance baseline. A possible first-time sixth player does not increase enemies, HP or waves. Every monster exists only once, remains at actual HP after movement, and can retreat through genuinely connected paths.",
+                "{@b SYSTEMS AND WORLD:} A4 remote bulkhead is on the MAINLAND side, 600 ft under the channel from W1/W2; B2 winch remotely operates it while bronze pin remains in place. A4 sluice lowers cargo channel and deep basin water levels 2 ft after 10 minutes, but doesn't magically dry them. Road wagons never travel through the tunnel. Crown knows nothing of the Radiant Well's source and has no magical experiments here. The party's Weavehouse raid remains unconnected to the commission, and Jord is not involved.",
+                "{@b STEALTH / CONSEQUENCES:} Bell cord at C23/R13 gives a vague real alert to B4 when S3 survives to spend an ACTION pulling it; defender groups may move physically across the big map over rounds/minutes. Nessa and the Chuul are not Vorresh's trained followers. Calis and Holt remain the two Crown scouts; Calis survives A6 with 5 HP and Holt died nearby. If the party destroys the supply line, stops the signal, handles Vorresh's organization and safely secures A4 from the mainland, the contract can succeed without killing every creature. Road Officer Edda Marn verifies the stopped raids before paying the named signers and crediting Pepper.",
+                "{@b SPATIAL / DURATION WARNING:} The fully drawn bastion is 220×160 ft, so moving from W1 to B4 can require several turns; no guard can make a free immediate crossing just because alarms sound. A long 3-combat approach may overrun 4 hours, while bypasses or social play can be shorter. Ending on a natural cliffhanger is preferable to rushing or adding compulsory fights."
               ]
             },
             {
               "type": "entries",
               "name": "S7 MAPS — Keyed Lower Dungeon and Tactical Arenas",
               "entries": [
-                "{@b SESSION 7 TABLE RULE:} The A5 and A8 tactical SVGs below are REFERENCE images to help the DM imagine distances; do not reproduce or redraw them on the user's physical mat. Only B4 is drawn once. The A8 player and DM reference maps were corrected to show the north ledge continuing to the dry east A9 stair. Read the A5/A8 room headings for theater-of-the-mind zones.",
-                "{@b DM NAVIGATION:} Start with the lower-access schematic; then go directly to A1–A9 using Chapter 8's room headings. The schematic establishes CONNECTIVITY, not exact lengths or a player-reveal fog-of-war system. Only show the player route reference after its information has been explored. The original Savin Keep map elsewhere in this chapter represents the upper keep and has NOT been replaced.",
-                {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_lower_access_dm.svg"
-                      },
-                      "imageType": "map",
-                      "title": "Lower under-harbor access — DM connections, hidden routes",
-                      "grid": {
-                        "type": "none"
-                      }
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_lower_access_player.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "Lower under-harbor access — player reference (reveal gradually)",
-                      "grid": {
-                        "type": "none"
-                      }
-                    }
-                  ]
-                },
-                "{@b TACTICAL MAP: A5 Raider Shelf.} 26 × 18 squares, 5 ft per square, is a DIGITAL REFERENCE ONLY and is NOT to be drawn on the physical 36×48 mat; its indicated standee starts are provisional. M1/M2 = Merrow; S1/S2/S3 = Sahuagin; western entry is from A4. Player map omits monster tokens.",
-                {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_a5_raider_shelf_dm.svg"
-                      },
-                      "imageType": "map",
-                      "title": "A5 Raider Shelf — DM tactical positions",
-                      "grid": {
-                        "type": "none"
-                      }
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_a5_raider_shelf_player.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "A5 Raider Shelf — player terrain, no tokens",
-                      "grid": {
-                        "type": "none"
-                      }
-                    }
-                  ]
-                },
-                "{@b FINAL A8 MAP POSITION:} DM C solid token is one Large Chuul resting at grid (12,8), roughly 45 ft from west entry (2,8) measured between occupied squares. The dashed C* marker at (7,8) is an ALTERNATIVE position reached after visible stalking: do not add a second creature. S4 patrols (14,4) just off the north ledge, S5 watches the east, and bait B sits above the pool. The player map shows B and terrain without creatures. Announce disturbance before rolling initiative.",
-                {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_a8_cistern_dm.svg"
-                      },
-                      "imageType": "map",
-                      "title": "A8 Flooded Cistern — DM tactical positions",
-                      "grid": {
-                        "type": "none"
-                      }
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_a8_cistern_player.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "A8 Flooded Cistern — player terrain, no tokens",
-                      "grid": {
-                        "type": "none"
-                      }
-                    }
-                  ]
-                }
+                "{@b CURRENT MAP REPLACEMENT:} Use ONLY the two Tideworks Bastion 44×32 SVGs in the exact layout heading above for Session 7's physical battle mat. A5 cargo and A8 basin are sub-zones, not separate maps. The old lower-access schematic and old A5/A8 tactical diagrams remain in GitHub for historical reference but no longer describe current exact geometry. Do not overlay them or interpret them as additional drawing requirements.",
+                "{@b ROOM DISCOVERY:} The north-side A6 and A7 room descriptions remain keyed and optional; their doors are on the big player terrain map. The A7 concealed service hatch leads to H on the large map beyond A9. W1 and W2 are both reachable from the off-map under-harbor approach; the latter preserves the intended bypass of the cargo raiders."
               ]
             },
             {
@@ -1595,13 +1549,11 @@
               "type": "entries",
               "name": "A4 — Tideworks Gate and Dry-Ledge Bypass",
               "entries": [
-                "{@b REVEAL:} {@i A great handwheel stands above a grated floor drowned in green-brown water. Salt has crusted the spokes. Beyond it, one damp passage descends toward the sound of voices, while a narrow ledge disappears along the wall.}",
-                "{@b SPACE:} 20 × 25 feet; water about 4 feet deep around the grated machinery. Main exit goes to A5. An elevated, narrow maintenance ledge leads toward A6 without going through the central raider shelf. The loop from A3 ends here.",
-                "{@b OPERATE SLUICE:} DC 14 Strength (Athletics) or DC 13 Dexterity with suitable tools frees the seized wheel in roughly one minute. Failure costs five minutes and makes a squeal that nearby creatures could investigate; retries, leverage, spells and the Immovable Rod are viable. The wheel then turns without another check.",
-                "{@b EFFECTS:} Opening the sluice lowers exposed water in A5 and A8 by approximately two feet over ten minutes, improving ledge access and exposing a submerged locker key on a hook. It does not dry the sea fissure or trap occupants. Without operating it, all routes remain traversable by ladders, movement and alternate exits.",
-                "{@b BYPASS:} The elevated dry ledge skirts A5 and reaches A6. It is narrower and exposed to the sounds of the raiders below, not a guaranteed stealth success: use characters' actual noise and visibility. There is no compulsory combat.",
-                "{@b UNDER-HARBOR LEG:} From A4, a roughly 600-foot dry military passage runs under the narrow harbor channel to A5. It has two well-marked maintenance niches but no arbitrary random encounter. The full traverse is short; longer time is spent searching and investigating, not walking along an endless tunnel.",
-                "{@b BULKHEAD AFTER B2:} A separate heavy military bulkhead at this station can be raised/lowered from B2 while the drive pin remains fitted, and can be secured locally at A4 after the party returns from the island. Lowering and locking it from the mainland side closes the raiders' convenient undersea route. It does not claim that Sahuagin cannot ever swim to some other distant shore; the accompanying signal/store/leader resolution determines whether their organized raids actually end."
+                "{@b REVEAL (MAINLAND; OFF-MAP):} {@i A great handwheel stands above grated, green-brown water. Beyond it the old under-harbor supply passage disappears toward Savin's Keep. A higher inspection catwalk turns away beside the wheel.}",
+                "{@b ROOM / ROUTES:} Mainland A4 is roughly 20×25 ft, with 4-ft water near machinery. The 600-foot dry under-harbor military tunnel begins beyond this chamber. Near its ISLAND terminus it forks to W1 (map C1–3/R14–17, direct cargo entrance) and W2 (map C1–3/R4–6, elevated dry service route toward A6/A7). W2 genuinely bypasses the cargo raiders. Optional A3 maintenance hatch reconnects to A4. DO NOT draw mainland A4 on the Tideworks Bastion mat.",
+                "{@b SLUICE / WATER LEVEL:} Seized sluice wheel frees with DC14 Strength (Athletics) or DC13 Dexterity using suitable tools in about a minute; failed check costs five minutes/noise, retry possible. After opening, island-side cargo channel goes from 10 ft to about 8 ft deep and the Chuul basin from 12 ft to 10 ft after ten minutes. The map shorelines do not change; the old submerged locker key becomes visible on a hook for A7's trunk. No compulsory success check to access the island.",
+                "{@b MANUAL BULKHEAD / SAFE RETURN:} Separate from the sluice, the A4 MAINLAND bulkhead is operated remotely by the B2 wheel while the 10-pound bronze drive pin stays fitted. If the party first removes that pin while bulkhead is OPEN, they can return down the tunnel and lock the gate from A4 on the mainland side. This cuts off the convenient overland road route from the island without trapping the party. If they prematurely closed it, reinstall the B2 pin and reopen from the ISLAND B2 controls before returning. The mechanism has plainly labeled OPEN/CLOSED stops; reveal the risk, no one-roll dead-end.",
+                "{@b STEALTH / AGENCY:} Scouts might detect the party using light, voices or splashing at the far W1/W2 exits but do not know they are here magically. The north W2 approach leads straight onto a raised walkway and may be watched by an actual living guard in the far eastern part of the map. The Chuul need not be fought to reach the quest objectives."
               ]
             },
             {
@@ -1704,67 +1656,8 @@
               "type": "entries",
               "name": "S7 UPPER MAPS — Southworks Annex and Signal Terrace",
               "entries": [
-                "{@b ONLY PHYSICAL MAP THIS SESSION:} B4 Signal Terrace is the one and only 24×18-square location drawn on the 36×48 TIDYBOSS mat. Treat the B1–B4 connection schematic as a navigation diagram, not a drawing assignment. At Ledger House only, the separately owned Telltale Tavern may be popped open without using the battle mat.",
-                "{@b SUPPLEMENTARY MAP SCOPE:} B1–B4 are a fully keyed southworks annex entered from A9. The connection schematic establishes exit order and an optional service ladder, not measured building geometry. These new maps do not overwrite or relocate the original Savin's Keep map elsewhere in the adventure. Reveal undiscovered rooms only when the PCs explore them.",
-                {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_southworks_upper_dm.svg"
-                      },
-                      "imageType": "map",
-                      "title": "Upper Southworks B1–B4 — DM connection map",
-                      "grid": {
-                        "type": "none"
-                      }
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_southworks_upper_player.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "Upper Southworks B1–B4 — player reference (reveal gradually)",
-                      "grid": {
-                        "type": "none"
-                      }
-                    }
-                  ]
-                },
-                "{@b REVISED B4 POSITIONS:} The 24×18 DM tactical map shows Vorresh (BR; Large 2×2) on the eastern mast dais, S1 guarding the northern ladder near the west end, and S2 on the south cargo watch. They are separated by more than 40 ft, so a 20-ft radius Fireball cannot catch all three from the unalerted setup. B3 west entry and B2 north entry remain viable. The player map intentionally omits monsters. These are NOT forced spawns; creatures move logically based on actual alerts and stealth.",
-                {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/savin_keep_b4_signal_terrace_dm.svg"
-                      },
-                      "imageType": "map",
-                      "title": "B4 Signal Terrace — DM tactical map",
-                      "grid": {
-                        "type": "none"
-                      }
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/savin_keep_b4_signal_terrace_player.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "B4 Signal Terrace — player tactical map",
-                      "grid": {
-                        "type": "none"
-                      }
-                    }
-                  ]
-                }
+                "{@b ONE CURRENT MAP:} B1 lookout, B2 winch gallery, B3 seized stores and B4 signal dais are visibly connected features of the SAME Tideworks Bastion 44×32 battlefield. The legacy B1–B4 connection schematic and old 24×18 B4 tactical SVGs are ARCHIVED, not additional physical setups or current coordinates. Consult the new combined DM/player gallery above.",
+                "{@b UPPER ZONES:} A9 gate is marked across ST2 at C29–31/R8; B1 is the adjacent higher watch landing, B2 uses C26–34/R10–19, B3 is cargo C25–32/R17–20, and B4 occupies raised C36–43/R8–19. The B4 east edge is the surf parapet, no phantom upper-keep door. The separate previously approved full upper-keep legacy map remains future material, outside this contract."
               ]
             },
             {
