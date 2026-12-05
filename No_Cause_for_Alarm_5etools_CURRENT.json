@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.31",
+        "version": "5.32",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796492034,
-        "_dateLastModifiedHash": "ncfa-v5.31-original-city-savin-last-holdout-story-pass"
+        "dateLastModified": 1796492062,
+        "_dateLastModifiedHash": "ncfa-v5.32-last-holdout-story-audit"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796492034,
-    "_dateLastModifiedHash": "ncfa-v5.31-original-city-savin-last-holdout-story-pass"
+    "dateLastModified": 1796492062,
+    "_dateLastModifiedHash": "ncfa-v5.32-last-holdout-story-audit"
   },
   "adventure": [
     {
@@ -112,7 +112,7 @@
           ]
         },
         {
-          "name": "Chapter 8: The Road to Savin Keep",
+          "name": "Chapter 8: Savin's Keep — Last Holdout of Old Bellweather",
           "headers": [
             "S7 CONTINUITY / READ FIRST — Revised Original-City Arc",
             "Opening — Long Rest, Level 5, Iona Venn at Ledger House",
@@ -1310,7 +1310,7 @@
         },
         {
           "type": "section",
-          "name": "Chapter 8: The Road to Savin Keep",
+          "name": "Chapter 8: Savin's Keep — Last Holdout of Old Bellweather",
           "entries": [
             {
               "type": "entries",
@@ -1451,7 +1451,7 @@
                 "{@b CURRENT ZONES:} FALLEN COURT C7–24/R9–21 (ruined garrison hall, not a cargo yard), RECORDS WALK C3–35/R3–6 (+10 ft, collapsed 15-ft gap around C23–25), TIDE ENGINE C26–34/R10–19 (+5 ft), OLD VAULT C25–32/R17–20, upper KEEP STAIR/UPPER GATE C36–43/R8–19 (+10 ft), DROWNED HALL in the south, from the west shallow flood to the far eastern reservoir (12 ft deep). The narrow western/northern dry routes let PCs bypass water monsters. Four incomplete wall segments and ST1–ST4 stairways remain physically traversable.",
                 "{@b GRID LABELS REINTERPRETED:} W1/W2 = tunnel exits, R1 = old guard niche off-map at C12–14/R3, R2 = old archive niche off-map at C19–21/R3. G = upper guard grating near C29–31/R8. W = old tide wheel at C30/R13; X = bypass/cross valve at C28/R13; P = removable bronze keeper pin C32/R14; UP = vertical mechanism/upper keep stair at C42/R12; S = old engraved garrison seal at C23/R13, NOT a raider alarm. Former cargo piles C1–C6 are now ruined masonry and broken furnishings; rope/nets are antique hanging chain hazards. Keep original heights and water edges. The dotted upright gate along C34, R23–32 is the submerged iron barrier separating the HYDRA'S eastern chamber from the nearer basin.",
                 "{@b PHYSICAL MAP DRAW ORDER:} Trace 44×32; W1/W2; fallen court, north walkway and 15-ft gap; deep southern water and west shallow flooded shelves; four broken walls and stairs; collapsed masonry stacks; old valves W/X/P; eastern water grating; upper keep mechanism UP. Do not place monster positions on the player version. Mark open paths between W1→court→tide wheel→upper steps and W2→records walk→R2 archival niche. The water channel and upper ramp remain distinct elevation and traversal choices.",
-                "{@b MONSTER DM STARTS:} CH = {@creature Chuul|XMM} LARGE 2×2 C14–15/R25–26; WW1/WW2 = two {@creature Water Weird|XMM} 2×2 C23–24/R25–26 and C28–29/R24–25 (verify correct official size before physical use); HY = {@creature Hydra|XMM} HUGE 3×3 C36–38/R29–31, behind the submerged iron barrier until released or plausibly bypassed. These are four POTENTIAL encounter creatures, not a compulsory unified fight. A huge 3×3 physical miniature substitute has NOT been verified in the owner's numbered binder; this is a specific final-readiness gap.",
+                "{@b MONSTER DM STARTS:} CH = {@creature Chuul|XMM} LARGE 2×2 C14–15/R25–26; WW1/WW2 = two {@creature Water Weird|XMM} 2×2 C23–24/R25–26 and C28–29/R24–25 (verified 2024 Large footprint; final mini substitute still needed); HY = {@creature Hydra|XMM} HUGE 3×3 C36–38/R29–31, behind the submerged iron barrier until released or plausibly bypassed. These are four POTENTIAL encounter creatures, not a compulsory unified fight. A huge 3×3 physical miniature substitute has NOT been verified in the owner's numbered binder; this is a specific final-readiness gap.",
                 "{@b PLAYER AGENCY:} None of the former Sahuagin, Merrow, Sea Hag Nessa, Baron Vorresh, alarm bell, coin stacks, or stolen wagon goods are present in this new prep. Their v5.30 locations and minis remain archived. The fortress and its antique mechanism are here for real reasons independent of the PCs; undiscovered foes do not spawn to use map space."
               ]
             },
@@ -1624,9 +1624,9 @@
               "name": "Audit / Final-Readiness Gaps for the New Story — v5.31",
               "entries": [
                 "{@b STORY AUDIT:} The arc reflects the DM's newest explicit decisions: old city's last holdout, secret Crown and Jord overlap, leviathan blocks sea, two-day tunnel and moderate-leveled tunnel foes, one big final subterranean Hydra distinct from leviathan, original-city shared-action testimony with destroyed consuming name, Marren Library accession lead, Crown recovery if party misses, physical no-coin dungeon, one 3rd-level scroll + two permanent uncommon magic items, puzzle to draw sea creature offshore and open harbor to Crown occupation.",
-                "{@b RULES CHECK PERFORMED:} The 2024 D&D Beyond Basic Rules published Level-5 encounter budget is 500 Low, 750 Moderate and 1100 High XP PER PC; five level-5 PCs are Low 2500, Moderate 3750, High 5500. Tunnel T1 1550, tunnel T2 3150, D4 all-three encounter 2500, Hydra 3900 (just above Moderate), **before** accounting for environmental hazards. These are budget figures, not proof of safe combat or planned damage. Hydra rules and Fire weakness use the 2024 stat block rather than invented HP. Exact 2024 Water Weird size/wording, area-of-effect interactions, Fireball and actual player sheet spells need final rule audit.",
+                "{@b RULES CHECK PERFORMED:} The 2024 D&D Beyond Basic Rules published Level-5 encounter budget is 500 Low, 750 Moderate and 1100 High XP PER PC; five level-5 PCs are Low 2500, Moderate 3750, High 5500. Tunnel T1 1550, tunnel T2 3150, D4 all-three encounter 2500, Hydra 3900 (just above Moderate), **before** accounting for environmental hazards. These are budget figures, not proof of safe combat or planned damage. Hydra rules and Fire weakness use the 2024 stat block rather than invented HP. Exact 2024 Water Weird abilities/wording, area-of-effect interactions, Fireball and actual player sheet spells need final rule audit.",
                 "{@b MAP WORK:} Reused/adapted the formerly one-full-mat 44×32 physical space into a NEW pair of original-city Drowned Foundations DM/player SVGs. Old Tideworks v5.30 map is ARCHIVED. Existing Savin upper DM/player maps are retained as theater-of-mind geography only. The Drowned Foundations geometry still needs a FULL spatial audit under the new Hydra grating and relocated figures; earlier 9/9 routes/Fireball boss spread from v5.30 DO NOT prove this new fight ready.",
-                "{@b MINI GAP:} Exact previously verified large Arcknight Chuul stand-in #149 can cover CH if still carried; two 2×2 Water Weird stand-ins and one Huge 3×3 Hydra figure are NOT verified in the numbered manifest. No invented tokens or newly assumed figure purchases. Other tunnel monster proxies need number/pocket lookup. Do not mark READY TO RUN until full inventory check or alternative approved physical figure exists.",
+                "{@b MINI GAP:} Exact previously verified large Arcknight Chuul stand-in #149 can cover CH if still carried; two confirmed-Large 2×2 Water Weird stand-ins and one Huge 3×3 Hydra figure are NOT verified in the numbered manifest. No invented tokens or newly assumed figure purchases. Other tunnel monster proxies need number/pocket lookup. Do not mark READY TO RUN until full inventory check or alternative approved physical figure exists.",
                 "{@b OTHER OPEN CHECKS:} User's final level-5 PC sheets, sixth participant attendance, monster 2024 exact stats, scenario playtests for stealth/retreat/tunnel-rest/Hydra/resource loops, two-day in-world travel pacing, and actual user tablet's 5etools import/render remain unverified. This is a **first content and canon pass**, not a claim of final table readiness."
               ]
             }
