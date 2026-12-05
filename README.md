@@ -10,34 +10,32 @@
 - [Raw 5etools homebrew import and update URL](https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/No_Cause_for_Alarm_5etools_CURRENT.json)
 - [Current canon and session handoff](CURRENT_CANON.md)
 
-Session 6 closed the Cardon Weavehouse rescue. The played record is in Chapter 7. The Crown commission, mainland road and keyed A1–A9 under-harbor passage AND B1–B4 upper southworks annex of Savin Keep are prepared in Chapter 8 of live v5.30. Original upper-keep maps are retained; other upper-keep rooms remain future locations. Played events and confirmed DM decisions take priority over old prep.
+Session 6 ended with the played rescue of Elowen from the Crown-owned Cardon Weavehouse. Chapter 7 remains the PLAYED source. The current next-session PREP in Chapter 8 of live **v5.32** is **Savin's Keep — Last Holdout of Old Bellweather**. Earlier v5.30 under-harbor raider missions are archived and are NOT table canon.
 
-## Session 7: directly in 5etools
+## Session 7: Savin's Keep last-holdout dungeon (v5.32)
 
-Chapter 8 contains **Beneath Savin's Keep** (v5.30), with 13 navigable keyed rooms (A1–A9, B1–B4), five map pairs (10 DM/player SVGs), official 2024 creature links including the Sahuagin Baron, read-aloud text, scout dialogue, optional document handouts, interactive objectives, treasures, branching outcomes and a concrete raid-ending mission resolution. All new map assets are in `img/dm/` and `img/player/`. Import the raw live JSON above for updates, **not the older PDFs**.
+- The Crown's GENUINE public contract: clear monsters so it can garrison Savin's Keep and guard Bellweather; secret royal motive: search original-city records for the mysterious magic it wants.
+- Jord privately requests evidence of the SAME unknown ancient magic; he genuinely likes the party. Neither Crown nor party knows the Radiant Well's identity.
+- A giant exterior sea beast prevents practical shipping. An ancient TWO-DAY military tunnel network with distinctive medium-tier monsters is the reliable approach.
+- The fortress lower dungeon uses ONE 44×32 physical battle map (two-square margins on 36×48 TIDYBOSS); it has water predators and one HUGE Hydra dungeon boss. The outside sea beast is a separate creature dealt with through an upper keep ACOUSTIC TIDE-LURE puzzle.
+- Historical account: original-city residents acting as one, and a missing name that 'consumed the city'. Transfer register: a specific accession **M-17** for restricted collection at EXISTING **Marren Library** (Chapter 9, area 8 Restricted Stacks). Bishop **Brann** and Brakkus at Ledger House can use this information. If PCs miss it, royal archivists can retrieve surviving duplicate documents after reclaiming the keep.
+- Dungeon rewards: one level-3 **Water Breathing** spell scroll, two uncommon permanent items (**Cloak of the Manta Ray** and **Pearl of Power**), and useful tools/potions. **No coins or monetized loot** in tunnel/dungeon. External Crown wages remain a separate contractual payment.
 
-Current combined-map geometric rehearsal is **S7 EXACT-MAP REHEARSAL — v5.30 Tideworks Bastion (CURRENT; NOT PLAYED)**. Prior v5.17–v5.24 stress tests and old run-of-show are stored separately in [Session 7 historical playtests](archive/NCFA_Session7_Prior_Playtests_Through_v5.24.md), not in the live 5etools Chapter 8 navigation. The party is expected to accept the Crown contract. The keyed upper southworks annex resolves the prior bypass dead-end. These are modeled scenarios, not exact finalized-PC combat simulations. The v5.24 B4 guard-spacing and A8 stalking/resting-range problems have been fixed in the adventure and revised DM/player maps; full 5etools browser import/render and finalized character-sheet combat remain unverified. Real browser/tablet import and SVG rendering still need checking. The other rooms in the original upper keep remain unkeyed and aren't required for this raid mission.
+### Current active map assets
 
-## Prior B4-only setup (v5.28; superseded by v5.30)
+- [One Drowned Foundations 44×32 DM map](img/dm/savin_keep_lower_keep_original_city_dm.svg)
+- [One Drowned Foundations 44×32 player map](img/player/savin_keep_lower_keep_original_city_player.svg)
+- [Approved original upper Savin Keep DM map](img/dm/savin_keep.webp), used as **theater-of-mind reference only**
+- [Approved Marren Library DM map](img/dm/marren_library.webp), reserved for the future library chapter
+- [Full archived v5.30 raider-story room keys](archive/NCFA_S7_v5.30_PreOriginalCity_LastHoldout_Rewrite.md)
 
-A8 features a telegraphed Chuul approach (resting 45 ft from the western entry), visible bait hoist and valid no-combat routes. B4 guards are spread to their north-ladder and southern-cargo posts with Vorresh guarding the eastern mast, keeping a single Fireball from catching the entire group. Five-PC monster rosters remain unchanged even if the possible sixth level-5 player, new to D&D, joins. A post-fix conditional damage model and grid checks are preserved in the live Chapter 8 playtest entry.
+**Still in preparation:** v5.32 is a full canon/story first pass, NOT final validated encounter material. Check the actual five level-5 sheets, sixth player's possible attendance, Hydra 3×3 and other physical miniature availability, all new-layout combat/route simulations, and actual tablet 5etools import/display. The earlier v5.30 guard-station Fireball/route results do not validate the NEW monster boss or drowned foundations arrangement.
 
+**Permanent table standard:** one location maximum drawn on the large mat for each session, no second tactical drawing, no separate PDF/run-sheet, honest physical mini inventory numbers/binder positions. Existing Telltale Tavern is the only permitted non-mat exception, for Ledger House.
 
-**The permanent DM session standard:** exactly ONE location drawn on the TIDYBOSS 36×48 mat per session; other combat remains theater of the mind. The Dungeons Co. Telltale Tavern pop-up is the sole additional deployable location, and only as Ledger House. No separate run-sheet/PDF requirement. The physical map is the combined Tideworks Bastion 44×32, with A5/A8/B4 now zones of this single location; all old separate tactical SVGs are archived. Miniature pulls use actual number labels, pages and pockets from the user's 161-entry Arcknight binder manifest, with transparent creature proxies; 16 total figures are cataloged (12 monsters plus four NPCs). An alarm tracker, Edda Marn's road-officer certification, and possible sixth signer's increased Crown fee are keyed.
+## Previous Session 7 preparation
 
-## Session 7 big single battlefield (v5.30)
-
-The USER-APPROVED full-size tactical location is **Tideworks Bastion 44×32 squares** on the 36×48 TIDYBOSS mat (**81.48% coverage; two-square margin**). Only ONE location is drawn. All tactical content of former A5 Cargo, A8 Cistern, B2 Controls, B3 Stores and B4 Signal Dais is now on this ONE connected island-side battlefield. A1–A4 on the mainland and the 600-foot under-harbor passage remain theater of the mind. The Ledger House Telltale Tavern is the sole physical exception.
-
-- [One full-size Tideworks Bastion DM grid](img/dm/savin_keep_tideworks_bastion_dm.svg)
-- [One full-size Tideworks Bastion player terrain grid](img/player/savin_keep_tideworks_bastion_player.svg)
-- [Archived pre-redesign room keys](archive/NCFA_Session7_v5.28_PreCombined_Battlefield_Keys.md)
-
-The **TIDEWORKS BASTION — Exact 44×32 Map Drawing Key** heading in the live 5etools Chapter 8 gives complete inclusive coordinates, terrain, elevation, access connections, fixtures, creature starts and drawing order. All 12 possible monster/foe standees have original inventory binder number labels and substitutes; no exact creature ownership is presumed. Nine navigation routes and monster footprints/Fireball boss spacing passed geometric tests. Final PC-sheet-level combined-combat playtest and actual 5etools tablet rendering remain open checks. Session 7 is PREPARED, NOT PLAYED or unconditionally ready.
-
-## Potential new player
-
-A sixth level-5 PC may attend Session 7, controlled by a **first-time D&D player**. Their attendance and build are not confirmed. The adventure includes a **S7 SIXTH PC — First-Time Player** section that maintains the original five-PC combat rosters, adds quick onboarding and simple meaningful decisions, and allows flexible session time. Do not add enemies just because a sixth person is at the table.
+Version 5.30 described a 600-foot tunnel, Sahuagin raiders, Baron Vorresh and stolen wagon goods. **That scenario is superseded and was never PLAYED**; do not use its maps or mini pull as current Session 7 prep. Source preserved in the archive above.
 
 ## Weavehouse encounter reference
 
