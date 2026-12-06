@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.48",
+        "version": "5.49",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796526872,
-        "_dateLastModifiedHash": "ncfa-v5.48-approved-t1-t2-geography"
+        "dateLastModified": 1796526943,
+        "_dateLastModifiedHash": "ncfa-v5.49-feral-wolf-form"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796526872,
-    "_dateLastModifiedHash": "ncfa-v5.48-approved-t1-t2-geography"
+    "dateLastModified": 1796526943,
+    "_dateLastModifiedHash": "ncfa-v5.49-feral-wolf-form"
   },
   "adventure": [
     {
@@ -1338,7 +1338,7 @@
                 "{@b SESSION 8 — THE LAST HOLDOUT:} Begin at the actual underkeep L1/B entry. Explore L5/L6 old prison, optional Wight #82 with Skeletons #80/#81/#83; broken L2 record walk and surviving archive L4 with Last Watch Account/Marren Library M-17; sealed noncombat watch vault L10; L9 tide-engine Troll #148 with possible Water Elemental #138 movement from L11 through genuine water sluice; matched stairs L14↔U10, upper rooms, U9 governor/U13 seaward horn/U3 resonator; verify the Crown's harbor outcome and factions. Session 8 is part of THIS SAME Chapter 8.",
                 "{@b SESSION 8 TABLE MATERIAL TO OPEN:} Map: Savins_Keep_48x36_v7_Session8_Keep_DM.svg (and player SVG), in assets/savins_keep/. Erase/redraw 48×36 dry-erase mat BETWEEN sessions, not during Session 7. Upper and lower keep each occupy 22×32 local cells, diagrammatic side by side. Stair A is LOCAL C18–19/R29–30 on BOTH floors. Pull minis #82, #80/#81/#83, #148, #138. Scroll of Water Breathing in L4, Cloak of the Manta Ray in L11, Pearl of Power near L14, two Potions of Healing at L9; Crown job pays 600 gp for six (750 gp if negotiated to 125 each), Pepper earns ONE paid service term on verified completion. Every item and treasure location is keyed below.",
                 "{@b ENCOUNTER BUDGETS (SIX LEVEL-5 PCs, 2024):} Low 3,000 XP; Moderate 4,500 XP; High 6,600 XP. Session 7: T1 800 XP (optional) and T2 2,200 XP. Session 8: L6 850 XP (optional), L9 Troll 1,800 XP, L11 Water Elemental 1,800 XP (3,600 combined if their encounters overlap). The T2 chasm terrain and Roper control abilities add risk beyond the XP figure.",
-                "{@b PREPARATION STATUS:} Chapter 8 is prepared, not played. Danielle's name, build and introduction are undecided. T1's west entrance C1/R8, east exit C22/R8, enclosed drain bypass, Harpy elevations, Roper ledge footprint and the chasm's 30-ft-lower walking route are approved and keyed on the Session 7 maps. The Werewolf's opening form and Danielle's introduction remain undecided."
+                "{@b PREPARATION STATUS:} Chapter 8 is prepared, not played. Danielle's name, build and introduction are undecided. T1's west entrance C1/R8, east exit C22/R8, enclosed drain bypass, Harpy elevations, Roper ledge footprint and the chasm's 30-ft-lower walking route are approved and keyed on the Session 7 maps. T1's Werewolf begins in feral wolf form (Medium, one square); Danielle's introduction remains undecided."
               ]
             },
             {
@@ -1404,9 +1404,9 @@
               "name": "T1 — Day-One Collapsed Gallery (Werewolf and Wolves, Miniatures-First)",
               "entries": [
                 "{@b READ ALOUD:} {@i A cracked gallery widens between fallen spear racks. Fine animal tracks cross boot prints beneath salt-furred stone. Far down the passage, something scratches at masonry, then stops listening as your light reaches it.}",
-                "{@b OPTIONAL PACK / MINIATURES:} 1 {@creature Werewolf|XMM} (#118, binder P15 back top right; CR3/700 XP; AC15/71 HP), 1 {@creature Wolf|XMM} (#102 Gray Wolf, P13 back top right; CR1/4/50 XP; AC12/11 HP), and 1 {@creature Wolf|XMM} (#105 Dark Wolf, P14 front top left; same Wolf statistics). Total 800 XP. They are an ordinary present-day hunting pack.",
+                "{@b OPTIONAL PACK / MINIATURES:} 1 {@creature Werewolf|XMM} (#118, binder P15 back top right; CR3/700 XP; AC15/71 HP), 1 {@creature Wolf|XMM} (#102 Gray Wolf, P13 back top right; CR1/4/50 XP; AC12/11 HP), and 1 {@creature Wolf|XMM} (#105 Dark Wolf, P14 front top left; same Wolf statistics). Total 800 XP. All three are feral predators; #118 begins and remains in Medium wolf form for this encounter.",
                 "{@b MAP AND ALTERNATE ROUTE:} T1 occupies GLOBAL C1–22/R2–15 on the Session 7 map (22×14 squares; 110×70 ft). Boulders provide cover. A separate masonry-enclosed, 4-ft-wide maintenance drain runs under the gallery's southern edge. Its intake opens beside the western approach before the pack's hunting area; after a 100-ft crawl it rejoins the main passage beyond the gallery's eastern exit. The drain remains physically separated from the occupied room throughout, providing a genuine bypass. The party enters the main gallery from the WEST at GLOBAL C1/R8 and leaves to the EAST at GLOBAL C22/R8. Both openings are approved and marked on the Session 7 maps. The wolves' illustrated positions are about 81 ft apart, so a single 20-ft-radius Fireball cannot initially cover both.",
-                "{@b TACTICS AND RULES:} The Werewolf uses its 2024 Pack Tactics when the required ally is adjacent to its target. A successful Wolf Bite knocks a Medium-or-smaller target Prone. A Werewolf Bite can impose lycanthropy on a Humanoid after a DC12 Constitution save; the 2024 stat block governs the effects if a cursed character falls to 0 HP. The Werewolf can speak in humanoid form, and the pack may retreat or respond to parley. The Werewolf is Large in hybrid form and Medium in wolf form; mini #118 requires a Large footprint marker if hybrid. Its opening form is still undecided.",
+                "{@b TACTICS AND RULES:} #118 is a feral Werewolf in Medium WOLF FORM, Speed 40 ft., occupying one square. It hunts with Wolves #102 and #105, growling, stalking, biting and scratching rather than speaking or negotiating. Use the 2024 {@creature Werewolf|XMM} stat block, including Pack Tactics (an active ally within 5 ft of its target), Multiattack (two Scratch attacks, one replaceable by Bite), and the DC12 Constitution save against its Bite's lycanthropy curse on a Humanoid. A cursed Humanoid reduced to 0 HP instead becomes a Werewolf with 10 HP under DM control. The two ordinary Wolves use {@creature Wolf|XMM} statistics; their Bite knocks Medium-or-smaller targets Prone. The feral pack may flee if badly hurt. Werewolf miniature #118 represents the creature in wolf form; no Large footprint marker is needed.",
                 "{@b SALVAGE:} Rusted original-city garrison emblems, 50 ft of silk rope and a usable lantern. No coins."
               ]
             },
