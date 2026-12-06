@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.44",
+        "version": "5.45",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796525920,
-        "_dateLastModifiedHash": "ncfa-v5.44-ch8-editorial-directive-cleanup"
+        "dateLastModified": 1796526164,
+        "_dateLastModifiedHash": "ncfa-v5.45-danielle-introduction-open"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796525920,
-    "_dateLastModifiedHash": "ncfa-v5.44-ch8-editorial-directive-cleanup"
+    "dateLastModified": 1796526164,
+    "_dateLastModifiedHash": "ncfa-v5.45-danielle-introduction-open"
   },
   "adventure": [
     {
@@ -1332,13 +1332,13 @@
               "name": "Chapter 8 — At-the-Table Plan (Sessions 7 and 8)",
               "entries": [
                 "{@b ONLY AUTHORITATIVE DM SOURCE:} All encounter procedures, NPC dialogue, handouts, treasure, travel, encounter balance notes, scene descriptions, player-specific stakes, faction consequences and session guidance for Savin's Keep live inside THIS Chapter 8 in No_Cause_for_Alarm_5etools_CURRENT.json. There are NO separate session run sheets. Maps are supporting artwork in GitHub assets/savins_keep/ and are identified in MAP MASTER; the JSON supplies their keys, starting monsters, encounters and vertical rules. Preserve earlier chapters and approved world canon.",
-                "{@b SESSION 7 — THE ANCIENT TUNNELS:} (a) After Weavehouse, Long Rest, level 5 and Danielle's entry as an unnamed Tabaxi Druid; (b) Crown Deputy Commissioner Iona Venn's actual commission at Ledger House, including the playable Crown writ; (c) Jord's private request about old-city records; (d) sea-beast observation at the harbor; (e) entrance hatch and Day 1 T1 optional Werewolf #118 with Wolves #102/#105; (f) night-one Watch Station T3; (g) Day 2 T4 weight-triggered pressure chamber, emergency water drain and side overflow shelter (full procedure in T4); (h) T2 featured Roper #137 + Harpies #113/#114 at Spindle Chasm; (i) stop at shield-lined island-side L1 Fallen Court entrance if the table reaches it. Scene details are in the separately navigable Chapter 8 sections immediately below, NOT another file.",
+                "{@b SESSION 7 — THE ANCIENT TUNNELS:} (a) After Weavehouse, Long Rest and level 5; Danielle's Tabaxi Druid joins via an introduction still to be developed; (b) Crown Deputy Commissioner Iona Venn's actual commission at Ledger House, including the playable Crown writ; (c) Jord's private request about old-city records; (d) sea-beast observation at the harbor; (e) entrance hatch and Day 1 T1 optional Werewolf #118 with Wolves #102/#105; (f) night-one Watch Station T3; (g) Day 2 T4 weight-triggered pressure chamber, emergency water drain and side overflow shelter (full procedure in T4); (h) T2 featured Roper #137 + Harpies #113/#114 at Spindle Chasm; (i) stop at shield-lined island-side L1 Fallen Court entrance if the table reaches it. Scene details are in the separately navigable Chapter 8 sections immediately below, NOT another file.",
                 "{@b SESSION 7 TABLE MATERIAL TO OPEN:} Map: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg (and player SVG), in assets/savins_keep/. 2024 monster references via the linked {@creature Werewolf|XMM}, {@creature Wolf|XMM}, {@creature Roper|XMM}, {@creature Harpy|XMM} stat blocks. Pull mini #118 Werewolf (P15 back top right), #102 Wolf (P13 back top right), #105 Wolf (P14 front top left), #137 Roper (P18 front top left), #113 and #114 Harpies (P15 front top left/right). Keep markers for Grappled, Poisoned, Charmed, Incapacitated, Harpy Concentration, and a 2×2 Roper footprint with altitude notes. The Crown writ and all NPC dialogue are already in Chapter 8.",
                 "{@b SESSION 7 PACING ESTIMATE FOR SIX PLAYERS:} Level-up/arrival 10–25 min; Crown negotiation 20–30; Jord 10–15; hatch/exploration and sea sighting 15–25; T1 if fought 15–35; T3 shelter/rest 5–15; T4 Drowned Passage 20–35; T2 chasm 50–90; keep arrival 5–10. Rough aggregate 2h30m–4h40m, NOT a clock or guarantee. T3 is a reasonable earlier session break; intended ending is L1, but the adventure continues next game wherever players actually stop. T1 is deliberately minor, T4 supplies a meaningful environmental hazard without combat, and T2 is the main tactical event.",
                 "{@b SESSION 8 — THE LAST HOLDOUT:} Begin at the actual underkeep L1/B entry. Explore L5/L6 old prison, optional Wight #82 with Skeletons #80/#81/#83; broken L2 record walk and surviving archive L4 with Last Watch Account/Marren Library M-17; sealed noncombat watch vault L10; L9 tide-engine Troll #148 with possible Water Elemental #138 movement from L11 through genuine water sluice; matched stairs L14↔U10, upper rooms, U9 governor/U13 seaward horn/U3 resonator; verify the Crown's harbor outcome and factions. Session 8 is part of THIS SAME Chapter 8.",
                 "{@b SESSION 8 TABLE MATERIAL TO OPEN:} Map: Savins_Keep_48x36_v7_Session8_Keep_DM.svg (and player SVG), in assets/savins_keep/. Erase/redraw 48×36 dry-erase mat BETWEEN sessions, not during Session 7. Upper and lower keep each occupy 22×32 local cells, diagrammatic side by side. Stair A is LOCAL C18–19/R29–30 on BOTH floors. Pull minis #82, #80/#81/#83, #148, #138. Scroll of Water Breathing in L4, Cloak of the Manta Ray in L11, Pearl of Power near L14, two Potions of Healing at L9; Crown job pays 600 gp for six (750 gp if negotiated to 125 each), Pepper earns ONE paid service term on verified completion. Every item and treasure location is keyed below.",
                 "{@b ENCOUNTER FRAMEWORK:} Six level-5 PCs, 2024 budgets Low 3,000 XP / Moderate 4,500 XP / High 6,600 XP. T1 = 800 XP optional; T2 = 2,200 XP featured; L6 = 850 XP optional; L9 Troll 1,800 XP and potential separate-but-overlapping L11 Water Elemental 1,800 XP (combined 3,600 XP). The Roper's AC20 and battlefield-control terrain can make the chasm dangerous even below Low XP; the Troll's regeneration and the Elemental's fire resistance complicate focus fire. Use actual initiative, creature positions, 3D ranges and RAW rather than assuming all spells or strikes hit. No player-owned character sheets are required to prepare or run these encounters.",
-                "{@b DM STATUS:} Chapter 8 is prepared, not played. Danielle's final character name, subclass and spells are still unknown. T1's entry edge, T2 Harpy starting elevations and the T3 Long Rest schedule are now keyed directly in their encounter sections."
+                "{@b DM STATUS:} Chapter 8 is prepared, not played. Danielle's introduction, character name, subclass and spells remain undecided. T1's entry edge, T2 Harpy starting elevations and the T3 Long Rest schedule are now keyed directly in their encounter sections."
               ]
             },
             {
@@ -1346,7 +1346,7 @@
               "name": "Opening — Long Rest, Level 5, Iona Venn at Ledger House",
               "entries": [
                 "{@b STARTING STATE:} The Weavehouse story is closed, its participants are not sought for that raid, and the party is nearly empty of magical resources. Provide a Long Rest opportunity and handle milestone level 5. None of the long rest, level advancement, briefing or new mission is PLAYED in the current checkpoint.",
-                "{@b DANIELLE'S INTRODUCTION:} Danielle's Tabaxi Druid arrives at Ledger House as Iona Venn recruits the expedition. Venn offers her the same contract and terms as the other five adventurers. Danielle supplies her own character name and reason for accepting; the immediate reason to accompany the group is the Crown's paid mission. She has no automatically assigned connection to the Crown, Jord, the keep, or the ancient mystery.",
+                "{@b DANIELLE'S INTRODUCTION — OPEN:} Danielle's sixth PC is an as-yet-unnamed Tabaxi Druid. How she meets the party, when she appears, her relationship to the Crown commission and her personal reason for joining have NOT been decided by the DM. No arrival scene or motivation is established.",
                 "{@b NPC:} Deputy Commissioner Iona Venn, human woman in her mid-40s, tall, close-cropped iron-gray hair and ink on her left cuff, neat travel coat and small Crown pin. Precise, quietly impatient, rubs the edge of folded papers. She works for the real royal administration at Koven House; she does NOT disclose the underlying antiquarian search.",
                 "{@b READ / OUTWARD PURPOSE:} {@i 'Savin's Keep is the oldest fortification in this harbor. Before the city was lost, it was the last position to hold. Since then, monsters have nested beneath it, and now a creature large enough to close the water has taken the strait. His Highness intends to restore the fortress to guard Bellweather. We need people capable of surviving its lower works.'}",
                 "{@b TERMS (RETAINED OFFER, REFRAMED SCOPE):} A genuine Crown writ offers 100 gp for each named signer who materially participates, up to 125 gp each if Venn approves a negotiated fee. Six confirmed players = 600 gp, potentially 750 gp if all six sign and negotiate. This is Crown CONTRACT PAYMENT for the completed job, NOT dungeon coin treasure; there is NO coin in the dungeon. Pepper receives ONE paid term after confirmation. The fort must be safe to occupy and ships must be able to reach it again, not merely have its most visible creature killed.",
