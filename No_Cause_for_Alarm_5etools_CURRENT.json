@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.55",
+        "version": "5.56",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796528826,
-        "_dateLastModifiedHash": "ncfa-v5.55-session7-final-locked"
+        "dateLastModified": 1796583352,
+        "_dateLastModifiedHash": "ncfa-v5.56-session7-5etools-map-gallery"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796528826,
-    "_dateLastModifiedHash": "ncfa-v5.55-session7-final-locked"
+    "dateLastModified": 1796583352,
+    "_dateLastModifiedHash": "ncfa-v5.56-session7-5etools-map-gallery"
   },
   "adventure": [
     {
@@ -1318,7 +1318,7 @@
               "type": "entries",
               "name": "Session 7 — Canon and Continuity",
               "entries": [
-                "{@b SESSION 7 STATUS:} LOCKED FOR PLAY (NCFA v5.55). All scenes remain unplayed. Danielle's character name and personal history, and the identity of the voice in L1, are intentionally unspecified. Revise this session only on the DM's explicit request.",
+                "{@b SESSION 7 STATUS:} LOCKED FOR PLAY (NCFA v5.56). All scenes remain unplayed. Danielle's character name and personal history, and the identity of the voice in L1, are intentionally unspecified. Revise this session only on the DM's explicit request.",
                 "{@b STARTING CANON:} Session 7 has not been played. After the Weavehouse rescue, Elowen returned to Tulcornix, Pepper burned the files, and Jarrock and Aaron left an Iron Covenant symbol as a false trail. Nothing ties the party to the raid. The next proposed Crown commission concerns Savin's Keep.",
                 "{@b PARTY / MILESTONE:} Jarrock (Emmi, Dragonborn Rogue), Aaron Dunamus (Austin, Dhampir Fighter/Warlock), Arunum (Kiersten, Kalashtar World Tree Barbarian), Pepper (Christian, Human Light Cleric), Detritus (Elena, Rock Gnome Wizard), and Danielle's unnamed Tabaxi Druid make six planned level-5 PCs after a Long Rest. Jord introduces Danielle's Tabaxi Druid at Ledger House; her character name and personal background remain open. Pepper still owes four paid service terms; successful Crown contract completion counts as one.",
                 "{@b LOCATIONS:} Savin's Keep stands on an island guarding Bellweather's harbor. Ledger House is Brakkus's independent inn; Koven House is Crown headquarters. Marren Library has Restricted Stacks (room 8) and Storage (room 9), and is distinct from Blackstone Temple and Varen Keep. No basement has been established at Marren Library.",
@@ -1449,6 +1449,67 @@
               "name": "MAP MASTER — 48×36 Session Maps",
               "entries": [
                 "{@b BATTLE-MAT FILES:} Use one 48×36 grid mat for each session, redrawing between them. Session 7: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg and matching PLAYER SVG. Session 8: Savins_Keep_48x36_v7_Session8_Keep_DM.svg and matching PLAYER SVG. Files and PNG counterparts are in assets/savins_keep/. Each square is 5 ft.",
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg"
+                      },
+                      "imageType": "map",
+                      "title": "Session 7 — Ancient Tunnels (DM map, 48×36)",
+                      "grid": {
+                        "type": "none"
+                      },
+                      "width": 2016,
+                      "height": 1512
+                    },
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session7_Tunnels_PLAYER.svg"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "Session 7 — Ancient Tunnels (player map, 48×36)",
+                      "grid": {
+                        "type": "none"
+                      },
+                      "width": 2016,
+                      "height": 1512
+                    },
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_DM.svg"
+                      },
+                      "imageType": "map",
+                      "title": "Session 8 — Savin's Keep (DM map, 48×36)",
+                      "grid": {
+                        "type": "none"
+                      },
+                      "width": 2016,
+                      "height": 1512
+                    },
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_PLAYER.svg"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "Session 8 — Savin's Keep (player map, 48×36)",
+                      "grid": {
+                        "type": "none"
+                      },
+                      "width": 2016,
+                      "height": 1512
+                    }
+                  ]
+                },
                 "{@b SESSION 7 PANEL LOCATIONS (GLOBAL GRID):} T1 Collapsed Gallery C1–22/R2–15; T3 Dry Watch Station C25–46/R2–15; T2 Spindle Chasm C1–46/R18–33. The panels represent distant locations along the two-day route, not connecting rooms. Encounter-specific elevations, entrances, exits and hazards are keyed in T1–T4.",
                 "{@b SESSION 8 FORTRESS FLOOR POSITIONS (GLOBAL 0-BASED):} Upper Keep C1–22/R2–33 = **22×32** squares. Underkeep C25–46/R2–33 = **22×32** squares. The two panels are stacked floors represented side-by-side for DM convenience, NOT adjacent ground-level buildings. Both are substantially larger than the prior 21×19 floor footprints. Erase/retrace only between Session 7 and Session 8; there is no need to redraw between the upper and lower keep during Session 8.",
                 "{@b EXACT VERTICAL STAIR A CHECK:} Upper U10 and lower L14 have identical 2×2 stair footprints at LOCAL C18–19/R29–30. U10 shares an actual doorway into U4 Mess from LOCAL C17/R30; L14 shares a doorway with L13 dry bypass across LOCAL C17/R29, and another entrance from L9 at LOCAL C20/R27→R28. Both connected floors have no isolated stair cells. Exterior U1 gate G is upper LOCAL C0/R28; the two-day military tunnel emerges into underkeep L1 entrance B at lower LOCAL C0/R29.",
