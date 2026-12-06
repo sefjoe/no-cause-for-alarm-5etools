@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.53",
+        "version": "5.54",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796528020,
-        "_dateLastModifiedHash": "ncfa-v5.53-werewolf-bite-save-immunity"
+        "dateLastModified": 1796528669,
+        "_dateLastModifiedHash": "ncfa-v5.54-last-watch-cliffhanger"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796528020,
-    "_dateLastModifiedHash": "ncfa-v5.53-werewolf-bite-save-immunity"
+    "dateLastModified": 1796528669,
+    "_dateLastModifiedHash": "ncfa-v5.54-last-watch-cliffhanger"
   },
   "adventure": [
     {
@@ -1330,7 +1330,7 @@
               "type": "entries",
               "name": "Chapter 8 — At-the-Table Plan (Sessions 7 and 8)",
               "entries": [
-                "{@b SESSION 7 ORDER:} Long Rest and level 5; Jord brings Danielle's Tabaxi Druid to Ledger House and introduces her; Crown Deputy Commissioner Iona Venn's writ; Jord's private request; sea-beast sighting and coastal service hatch; Day 1 T1 optional feral Werewolf pack; overnight at T3; Day 2 T4 flooding chamber and T2 Spindle Chasm; emergence at island-side entrance B into L1 Fallen Court. Danielle's character name and backstory remain hers to decide.",
+                "{@b SESSION 7 ORDER:} Long Rest and level 5; Jord brings Danielle's Tabaxi Druid to Ledger House and introduces her; Crown Deputy Commissioner Iona Venn's writ; Jord's private request; sea-beast sighting and coastal service hatch; Day 1 T1 optional feral Werewolf pack; overnight at T3; Day 2 T4 flooding chamber and T2 Spindle Chasm; arrival at island-side entrance B in L1 Fallen Court, ending on the eerie voice that echoes the T3 watch order. Danielle's character name and backstory remain hers to decide.",
                 "{@b SESSION 7 PREP:} Map: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg with matching PLAYER SVG. Monster links: {@creature Werewolf|XMM}, {@creature Wolf|XMM}, {@creature Roper|XMM}, {@creature Harpy|XMM}. Conditions to mark: Grappled, Poisoned, Charmed and Incapacitated, plus Harpy Concentration. Mini numbers and pocket locations appear in T1 and T2.",
                 "{@b SESSION 8 — THE LAST HOLDOUT:} Begin at the actual underkeep L1/B entry. Explore L5/L6 old prison, optional Wight #82 with Skeletons #80/#81/#83; broken L2 record walk and surviving archive L4 with Last Watch Account/Marren Library M-17; sealed noncombat watch vault L10; L9 tide-engine Troll #148 with possible Water Elemental #138 movement from L11 through genuine water sluice; matched stairs L14↔U10, upper rooms, U9 governor/U13 seaward horn/U3 resonator; verify the Crown's harbor outcome and factions. Session 8 is part of THIS SAME Chapter 8.",
                 "{@b SESSION 8 TABLE MATERIAL TO OPEN:} Map: Savins_Keep_48x36_v7_Session8_Keep_DM.svg (and player SVG), in assets/savins_keep/. Erase/redraw 48×36 dry-erase mat BETWEEN sessions, not during Session 7. Upper and lower keep each occupy 22×32 local cells, diagrammatic side by side. Stair A is LOCAL C18–19/R29–30 on BOTH floors. Pull minis #82, #80/#81/#83, #148, #138. Scroll of Water Breathing in L4, Cloak of the Manta Ray in L11, Pearl of Power near L14, two Potions of Healing at L9; Crown job pays 600 gp for six (750 gp if negotiated to 125 each), Pepper earns ONE paid service term on verified completion. Every item and treasure location is keyed below.",
@@ -1462,7 +1462,8 @@
               "name": "D1 — Island Tunnel Mouth / Fallen Court, Map L1",
               "entries": [
                 "{@b ARRIVAL:} The Day 2 tunnel emerges at underkeep entrance B into L1 Fallen Court. {@i A ruined court lies beneath the island fortress. Ancient shields still lean where old defenders stacked them. Saltwater catches the light beneath broken stairs, and far above the wind moans through a bronze horn.}",
-                "{@b MAP:} On Session 8 keep-only map v7, L1 occupies LOWER LOCAL C0–10/R25–31; B is the open west entry at local C0/R29. L1 connects north into L15 via LOCAL C8/R25 and L7 at C3/R25, and east to flooded L11 at LOCAL C10/R28. From L15 the dry route goes through L8 Armory to L9 Tide Engine and L13/L14 stairs. The entry is quiet, allowing normal exploration and scouting.",
+                "{@b SESSION 7 ENDING — READ ALOUD:} {@i For the first time in two days, you can hear the sea. Then you hear something else: footsteps. Slow and uneven, metal scraping against stone. From deeper in the darkness, a voice speaks. 'Remain at your posts until relieved.' The exact words carved into the watch station where you slept. The footsteps stop. 'Who comes to relieve us?'} End Session 7 on the question, before revealing the speaker. The source of the voice and footsteps is not yet established; resolve in Session 8 without assuming the Wight or another keyed creature is responsible.",
+                "{@b MAP:} On Session 8 keep-only map v7, L1 occupies LOWER LOCAL C0–10/R25–31; B is the open west entry at local C0/R29. L1 connects north into L15 via LOCAL C8/R25 and L7 at C3/R25, and east to flooded L11 at LOCAL C10/R28. From L15 the dry route goes through L8 Armory to L9 Tide Engine and L13/L14 stairs. L1 has no immediate triggered combat. The voice heard at the end of Session 7 does not add an enemy to the court or block ordinary exploration at the start of Session 8.",
                 "{@b HISTORY:} These are material signs of the ORIGINAL Bellweather's last defensive position, not the later reclaimed city or the Crown's forced-debt system. No Radiant Well proof in the court."
               ]
             },
@@ -1610,7 +1611,7 @@
                 "{@b VERIFICATION:} Crown officers arrive by a safer vessel or along the ancient approach after the party demonstrates opening access; they inspect the cleared route and horn mechanism over the next day(s), not instantly. They record completion and Venn/Koven House authorize the previously negotiated 100 gp per signatory (125 if amended) and ONE paid service credit for Pepper. No dungeon coin loot. Rescue, recovered records and alternate solutions affect faction reactions, while the Crown payment remains the negotiated amount.",
                 "{@b POLITICAL CONSEQUENCE:} The Crown truly gains the coastal fortress it wants, which improves its control of the occupied city. At the same time, royal scholars gain a legitimate pretext to inspect records from original Bellweather. The players might have advanced BOTH a public good (secure sea access) and an authoritarian intelligence objective; let them discover this through unfolding events, not omniscient narration.",
                 "{@b THE NEXT CHAPTER:} Marren Library is already Chapter 9 and has a real approved DM/player map. Its nine rooms include Librarian's Office 3, Restricted Stacks 8, Storage 9. The new M-17 lead gives the resistance a target; contents/current occupants, concealed architecture, and any link to the Radiant Well remain genuinely OPEN until developed. Varen Keep and the Radiant Well stay separately located; NEVER rename Savin's Keep to Varen Keep.",
-                "{@b STOP POINTS:} Planned Session 7 closes at B/L1 immediately after the chasm and two-day crossing; T3 after the overnight watch is an earlier natural pause if needed. Planned Session 8 closes after U9/U13/U3 acoustic lure and the resulting Crown verification or a convincing cliffhanger at the machinery. These are planned stopping points, not played-session records."
+                "{@b STOP POINTS:} Planned Session 7 finishes in L1 Fallen Court with the words 'Remain at your posts until relieved,' followed by the unknown voice asking, 'Who comes to relieve us?' The speaker is left unrevealed for the planned four-week hiatus. T3 after the overnight watch remains an earlier pause if time runs short. Session 8 resumes in the court, then continues to the keep's interior, acoustic lure and Crown verification."
               ]
             }
           ]
