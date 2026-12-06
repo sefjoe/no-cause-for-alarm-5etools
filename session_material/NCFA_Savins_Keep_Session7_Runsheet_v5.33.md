@@ -1,3 +1,13 @@
+# ARCHIVED / SUPERSEDED — DO NOT USE AS CURRENT SESSION PREP
+
+This **v5.33** run sheet is retained for revision history only. The current Savin's Keep Chapter 8 is **v5.34**, planned across two sessions. The two-Mummy battle and older encounter count below are no longer current.
+
+- [Current Session 7: The Ancient Tunnels](NCFA_Savins_Keep_Session7_Runsheet_v5.34.md)
+- [Current Session 8: The Last Holdout](NCFA_Savins_Keep_Session8_Runsheet_v5.34.md)
+- [Current campaign JSON](../No_Cause_for_Alarm_5etools_CURRENT.json)
+
+---
+
 # NCFA • SAVIN'S KEEP
 ## Session 7 DM Run Sheet | v5.33 provisional | Prepared, not played
 
