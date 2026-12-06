@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.50",
+        "version": "5.51",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796527083,
-        "_dateLastModifiedHash": "ncfa-v5.50-session7-editorial-cleanup"
+        "dateLastModified": 1796527096,
+        "_dateLastModifiedHash": "ncfa-v5.51-role-title-correction"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796527083,
-    "_dateLastModifiedHash": "ncfa-v5.50-session7-editorial-cleanup"
+    "dateLastModified": 1796527096,
+    "_dateLastModifiedHash": "ncfa-v5.51-role-title-correction"
   },
   "adventure": [
     {
@@ -1330,7 +1330,7 @@
               "type": "entries",
               "name": "Chapter 8 — At-the-Table Plan (Sessions 7 and 8)",
               "entries": [
-                "{@b SESSION 7 ORDER:} Long Rest and level 5; Crown Commissioner Iona Venn's writ at Ledger House; Jord's private request; sea-beast sighting and coastal service hatch; Day 1 T1 optional feral Werewolf pack; overnight at T3; Day 2 T4 flooding chamber and T2 Spindle Chasm; emergence at island-side entrance B into L1 Fallen Court. Danielle's introduction will be established separately before this opening is finalized.",
+                "{@b SESSION 7 ORDER:} Long Rest and level 5; Crown Deputy Commissioner Iona Venn's writ at Ledger House; Jord's private request; sea-beast sighting and coastal service hatch; Day 1 T1 optional feral Werewolf pack; overnight at T3; Day 2 T4 flooding chamber and T2 Spindle Chasm; emergence at island-side entrance B into L1 Fallen Court. Danielle's introduction will be established separately before this opening is finalized.",
                 "{@b SESSION 7 PREP:} Map: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg with matching PLAYER SVG. Monster links: {@creature Werewolf|XMM}, {@creature Wolf|XMM}, {@creature Roper|XMM}, {@creature Harpy|XMM}. Conditions to mark: Grappled, Poisoned, Charmed and Incapacitated, plus Harpy Concentration. Mini numbers and pocket locations appear in T1 and T2.",
                 "{@b SESSION 8 — THE LAST HOLDOUT:} Begin at the actual underkeep L1/B entry. Explore L5/L6 old prison, optional Wight #82 with Skeletons #80/#81/#83; broken L2 record walk and surviving archive L4 with Last Watch Account/Marren Library M-17; sealed noncombat watch vault L10; L9 tide-engine Troll #148 with possible Water Elemental #138 movement from L11 through genuine water sluice; matched stairs L14↔U10, upper rooms, U9 governor/U13 seaward horn/U3 resonator; verify the Crown's harbor outcome and factions. Session 8 is part of THIS SAME Chapter 8.",
                 "{@b SESSION 8 TABLE MATERIAL TO OPEN:} Map: Savins_Keep_48x36_v7_Session8_Keep_DM.svg (and player SVG), in assets/savins_keep/. Erase/redraw 48×36 dry-erase mat BETWEEN sessions, not during Session 7. Upper and lower keep each occupy 22×32 local cells, diagrammatic side by side. Stair A is LOCAL C18–19/R29–30 on BOTH floors. Pull minis #82, #80/#81/#83, #148, #138. Scroll of Water Breathing in L4, Cloak of the Manta Ray in L11, Pearl of Power near L14, two Potions of Healing at L9; Crown job pays 600 gp for six (750 gp if negotiated to 125 each), Pepper earns ONE paid service term on verified completion. Every item and treasure location is keyed below.",
