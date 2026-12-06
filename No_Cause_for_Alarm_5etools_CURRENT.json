@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.52",
+        "version": "5.53",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796527726,
-        "_dateLastModifiedHash": "ncfa-v5.52-jord-introduces-danielle"
+        "dateLastModified": 1796528020,
+        "_dateLastModifiedHash": "ncfa-v5.53-werewolf-bite-save-immunity"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796527726,
-    "_dateLastModifiedHash": "ncfa-v5.52-jord-introduces-danielle"
+    "dateLastModified": 1796528020,
+    "_dateLastModifiedHash": "ncfa-v5.53-werewolf-bite-save-immunity"
   },
   "adventure": [
     {
@@ -1402,7 +1402,7 @@
                 "{@b READ ALOUD:} {@i A cracked gallery widens between fallen spear racks. Fine animal tracks cross boot prints beneath salt-furred stone. Far down the passage, something scratches at masonry, then stops listening as your light reaches it.}",
                 "{@b OPTIONAL PACK / MINIS:} 1 {@creature Werewolf|XMM} (#118, P15 back top right; CR3/700 XP; AC15/71 HP), 1 {@creature Wolf|XMM} (#102 Gray Wolf, P13 back top right; CR1/4/50 XP; AC12/11 HP), and 1 {@creature Wolf|XMM} (#105 Dark Wolf, P14 front top left; same statistics as #102). Total 800 XP. #118 is a feral Werewolf in Medium wolf form, hunting with the two normal wolves.",
                 "{@b MAP / MAINTENANCE DRAIN:} T1 occupies GLOBAL C1–22/R2–15 (22×14 squares; 110×70 ft). Boulders provide cover. The party enters from WEST C1/R8 and leaves through EAST C22/R8. The separate 4-ft-wide, masonry-enclosed drain has an intake beside the western approach, outside the pack's hunting area. Its 100-ft crawl rejoins the main passage beyond the eastern exit, providing a genuine route around the gallery and its wolves.",
-                "{@b FERAL PACK / 2024 RULES:} Werewolf #118 remains in Medium wolf form (Speed 40 ft.; one 5-ft square) and uses {@creature Werewolf|XMM} statistics. Pack Tactics grants Advantage when an ally within 5 ft of the target isn't Incapacitated. Multiattack: two Scratch attacks, with one replaceable by Bite. Bite: DC12 Constitution save for a Humanoid or lycanthropy curse; a cursed Humanoid reduced to 0 HP instead becomes a Werewolf with 10 HP under DM control. Ordinary {@creature Wolf|XMM} Bite knocks Medium-or-smaller targets Prone. The pack stalks, growls, attacks and may retreat when injured.",
+                "{@b FERAL PACK / 2024 RULES:} Werewolf #118 remains in Medium wolf form (Speed 40 ft.; one 5-ft square) and uses {@creature Werewolf|XMM} statistics. Pack Tactics grants Advantage when an ally within 5 ft of the target isn't Incapacitated. Multiattack: two Scratch attacks, with one replaceable by Bite. Bite: a Humanoid makes a DC12 Constitution save; on a failure it is cursed and, if reduced to 0 HP while cursed, instead becomes a Werewolf with 10 HP under DM control. On a success it is immune to this particular Werewolf's curse for 24 hours. Ordinary {@creature Wolf|XMM} Bite knocks Medium-or-smaller targets Prone. The pack stalks, growls, attacks and may retreat when injured.",
                 "{@b SALVAGE:} Rusted original-city garrison emblems, 50 ft of silk rope and a usable lantern. No coins."
               ]
             },
