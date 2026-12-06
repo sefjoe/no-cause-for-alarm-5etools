@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.54",
+        "version": "5.55",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796528669,
-        "_dateLastModifiedHash": "ncfa-v5.54-last-watch-cliffhanger"
+        "dateLastModified": 1796528826,
+        "_dateLastModifiedHash": "ncfa-v5.55-session7-final-locked"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796528669,
-    "_dateLastModifiedHash": "ncfa-v5.54-last-watch-cliffhanger"
+    "dateLastModified": 1796528826,
+    "_dateLastModifiedHash": "ncfa-v5.55-session7-final-locked"
   },
   "adventure": [
     {
@@ -1318,6 +1318,7 @@
               "type": "entries",
               "name": "Session 7 — Canon and Continuity",
               "entries": [
+                "{@b SESSION 7 STATUS:} LOCKED FOR PLAY (NCFA v5.55). All scenes remain unplayed. Danielle's character name and personal history, and the identity of the voice in L1, are intentionally unspecified. Revise this session only on the DM's explicit request.",
                 "{@b STARTING CANON:} Session 7 has not been played. After the Weavehouse rescue, Elowen returned to Tulcornix, Pepper burned the files, and Jarrock and Aaron left an Iron Covenant symbol as a false trail. Nothing ties the party to the raid. The next proposed Crown commission concerns Savin's Keep.",
                 "{@b PARTY / MILESTONE:} Jarrock (Emmi, Dragonborn Rogue), Aaron Dunamus (Austin, Dhampir Fighter/Warlock), Arunum (Kiersten, Kalashtar World Tree Barbarian), Pepper (Christian, Human Light Cleric), Detritus (Elena, Rock Gnome Wizard), and Danielle's unnamed Tabaxi Druid make six planned level-5 PCs after a Long Rest. Jord introduces Danielle's Tabaxi Druid at Ledger House; her character name and personal background remain open. Pepper still owes four paid service terms; successful Crown contract completion counts as one.",
                 "{@b LOCATIONS:} Savin's Keep stands on an island guarding Bellweather's harbor. Ledger House is Brakkus's independent inn; Koven House is Crown headquarters. Marren Library has Restricted Stacks (room 8) and Storage (room 9), and is distinct from Blackstone Temple and Varen Keep. No basement has been established at Marren Library.",
@@ -1331,6 +1332,7 @@
               "name": "Chapter 8 — At-the-Table Plan (Sessions 7 and 8)",
               "entries": [
                 "{@b SESSION 7 ORDER:} Long Rest and level 5; Jord brings Danielle's Tabaxi Druid to Ledger House and introduces her; Crown Deputy Commissioner Iona Venn's writ; Jord's private request; sea-beast sighting and coastal service hatch; Day 1 T1 optional feral Werewolf pack; overnight at T3; Day 2 T4 flooding chamber and T2 Spindle Chasm; arrival at island-side entrance B in L1 Fallen Court, ending on the eerie voice that echoes the T3 watch order. Danielle's character name and backstory remain hers to decide.",
+                "{@b SESSION 7 FINAL BEAT:} After the chasm and enclosed crossing, reach entrance B/L1, deliver the two-part arrival and Last Watch read-aloud, and stop on {@i 'Who comes to relieve us?'} before identifying the speaker. Session 8 begins with the characters in the Fallen Court. This is the intended four-week-hiatus cliffhanger.",
                 "{@b SESSION 7 PREP:} Map: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg with matching PLAYER SVG. Monster links: {@creature Werewolf|XMM}, {@creature Wolf|XMM}, {@creature Roper|XMM}, {@creature Harpy|XMM}. Conditions to mark: Grappled, Poisoned, Charmed and Incapacitated, plus Harpy Concentration. Mini numbers and pocket locations appear in T1 and T2.",
                 "{@b SESSION 8 — THE LAST HOLDOUT:} Begin at the actual underkeep L1/B entry. Explore L5/L6 old prison, optional Wight #82 with Skeletons #80/#81/#83; broken L2 record walk and surviving archive L4 with Last Watch Account/Marren Library M-17; sealed noncombat watch vault L10; L9 tide-engine Troll #148 with possible Water Elemental #138 movement from L11 through genuine water sluice; matched stairs L14↔U10, upper rooms, U9 governor/U13 seaward horn/U3 resonator; verify the Crown's harbor outcome and factions. Session 8 is part of THIS SAME Chapter 8.",
                 "{@b SESSION 8 TABLE MATERIAL TO OPEN:} Map: Savins_Keep_48x36_v7_Session8_Keep_DM.svg (and player SVG), in assets/savins_keep/. Erase/redraw 48×36 dry-erase mat BETWEEN sessions, not during Session 7. Upper and lower keep each occupy 22×32 local cells, diagrammatic side by side. Stair A is LOCAL C18–19/R29–30 on BOTH floors. Pull minis #82, #80/#81/#83, #148, #138. Scroll of Water Breathing in L4, Cloak of the Manta Ray in L11, Pearl of Power near L14, two Potions of Healing at L9; Crown job pays 600 gp for six (750 gp if negotiated to 125 each), Pepper earns ONE paid service term on verified completion. Every item and treasure location is keyed below.",
@@ -1342,11 +1344,11 @@
               "name": "Opening — Long Rest, Level 5, Iona Venn at Ledger House",
               "entries": [
                 "{@b OPENING:} The party can recover with a Long Rest and advance to level 5 after the Weavehouse rescue, before departing on the Crown expedition.",
-                "{@b DANIELLE — JORD'S INTRODUCTION:} At Ledger House after the party has rested, Jord enters with Danielle's Tabaxi Druid. He makes a simple introduction before Iona Venn presents the Crown commission. The Druid's name comes from Danielle's character sheet; her personal history and her relationship with Jord beyond this introduction are not established.",
                 "{@b JORD INTRODUCES THE NEW ARRIVAL:} {@i Jord walks through the inn door with a Tabaxi at his side. 'There you are! I wanted you to meet someone. This is [character name]. She's a druid, and I thought you lot ought to know one another.' He turns to her. 'These are the adventurers I told you about.'} Danielle can respond in a sentence or simply say hello. Iona Venn's commission follows, offering the same contract terms to everyone who joins.",
                 "{@b IONA VENN:} Crown Deputy Commissioner; human woman in her mid-40s with close-cropped iron-gray hair, ink on her left cuff, a neat travel coat and a small Crown pin. Precise and quietly impatient, she rubs the edge of folded papers when waiting. She works at Koven House.",
                 "{@b READ / OUTWARD PURPOSE:} {@i 'Savin's Keep is the oldest fortification in this harbor. Before the city was lost, it was the last position to hold. Since then, monsters have nested beneath it, and now a creature large enough to close the water has taken the strait. His Highness intends to restore the fortress to guard Bellweather. We need people capable of surviving its lower works.'}",
                 "{@b CONTRACT:} The Crown offers 100 gp per named participant, negotiable to 125 gp per person with Venn's written approval. Six signers receive 600 gp, or 750 gp at the higher rate, upon verified completion. The keep must be safe to occupy and reachable by supply ships. Completion grants Pepper one paid service term; the dungeon itself holds no coin treasure.",
+                "{@b WRIT SIGNATURE:} Venn sets the public writ on the table with six blank lines for the participants. To the new Tabaxi, she asks, {@i 'And what name shall I put down for you?'} Each signatory is offered the same Crown contract terms.",
                 "{@b VENN'S INFORMATION:} Savin's Keep is ancient; monsters infest its foundations; a sea beast blocks shipping; an old military approach remains. Venn provides a schematic of the entrance and two days of rations. She knows no complete monster roster and has no confirmed evidence of a magical source. Royal antiquarians may investigate afterward, officially as part of salvage cataloging.",
                 "{@b LIKELY QUESTIONS:} 'Why us?' They survived Kellan's Well, and soldiers cannot be spared for an uncertain underground expedition. 'Why not sail?' The beast has driven off traffic; the Crown will not risk a supply boat. 'What's inside?' Ruined foundations, flooded chambers and creatures, without a reliable room-by-room plan. 'What if the beast remains?' Occupation cannot be confirmed until supply vessels can approach. 'Can we refuse?' Venn reacts professionally; the offer can be declined.",
                 "{@b DM-ONLY PURPOSE:} The Crown's military objective is genuine. A separate confidential order instructs its later survey team to collect testimony and antiquities concerning the old city's unexplained magic. Venn keeps that order confidential; the public Crown writ mentions only the fortress and harbor mission."
@@ -1400,6 +1402,7 @@
               "name": "T1 — Day-One Collapsed Gallery",
               "entries": [
                 "{@b READ ALOUD:} {@i A cracked gallery widens between fallen spear racks. Fine animal tracks cross boot prints beneath salt-furred stone. Far down the passage, something scratches at masonry, then stops listening as your light reaches it.}",
+                "{@b FRESH TRACKS:} On the approach to T1, three sets of wolf tracks lead toward the gallery, one making noticeably deeper prints. A character who inspects the ground can tell their number and direction without a check. The deeper prints alone do not identify a Werewolf.",
                 "{@b OPTIONAL PACK / MINIS:} 1 {@creature Werewolf|XMM} (#118, P15 back top right; CR3/700 XP; AC15/71 HP), 1 {@creature Wolf|XMM} (#102 Gray Wolf, P13 back top right; CR1/4/50 XP; AC12/11 HP), and 1 {@creature Wolf|XMM} (#105 Dark Wolf, P14 front top left; same statistics as #102). Total 800 XP. #118 is a feral Werewolf in Medium wolf form, hunting with the two normal wolves.",
                 "{@b MAP / MAINTENANCE DRAIN:} T1 occupies GLOBAL C1–22/R2–15 (22×14 squares; 110×70 ft). Boulders provide cover. The party enters from WEST C1/R8 and leaves through EAST C22/R8. The separate 4-ft-wide, masonry-enclosed drain has an intake beside the western approach, outside the pack's hunting area. Its 100-ft crawl rejoins the main passage beyond the eastern exit, providing a genuine route around the gallery and its wolves.",
                 "{@b FERAL PACK / 2024 RULES:} Werewolf #118 remains in Medium wolf form (Speed 40 ft.; one 5-ft square) and uses {@creature Werewolf|XMM} statistics. Pack Tactics grants Advantage when an ally within 5 ft of the target isn't Incapacitated. Multiattack: two Scratch attacks, with one replaceable by Bite. Bite: a Humanoid makes a DC12 Constitution save; on a failure it is cursed and, if reduced to 0 HP while cursed, instead becomes a Werewolf with 10 HP under DM control. On a success it is immune to this particular Werewolf's curse for 24 hours. Ordinary {@creature Wolf|XMM} Bite knocks Medium-or-smaller targets Prone. The pack stalks, growls, attacks and may retreat when injured.",
@@ -1438,8 +1441,7 @@
                 "{@b READ ALOUD:} {@i The old bridge stops at a torn edge above darkness. Pale stalagmites grow from the far wall, and two distant silhouettes unfold wings above the shaft. Below, a maintenance ladder descends into blackness.}",
                 "{@b MONSTERS / OWNED MINIS:} 1 {@creature Roper|XMM} (#137, P18 front top left; CR5/1,800 XP; AC20/93 HP), plus 2 {@creature Harpy|XMM} (#113 blue wings, P15 front top left; #114 orange wings, P15 front top right; CR1/200 XP, AC11/38 HP each). Total 2,200 XP.",
                 "{@b CHASM / STARTING POSITIONS:} Panel GLOBAL C1–46/R18–33. An impassable 15-ft-wide gap occupies C23–25/R18–33 at bridge elevation, with broken bridge stubs at C15–22 and C26–34 near R25–27. The stone floor is 30 ft below bridge level, including beneath the broken bridge (normally 3d6 falling damage). A falling creature lands on the floor directly below its horizontal position. The lower route runs from near-bank ladder/ramp C19/R30 to a foot crossing around R32 and up far-bank ladder/ramp C29/R30. Roper #137 occupies C32–33/R23–24 (Large, 2×2), on the far ledge at bridge elevation. Harpy #113 starts C28/R20, 15 ft above bridge elevation; #114 starts C41/R30, 30 ft above bridge elevation.",
-                "{@b COMBAT / 2024 RULES:} {@creature Roper|XMM}: two Tentacles (+7, 60-ft reach), Reel (pull each grappled target up to 30 ft straight toward it), then two Bites (+7, 5-ft reach) if in range. Tentacle hits Grapple (escape DC14) and Poison until escape. Each tentacle is independently attackable (AC20, 10 HP, immune to Poison/Psychic); destroying it releases its captive and it regrows at the start of the Roper's next turn. {@creature Harpy|XMM} Luring Song: DC11 Wisdom save for Humanoids/Giants in its 300-ft Emanation at song's start; sustained by Concentration. On failure, Charmed and Incapacitated, moving toward that Harpy. The target ignores other Harpies' songs and repeats its save at turn's end, before entering damaging terrain, and when damaged by someone other than that Harpy. A success grants 24-hour immunity to that Harpy's song.",
-                "{@b IF BYPASSED:} The party continues toward the island with the resources it retained."
+                "{@b COMBAT / 2024 RULES:} {@creature Roper|XMM}: two Tentacles (+7, 60-ft reach), Reel (pull each grappled target up to 30 ft straight toward it), then two Bites (+7, 5-ft reach) if in range. Tentacle hits Grapple (escape DC14) and Poison until escape. Each tentacle is independently attackable (AC20, 10 HP, immune to Poison/Psychic); destroying it releases its captive and it regrows at the start of the Roper's next turn. {@creature Harpy|XMM} Luring Song: DC11 Wisdom save for Humanoids/Giants in its 300-ft Emanation at song's start; sustained by Concentration. On failure, Charmed and Incapacitated, moving toward that Harpy. The target ignores other Harpies' songs and repeats its save at turn's end, before entering damaging terrain, and when damaged by someone other than that Harpy. A success grants 24-hour immunity to that Harpy's song."
               ]
             },
             {
