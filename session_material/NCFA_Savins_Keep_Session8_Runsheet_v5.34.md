@@ -2,7 +2,7 @@
 ## Session 8 DM Run Sheet | v5.34 | THE LAST HOLDOUT
 **Status:** Prepared, not played. **Party:** six level-5 PCs: Emmi/Jarrock, Austin/Aaron Dunamus, Kiersten/Arunum, Christian/Pepper, Elena/Detritus, Danielle/unnamed Tabaxi Druid.
 **Continuity:** Begins whenever the party reaches the island-side underkeep. This is the second part of Chapter 8, not a new campaign chapter.
-**Map:** Exact 48×36 one-mat layout: upper keep at global C1–21/R2–20, underkeep at C26–46/R2–20. Stair **A** in U10 and L14 has identical **LOCAL C18–19/R16–17** 2×2 footprints. Tunnels below are representative scene maps.
+**Map:** Dedicated **Session 8 v7 keep-only 48×36 drawing**, saved as `assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_DM.svg` with a matching player map. After Session 7, erase the tunnel layout. On Session 8 map the **upper floor = global C1–22/R2–33** and **underkeep = global C25–46/R2–33**, each an expanded **22×32** local grid. Stair **A** in U10 and L14 has identical **LOCAL C18–19/R29–30** 2×2 footprints. No tunnel zones are drawn on this Session 8 mat.
 
 ### Initial exploration
 - **L1 Fallen Court / entry B**, LOCAL C0/R16: old shield stack, ruins of original Bellweather's last defense. No opening combat.
