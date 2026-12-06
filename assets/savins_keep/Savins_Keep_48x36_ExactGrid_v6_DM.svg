@@ -379,7 +379,7 @@
 <text x="1806.0" y="621.0" text-anchor="middle" font-size="13" fill="#F5DEA0" font-weight="700">L9</text>
 <text x="1806.0" y="640.0" text-anchor="middle" font-size="10" fill="#DCE4E7" font-weight="500">TIDE ENGINE</text>
 <text x="1869.0" y="390.0" text-anchor="middle" font-size="13" fill="#F5DEA0" font-weight="700">L10</text>
-<text x="1869.0" y="409.0" text-anchor="middle" font-size="10" fill="#DCE4E7" font-weight="500">SEALED VAULT</text>
+<text x="1869.0" y="409.0" text-anchor="middle" font-size="10" fill="#DCE4E7" font-weight="500">WATCH VAULT</text>
 <text x="1701.0" y="814.0" text-anchor="middle" font-size="13" fill="#F4E2AE" font-weight="700">L13</text>
 <text x="1701.0" y="831.0" text-anchor="middle" font-size="9" fill="#CFD6DA" font-weight="500">DRY BYPASS</text>
 <text x="1869.0" y="814.0" text-anchor="middle" font-size="13" fill="#F4E2AE" font-weight="700">L14</text>
@@ -611,12 +611,6 @@
 <circle cx="1743.0" cy="609.0" r="17" fill="#CE7B61" stroke="#201A20" stroke-width="2"/>
 <text x="1743.0" y="613.0" text-anchor="middle" font-size="11" fill="#141A1A" font-weight="800">148</text>
 <text x="1743.0" y="639.0" text-anchor="middle" font-size="9" fill="#F8E7D4" font-weight="700" paint-order="stroke" stroke="#23303A" stroke-width="2">TROLL</text>
-<circle cx="1885.8" cy="378.0" r="10" fill="#B7A36B" stroke="#201A20" stroke-width="2"/>
-<text x="1885.8" y="382.0" text-anchor="middle" font-size="11" fill="#141A1A" font-weight="800">84</text>
-<text x="1885.8" y="401.0" text-anchor="middle" font-size="9" fill="#F8E7D4" font-weight="700" paint-order="stroke" stroke="#23303A" stroke-width="2">MUMMY</text>
-<circle cx="1885.8" cy="449.4" r="10" fill="#B7A36B" stroke="#201A20" stroke-width="2"/>
-<text x="1885.8" y="453.4" text-anchor="middle" font-size="11" fill="#141A1A" font-weight="800">86</text>
-<text x="1885.8" y="472.4" text-anchor="middle" font-size="9" fill="#F8E7D4" font-weight="700" paint-order="stroke" stroke="#23303A" stroke-width="2">MUMMY</text>
 <circle cx="1339.8" cy="399.0" r="10" fill="#C69AC3" stroke="#201A20" stroke-width="2"/>
 <text x="1339.8" y="403.0" text-anchor="middle" font-size="11" fill="#141A1A" font-weight="800">82</text>
 <text x="1339.8" y="422.0" text-anchor="middle" font-size="9" fill="#F8E7D4" font-weight="700" paint-order="stroke" stroke="#23303A" stroke-width="2">WIGHT</text>
