@@ -120,23 +120,23 @@
             "Jord — The Private Conversation",
             "The Sea Beast — Why Ships Cannot Reach Savin's Keep",
             "Two Days Through the Ancient Tunnels — Route and Clock",
-            "T1 — Day-One Collapsed Gallery (First Monster Encounter)",
-            "T2 — Day-Two Spindle Chasm (Second Monster Encounter)",
+            "T1 — Day-One Collapsed Gallery (Werewolf and Wolves, Miniatures-First)",
+            "T2 — Day-Two Spindle Chasm (Roper and Two Harpies, Miniatures-First)",
             "T3 — Dry Watch Station / Long Rest",
-            "DUNGEON MAP — One 44×32 Physical Location, Drowned Foundations",
-            "D1 — Island Tunnel Mouth / Fallen Court",
-            "D2 — Records Walk, R1 Rest Niche, and R2 Archive Niche",
+            "MAP MASTER — 48×36 Exact Grid, Two Matched Floors + Three Tunnel Zones",
+            "D1 — Island Tunnel Mouth / Fallen Court, Map L1",
+            "D2 — Records Walk L2, L3 Guard Niche and Sealed Archive L4",
             "HANDOUT 1 — Last Watch Account (Ancient; Partly Ruined)",
             "HANDOUT 2 — Transfer Register / Marren Library Lead",
-            "D3 — Old Tide Engine, Vault and Water Controls",
-            "D4 — The Flooded Foundations (Chuul and Water Guardians)",
-            "D5 — The Grated Hydra Reservoir (Big Dungeon Boss)",
-            "Upper Savin's Keep — Preserve Approved Interior Geography",
-            "Final Puzzle — Call the Leviathan Away, Reopen the Harbor",
-            "Dungeon Treasure and Supplies — NO Coins",
+            "D3 — L9 Tide Engine, L13 Dry Bypass and Stair A Controls",
+            "D4 — L11 Flooded Sump (Water Elemental, Owned Mini #138)",
+            "D5 — L9 Troll and L10 Sealed Mummy Vault (Separate Physical Threats)",
+            "Upper Savin's Keep — Exact 21×19 Garrison Rooms, Vertical Stair A",
+            "Final Puzzle — Water Governor → Horn → Resonator, Lure Sea Beast Offshore",
+            "Dungeon Treasure and Supplies — No Coins; Current v6 Map Coordinates",
             "Clue and Faction Response Tracker — Brakkus, Brann, Jord, Crown",
             "Crown Verification, Pepper's Credit and Future Campaign",
-            "Audit / Final-Readiness Gaps for the New Story — v5.31"
+            "FINAL TABLE READINESS AUDIT — v5.33 Six PCs / Miniatures-First"
           ]
         },
         {
@@ -1467,7 +1467,7 @@
                 "{@b PLAYER-FACING OLD REGISTER:} {@i 'Relief is not coming. Duplicate watch narratives, treatment notes, and the First-Day accounts are to be sent to the Marren collection in Bellweather. Keep no complete index in this fortress.'}",
                 "{@b LATER CATALOGUE SLIP (PHYSICALLY SEPARATE FROM ANCIENT PAGE):} A clerk from a LATER, RECLAIMED era annotated the register: {@i 'Marren Library. Restricted collection. Accessions marked M-17. Refer to the restricted catalogue, not the public reading shelves.'} This does NOT establish the hidden documents are still present now; the current library exists and its APPROVED DM MAP includes Restricted Stacks, area 8, and Storage, area 9. A concealed basement has NOT been established.",
                 "{@b ACTIONABLE FOR RESISTANCE:} The PARTY can tell Brakkus and Bishop Brann: Marren Library, restricted catalogue/collection accession M-17, First-Day accounts. It is specific enough that they can discreetly research the actual building before the Crown secures the shelves. Brakkus's Oghma devotion and librarian mother explain why he takes the clue seriously, not a secret preexisting relationship to the present library.",
-                "{@b IF PCs MISS BOTH ITEMS:} After the party reopens the keep, Crown investigators conduct an ordinary multi-day inventory of R2 and the upper watchroom, FIND the old surviving register and follow the same Marren lead. This happens OFFSCREEN through their legitimate search, not omniscient notice of party decisions. The party need not receive an automatic DM announcement, but observable royal inquiries and records requests can later alert Brakkus. If the PCs destroyed every copy, Crown recovery is not automatic; respond to what genuinely survives."
+                "{@b IF PCs MISS BOTH ITEMS:} After the party reopens the keep, Crown investigators conduct an ordinary multi-day inventory of L4 and the upper U9 governor cabinet, FIND the surviving register and follow the same Marren lead. This happens OFFSCREEN through their legitimate search, not omniscient notice of party decisions. The party need not receive an automatic DM announcement, but observable royal inquiries and records requests can later alert Brakkus. If the PCs destroyed every copy, Crown recovery is not automatic; respond to what genuinely survives."
               ]
             },
             {
