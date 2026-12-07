@@ -15,7 +15,7 @@ This chapter takes place **before** Bellweather's Council sells the city to the 
 ### Characters and Places
 
 - **Brakkus Ledgerhelm**, proprietor of Ledger House: a scarred, broad-shouldered half-orc with the calm, economical movements of a veteran. A retired paladin of **Oghma** and an exceptionally capable protector, he speaks plainly, keeps promises, and attends to a person's needs before asking about their business. He has no public office.
-- **Jord**, a road-worn gnome merchant: broad through the shoulders, with a dusty but well-made coat and callused hands. Courteous, shrewd, and protective of his inventory, he has lost a strongbox and a horse in the ruined district. A commercial lead, not an official patron.
+- **Jord**, an 86-year-old gnome merchant with untidy sandy hair, expressive eyebrows, spectacles, broad work-worn shoulders, and a patched, many-pocketed coat. Cheerful, quick-talking, resourceful, and shrewd, he has lost a strongbox and a horse in the ruined district. A commercial lead, not an official patron.
 - **The storm victims**: **Hesta Fen** and her young son **Wren** at the shelter; **Marek Vale**, the wagon driver, and **Ilen Farrow**, his trapped passenger; and reclamation workers **Sera Venn** and **Dalen Rusk** in the flood. They are civilians caught in an ordinary, violent storm.
 - **Ledger House**: Brakkus's independent inn and boarding house. In the initial city, it is a place for workers, travelers, and families displaced by damage, not an arm of the Council.
 
@@ -150,7 +150,7 @@ By morning, merchants are moving again, and the party can select a lead. The fol
 
 #### Lead A. Jord's Missing Horse and Strongbox
 
-A gnome merchant named **Jord** is lodging in the city after a bad run through the ruined streets. He seeks capable people to track down a missing horse and a locked strongbox. He can show where his wagon was last seen and describe distinctive harness fittings and the strongbox's size. He offers **10 percent off one later purchase of goods priced at up to 500 gp** (a maximum saving of 50 gp) if they return both items. He is prepared to negotiate if the party finds only one. The trail leads toward the Slums.
+A gnome merchant named **Jord** is lodging in the city after a bad run through the ruined streets. He seeks capable people to track down a missing horse and a locked strongbox. He can show where his wagon was last seen and describe distinctive harness fittings and the strongbox's size. He offers **a 20 percent discount on future purchases** if they return both items. He is prepared to negotiate if the party finds only one. The trail leads toward the Slums.
 
 Jord's property is his concern; he has no authority to order the characters to investigate. The strongbox belongs to him, not to the Council.
 
@@ -164,7 +164,7 @@ The Council Hall has posted a **75 gp per character** contract for a capable par
 
 #### Lead D. Independent Exploration
 
-Any character may visit shops, investigate rumors, pursue personal business, or enter the district on their own initiative. **The Tiny Mage**, a shop operated by **Tiera Dame**, is one possible stop for supplies and street information. Tiera is a compact halfling with quick dark eyes, a practical apron, and several small pouches. She knows that theft and scavenging are common in the Slums; she does not know what happened to the missing surveyors.
+Any character may visit shops, investigate rumors, pursue personal business, or enter the district on their own initiative. **The Tiny Mage**, a shop operated by **Tiera Dame**, is one possible stop for supplies and street information. Tiera is a 48-year-old halfling woman, small even for a halfling, with curly auburn hair, dark-brown eyes, a green vest beneath her apron, and keys and pouches at her belt. She is friendly, quick-speaking, observant, and slightly gossipy. She knows that theft and scavenging are common in the Slums; she does not know what happened to the missing surveyors.
 
 ## 3. Rewards and Ending
 
