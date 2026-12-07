@@ -1,0 +1,84 @@
+name: NCFA chapter PDF proof
+on:
+  push:
+    branches:
+      - editorial/standalone-adventure-rewrite
+    paths:
+      - '.github/workflows/ncfa-chapter-pdf.yml'
+      - 'publishing/chapters/**'
+      - 'img/dm/storm_rescue.webp'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chapter-01:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install rendering tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y pandoc weasyprint poppler-utils fonts-dejavu-core
+          python -m pip install pypdf
+      - name: Build PDF with checked-in map
+        run: |
+          mkdir -p publishing/build
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          src = Path('publishing/chapters/01-the-storm/01-the-storm.md').read_text()
+          asset = Path('img/dm/storm_rescue.webp')
+          assert asset.is_file() and asset.stat().st_size > 10000, 'Missing original storm map'
+          src = re.sub(r'https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/(img/[^)]+)', r'\1', src)
+          assert '](img/dm/storm_rescue.webp)' in src
+          Path('publishing/build/chapter-01.md').write_text(src)
+          PY
+          cat > publishing/build/layout.css <<'CSS'
+          @page {
+            size: Letter;
+            margin: 0.72in 0.72in 0.78in;
+            @bottom-left { content: "OFFSCREEN WORLDS  /  NCFA  /  EDITORIAL DRAFT"; font: 8pt sans-serif; color: #53605d; }
+            @bottom-right { content: counter(page); font: 9pt sans-serif; color: #53605d; }
+          }
+          body { font-family: "DejaVu Serif", serif; font-size: 10.5pt; line-height: 1.43; color: #222b29; }
+          h1,h2,h3,h4 { font-family: "DejaVu Serif", serif; color: #304f49; break-after: avoid; line-height: 1.2; }
+          h1 { font-size: 29pt; border-bottom: 2px solid #a58c58; padding-bottom: 8pt; }
+          h2 { font-size: 19pt; border-bottom: 1px solid #a58c58; padding-bottom: 4pt; margin-top: 17pt; }
+          h3 { font-size: 15pt; margin-top: 13pt; }
+          h4 { font-size: 12pt; }
+          p,li { orphans: 3; widows: 3; }
+          blockquote { background: #f0eee4; border-left: 3pt solid #a58c58; padding: 7pt 12pt; margin: 10pt 0; }
+          blockquote p { margin: 4pt 0; }
+          table { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 9pt 0; }
+          th,td { padding: 5pt; vertical-align: top; border-bottom: 0.5pt solid #b6c1ba; }
+          th { background: #304f49; color: white; text-align: left; }
+          tr { break-inside: avoid; }
+          figure { break-inside: avoid; margin: 10pt auto; text-align: center; }
+          img { max-width: 100%; max-height: 7.6in; object-fit: contain; }
+          figcaption { font-size: 9pt; color: #53605d; }
+          CSS
+          pandoc publishing/build/chapter-01.md --from markdown --to html5 --standalone --metadata title="Chapter 1: The Storm" --css publishing/build/layout.css -o publishing/build/chapter-01.html
+          # Resolve local paths relative to the checkout root, not the temporary HTML directory.
+          weasyprint --base-url "$PWD/" publishing/build/chapter-01.html publishing/build/NCFA_Chapter_01_The_Storm.pdf
+      - name: Verify map embedding and manuscript text
+        run: |
+          pdf=publishing/build/NCFA_Chapter_01_The_Storm.pdf
+          pdfimages -list "$pdf"
+          python - <<'PY'
+          from pypdf import PdfReader
+          p = PdfReader('publishing/build/NCFA_Chapter_01_The_Storm.pdf')
+          images = [im for page in p.pages for im in page.images]
+          assert any(im.image.width >= 1000 and im.image.height >= 1200 for im in images), 'Original map not embedded at expected resolution'
+          text = '\n'.join(page.extract_text() or '' for page in p.pages)
+          for marker in ('Failing Shelter', 'Overturned Wagon', 'Flooded Drainage', 'Ledger House', '20 percent discount', 'Chapter Reference'):
+              assert marker in text, f'Missing manuscript section: {marker}'
+          print(f'Validated {len(p.pages)} pages, {len(images)} embedded images.')
+          PY
+          pdftoppm -r 100 -png "$pdf" publishing/build/preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NCFA-Chapter-01-PDF
+          path: |
+            publishing/build/NCFA_Chapter_01_The_Storm.pdf
+            publishing/build/preview-*.png
+          if-no-files-found: error
