@@ -115,7 +115,7 @@ Ledger House is a two-story tavern and boarding house with guest rooms above and
 
 > The air inside Ledger House smells of bread, wet wool, and woodsmoke. Coats hang from every spare peg. Someone has turned two tables into a place for laying out bandages; someone else is carrying bowls of stew to people who look too tired to ask.
 >
-> A broad-shouldered half-orc with graying scars along one forearm looks up from the hearth. He takes in the mud on your boots, the state of your clothes, and the injured coming in behind you.
+> A broad-shouldered half-orc with pale scars along one forearm looks up from the hearth. He takes in the mud on your boots, the state of your clothes, and the injured coming in behind you.
 >
 > “Food first,” he says. “A place to dry out next. Tell me what happened after you've had both.”
 
@@ -150,7 +150,7 @@ By morning, merchants are moving again, and the party can select a lead. The fol
 
 #### Lead A. Jord's Missing Horse and Strongbox
 
-A gnome merchant named **Jord** is lodging in the city after a bad run through the ruined streets. He seeks capable people to track down a missing horse and a locked strongbox. He can show where his wagon was last seen and describe distinctive harness fittings and the strongbox's size. He offers **10 percent off one later purchase of goods priced at up to 500 gp** (a maximum saving of 50 gp) if they return both items. He is prepared to negotiate if the party finds only one. The trail leads toward the Slums. 
+A gnome merchant named **Jord** is lodging in the city after a bad run through the ruined streets. He seeks capable people to track down a missing horse and a locked strongbox. He can show where his wagon was last seen and describe distinctive harness fittings and the strongbox's size. He offers **10 percent off one later purchase of goods priced at up to 500 gp** (a maximum saving of 50 gp) if they return both items. He is prepared to negotiate if the party finds only one. The trail leads toward the Slums.
 
 Jord's property is his concern; he has no authority to order the characters to investigate. The strongbox belongs to him, not to the Council.
 
