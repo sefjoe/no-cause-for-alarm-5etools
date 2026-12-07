@@ -1,6 +1,6 @@
 # Standalone NCFA Rewrite — Editorial Record
 
-**Source reviewed:** \`No_Cause_for_Alarm_5etools_CURRENT.json\`, main-branch source v5.60, inspected December 7, 2026. The file has NOT been modified by this rewrite. The earlier detailed draft is on branch \`archive/pre-nov-2026-canon-reset\`, source v4.59. The rewrite is isolated to \`editorial/standalone-adventure-rewrite\`.
+**Source reviewed:** `No_Cause_for_Alarm_5etools_CURRENT.json`, main-branch source v5.60, inspected December 7, 2026. The file has NOT been modified by this rewrite. The earlier detailed draft is on branch `archive/pre-nov-2026-canon-reset`, source v4.59. The rewrite is isolated to `editorial/standalone-adventure-rewrite`.
 
 ## Governing decisions
 
@@ -12,7 +12,7 @@
 
 ## Chapter 1: The Storm
 
-**Working manuscript:** \`01-the-storm.md\`
+**Working manuscript:** `01-the-storm.md`
 
 **Status:** Complete standalone *draft* for a DM to run. Not yet publication-ready or incorporated into the live JSON.
 
@@ -24,7 +24,7 @@ This manuscript is a **playable re-creation**, not a retroactive record of what 
 
 ### Map-to-text audit, December 7
 
-Inspected \`img/dm/storm_rescue.webp\` directly.
+Inspected `img/dm/storm_rescue.webp` directly.
 
 | Image fact | Published manuscript treatment | Result |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ The image can be used as both the revealable scene map and the DM's terrain refe
 
 ### Ledger House asset discrepancy
 
-The image \`img/dm/ledger_house.webp\` shows a shrine labeled **"Shrine to Torm"**. This is wrong under current NCFA canon. Brakkus is a paladin of **Oghma**. The Chapter 1 manuscript uses Oghma and deliberately does not embed that map until the image label is corrected. The rest of the inn's visible layout supports the manuscript's ground-floor and upper-floor descriptions.
+The image `img/dm/ledger_house.webp` shows a shrine labeled **"Shrine to Torm"**. This is wrong under current NCFA canon. Brakkus is a paladin of **Oghma**. The Chapter 1 manuscript uses Oghma and deliberately does not embed that map until the image label is corrected. The rest of the inn's visible layout supports the manuscript's ground-floor and upper-floor descriptions.
 
 **Publication blocker:** correct this source-art label while preserving the map's layout. The Chapter 1 text does not license reverting Brakkus's deity.
 
@@ -75,7 +75,7 @@ These details can appear in a purchased adventure. They must not overwrite confi
 ### Remaining editorial checks before publication
 
 - Produce a keyed DM derivative of the storm image without shifting the underlying scene geography.
-- Correct \`ledger_house.webp\` "Torm" label to "Oghma" before embedding the inn plan.
+- Correct `ledger_house.webp` "Torm" label to "Oghma" before embedding the inn plan.
 - Proofread layout and line lengths in the eventual PDF and 5etools rendering.
 - Verify encounter mechanics against the chosen 2024 rules reference and do a fresh independent cold-read of the finished formatted chapter.
 - Confirm that any change to a figure derived from old preparation is a **module decision**, not an alteration of played campaign history.
