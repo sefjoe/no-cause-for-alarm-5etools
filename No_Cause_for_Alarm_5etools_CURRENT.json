@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.57",
+        "version": "5.58",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796604463,
-        "_dateLastModifiedHash": "ncfa-v5.57-session7-partial-play-record"
+        "dateLastModified": 1796604632,
+        "_dateLastModifiedHash": "ncfa-v5.58-session7-cliffhanger-combat-map-lessons"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1796604463,
-    "_dateLastModifiedHash": "ncfa-v5.57-session7-partial-play-record"
+    "dateLastModified": 1796604632,
+    "_dateLastModifiedHash": "ncfa-v5.58-session7-cliffhanger-combat-map-lessons"
   },
   "adventure": [
     {
@@ -1318,8 +1318,9 @@
               "type": "entries",
               "name": "Session 7 — Canon and Continuity",
               "entries": [
-                "{@b SESSION 7 PLAYED — PARTIAL TABLE REPORT:} Session 7 was played for exactly three hours. The DM reported that the two-day approach had too few substantive locations and that the written map/encounter relationship was difficult to interpret, requiring extensive improvisation. The Werewolf and two ordinary Wolves were relocated from the planned T1 gallery into the barracks/watch-station area, and the old 'Remain at your posts until relieved' watch order was placed in those barracks. The DM judged the combat balance successful. Other encounter outcomes, player decisions, casualties, discoveries and the actual stopping point have not yet been reported.",
-                "{@b ORIGINAL SESSION 7 PLAN — RETAINED AS PREP, NOT PLAYED CANON:} The remainder of Chapter 8 preserves the v5.56 pre-session adventure design for reference. Actual play supersedes that design where the DM reports differences. Do not assume that an encounter, Long Rest, Danielle's introduction, or the planned Fallen Court cliffhanger occurred without an explicit play report.",
+                "{@b SESSION 7 PLAYED — CONFIRMED TABLE REPORT:} Session 7 lasted exactly three hours. The two-day tunnel approach contained too few substantive situations, and the written relationship between map panels and encounter locations was difficult to follow, requiring extensive DM improvisation. The DM moved the encounter of one feral wolf-form Werewolf and two ordinary Wolves from the planned collapsed gallery to the barracks/watch-station area, and placed the ancient 'Remain at your posts until relieved' watch order in those barracks. The party later fought the Roper and two Harpies at the chasm; the DM described that fight as very fun and judged the session's combat balance successful. The party reached Savin's Keep and experienced the planned cliffhanger, ending on the mysterious 'Who comes to relieve us?' challenge. Specific character actions, casualties, rests, and remaining encounter outcomes have not yet been reported; do not assume unreported prep occurred.",
+                "{@b ORIGINAL SESSION 7 PLAN — RETAINED AS PREP, NOT PLAYED CANON:} The remainder of Chapter 8 preserves the pre-session design for reference; the confirmed Session 7 table report above overrides planned encounter placement and other differences. Do not assume any unreported encounter, Long Rest, or character introduction occurred just because it appears in prep. The party DID reach the planned Fallen Court cliffhanger after the Roper/Harpy encounter.",
+                "{@b DM LESSON FROM SESSION 7 (PREPARATION STANDARD):} When a combat has only a few monsters, its usable combat space should be smaller and more focused; avoid spreading a sparse encounter across a huge open map unless the terrain and range are themselves the tactical premise. Physical mat dimensions are a maximum capacity, not a target encounter footprint. Also: do not treat elapsed in-world days as playable substance; multi-day travel requires enough distinct actionable situations, and every illustrated panel must have unambiguous spatial separation and navigation instructions. Apply these lessons while preparing Session 8 and later sessions; this is not a retroactive change to the already-played encounters or existing Session 8 maps.",
                 "{@b PARTY / MILESTONE:} Jarrock (Emmi, Dragonborn Rogue), Aaron Dunamus (Austin, Dhampir Fighter/Warlock), Arunum (Kiersten, Kalashtar World Tree Barbarian), Pepper (Christian, Human Light Cleric), Detritus (Elena, Rock Gnome Wizard), and Danielle's unnamed Tabaxi Druid make six planned level-5 PCs after a Long Rest. Jord introduces Danielle's Tabaxi Druid at Ledger House; her character name and personal background remain open. Pepper still owes four paid service terms; successful Crown contract completion counts as one.",
                 "{@b LOCATIONS:} Savin's Keep stands on an island guarding Bellweather's harbor. Ledger House is Brakkus's independent inn; Koven House is Crown headquarters. Marren Library has Restricted Stacks (room 8) and Storage (room 9), and is distinct from Blackstone Temple and Varen Keep. No basement has been established at Marren Library.",
                 "{@b ORIGINAL CITY:} Savin's Keep was the last holdout of original Bellweather before its collapse; today's inhabited city was reclaimed later. Ancient accounts say townspeople began speaking and acting as one and that an erased name 'consumed the city.' These are historical accounts, not a proven explanation.",
@@ -1331,7 +1332,7 @@
               "type": "entries",
               "name": "Chapter 8 — At-the-Table Plan (Sessions 7 and 8)",
               "entries": [
-                "{@b ORIGINAL SESSION 7 ORDER (PREP):} Long Rest and level 5; Jord brings Danielle's Tabaxi Druid to Ledger House and introduces her; Crown Deputy Commissioner Iona Venn's writ; Jord's private request; sea-beast sighting and coastal service hatch; Day 1 T1 optional feral Werewolf pack; overnight at T3; Day 2 T4 flooding chamber and T2 Spindle Chasm; arrival at island-side entrance B in L1 Fallen Court, ending on the eerie voice that echoes the T3 watch order. Danielle's character name and backstory remain hers to decide.",
+                "{@b ORIGINAL SESSION 7 ORDER (HISTORICAL PREP; PLAYED OUTCOMES ABOVE SUPERSEDE):} Long Rest and level 5; Jord brings Danielle's Tabaxi Druid to Ledger House and introduces her; Crown Deputy Commissioner Iona Venn's writ; Jord's private request; sea-beast sighting and coastal service hatch; Day 1 T1 optional feral Werewolf pack; overnight at T3; Day 2 T4 flooding chamber and T2 Spindle Chasm; arrival at island-side entrance B in L1 Fallen Court, ending on the eerie voice that echoes the T3 watch order. Danielle's character name and backstory remain hers to decide.",
                 "{@b SESSION 7 FINAL BEAT:} After the chasm and enclosed crossing, reach entrance B/L1, deliver the two-part arrival and Last Watch read-aloud, and stop on {@i 'Who comes to relieve us?'} before identifying the speaker. Session 8 begins with the characters in the Fallen Court. This is the intended four-week-hiatus cliffhanger.",
                 "{@b SESSION 7 PREP:} Map: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg with matching PLAYER SVG. Monster links: {@creature Werewolf|XMM}, {@creature Wolf|XMM}, {@creature Roper|XMM}, {@creature Harpy|XMM}. Conditions to mark: Grappled, Poisoned, Charmed and Incapacitated, plus Harpy Concentration. Mini numbers and pocket locations appear in T1 and T2.",
                 "{@b SESSION 8 — THE LAST HOLDOUT:} Begin at the actual underkeep L1/B entry. Explore L5/L6 old prison, optional Wight #82 with Skeletons #80/#81/#83; broken L2 record walk and surviving archive L4 with Last Watch Account/Marren Library M-17; sealed noncombat watch vault L10; L9 tide-engine Troll #148 with possible Water Elemental #138 movement from L11 through genuine water sluice; matched stairs L14↔U10, upper rooms, U9 governor/U13 seaward horn/U3 resonator; verify the Crown's harbor outcome and factions. Session 8 is part of THIS SAME Chapter 8.",
