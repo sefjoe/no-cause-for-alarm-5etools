@@ -16,7 +16,7 @@ This chapter takes place **before** Bellweather's Council sells the city to the 
 
 - **Brakkus Ledgerhelm**, proprietor of Ledger House: a scarred, broad-shouldered half-orc with the calm, economical movements of a veteran. A retired paladin of **Oghma** and an exceptionally capable protector, he speaks plainly, keeps promises, and attends to a person's needs before asking about their business. He has no public office.
 - **Jord**, a road-worn gnome merchant: broad through the shoulders, with a dusty but well-made coat and callused hands. Courteous, shrewd, and protective of his inventory, he has lost a strongbox and a horse in the ruined district. A commercial lead, not an official patron.
-- **The storm victims**: an injured wagon passenger, a shaken driver, an adult and child under a damaged roof, and two reclamation laborers stranded on the floodplain. They are civilians trying to survive an ordinary, violent storm.
+- **The storm victims**: **Hesta Fen** and her young son **Wren** at the shelter; **Marek Vale**, the wagon driver, and **Ilen Farrow**, his trapped passenger; and reclamation workers **Sera Venn** and **Dalen Rusk** in the flood. They are civilians caught in an ordinary, violent storm.
 - **Ledger House**: Brakkus's independent inn and boarding house. In the initial city, it is a place for workers, travelers, and families displaced by damage, not an arm of the Council.
 
 The storm encounter needs no monster stat blocks. Treat the civilians as **Commoners** if combat statistics become necessary; the horse uses the ordinary **Draft Horse** statistics if required.
@@ -63,17 +63,17 @@ The clocks are visible. Describe cracked joints, slipping mud, floating boards, 
 
 ### S1. Failing Shelter
 
-The north-side stone shell has no intact roof except the portion shown on the map. An adult has crouched around a child beneath it. The roof is supported by a single warped beam. Runoff is undercutting the broken wall nearest the road.
+The north-side stone shell has no intact roof except the portion shown on the map. **Hesta Fen** has crouched around her son **Wren** beneath it. The roof is supported by a single warped beam. Runoff is undercutting the broken wall nearest the road.
 
 **Rescue.** An adjacent character can lead or carry either civilian out through the open south side as an action; they follow directions and do not resist. Moving both out takes two character actions, or one action if a suitable spell or carrying method moves them together. A character can instead prop the main beam with an appropriate timber and a successful **DC 12 Strength (Athletics)** check, or identify and shore up the correct joint with **DC 12 Intelligence (Carpenter's Tools or Mason's Tools)**. A successful brace prevents the collapse long enough for both civilians to walk out.
 
 **Collapse.** At the end of round 3, if neither evacuation nor bracing has succeeded, the remaining roof falls into the structure. Each civilian still under it takes **2 bludgeoning damage** and is trapped under light masonry. A character working under the roof makes a **DC 12 Dexterity saving throw**, taking **1d6 bludgeoning damage** on a failure, or half as much on a success. After the collapse, a character can free a trapped civilian with an action and a successful **DC 13 Strength (Athletics)** check or an equivalent means of lifting rubble. Subsequent attempts are possible. The child is frightened but can describe the trapped adult's location.
 
-**What they know.** The adult and child were traveling toward Bellweather to stay with relatives. They know nothing about secret factions, ancient magic, or the ruined district's inhabitants.
+**What they know.** Hesta and Wren were traveling toward Bellweather to stay with relatives. Hesta can identify the family's lodging address if someone offers to escort them.
 
 ### S2. Overturned Wagon
 
-A single draft horse is harnessed to a freight wagon that has fallen onto its side. The driver has escaped to the east and is sitting in the mud, dazed but conscious. A second traveler lies pinned under the lower edge of the wagon bed. The cargo is mostly cloth, barrels, crates, and household goods.
+A single draft horse is harnessed to a freight wagon that has fallen onto its side. The driver, **Marek Vale**, has escaped to the east and is sitting in the mud, dazed but conscious. His passenger, **Ilen Farrow**, lies pinned under the lower edge of the wagon bed. The cargo is mostly cloth, barrels, crates, and household goods.
 
 **The horse.** A character beside its head can calm it with an action and a successful **DC 12 Wisdom (Animal Handling)** check. Cutting the tangled traces requires an action with a suitable blade or tool; a **DC 12 Dexterity (Sleight of Hand)** check keeps the horse from thrashing during the cut. A magical effect that clearly calms or releases the animal succeeds according to that effect's rules.
 
@@ -87,7 +87,7 @@ If still pinned when the wagon settles at the end of round 3, the traveler takes
 
 ### S3. Flooded Drainage
 
-The runoff is moving from the road toward the southern edge of the map. Two laborers stand on **separate** rubble shoals, visible on the map. Water between the shoals and the road is churning over submerged stones. The workers have no useful rope and cannot safely leap the channel.
+The runoff is moving from the road toward the southern edge of the map. Two laborers, **Sera Venn** and **Dalen Rusk**, stand on **separate** rubble shoals, visible on the map. Water between the shoals and the road is churning over submerged stones. The workers have no useful rope and cannot safely leap the channel.
 
 **Water.** The current is 3–5 feet deep beyond the shoals. Water squares are difficult terrain. A creature entering a water square without a fixed rope, secure bridge, flight, or comparable support makes a **DC 12 Strength (Athletics)** check to keep its footing. On a failure, it is swept 15 feet toward the southern edge and takes **1d4 bludgeoning damage** from stone or debris; it may attempt the check again on its next turn. A creature reaching the downstream debris can hold there and try to climb out with **DC 12 Strength (Athletics)**. Rescuers on the shore can reach it with a line or long pole.
 
@@ -95,7 +95,7 @@ The runoff is moving from the road toward the southern edge of the map. Two labo
 
 **The rising water.** At the end of round 2, remaining loose planks disappear downstream. At the end of round 4, each worker who remains on an unprotected shoal is swept 15 feet south, toward the debris field. A worker attached to a rope remains secured; otherwise the worker catches on roots and stone near the downstream edge, from which a rescuer can still reach them. From round 5 onward, a stranded worker in the current takes **1d4 bludgeoning damage at the end of each round** until brought out or secured in a stable position.
 
-**What they know.** The pair are day-paid reclamation laborers. Their foreman was worried about a **three-person Council survey crew** that did not return from the ruined streets. They can identify the district where the crew was last expected, but they were not present at its disappearance.
+**What they know.** The pair are day-paid reclamation laborers. Their foreman was worried about a **three-person Council survey crew** that did not return from the ruined streets. Sera can identify the district where the crew was last expected; Dalen remembers that the foreman planned to alert the Council if they were still absent by morning. Neither was present at the disappearance.
 
 ### After the Rescue
 
@@ -134,7 +134,7 @@ Brakkus asks the injured what they need, directs staff to bring food and blanket
 
 **Lodging.** The storm victims get temporary shelter, food, and dry clothes. The characters are offered supper and a night's lodging at no charge after helping the roadside travelers. Future stays use the inn's ordinary posted prices. Brakkus can arrange a safe long rest in Ledger House that night.
 
-**Staff and guests.** The common room contains tired laborers, merchants, city workers, and storm refugees. Any character listening for local news hears a complaint about ruined roads, a disagreement about who will pay for repairs, and a rumor that Council surveyors have gone missing. No one in the room has reliable knowledge of an ancient magical source.
+**Staff and guests.** The common room contains tired laborers, merchants, city workers, and storm refugees. Any character listening for local news hears a complaint about ruined roads, a disagreement about who will pay for repairs, and a rumor that Council surveyors have gone missing. 
 
 ### The Next Morning
 
@@ -150,7 +150,7 @@ By morning, merchants are moving again, and the party can select a lead. The fol
 
 #### Lead A. Jord's Missing Horse and Strongbox
 
-A gnome merchant named **Jord** is lodging in the city after a bad run through the ruined streets. He seeks capable people to track down a missing horse and a locked strongbox. He can show where his wagon was last seen and describe distinctive harness fittings and the strongbox's size. He promises a discount on merchandise as compensation if they recover his property, and will discuss terms before the party accepts. The trail leads toward the Slums.
+A gnome merchant named **Jord** is lodging in the city after a bad run through the ruined streets. He seeks capable people to track down a missing horse and a locked strongbox. He can show where his wagon was last seen and describe distinctive harness fittings and the strongbox's size. He offers **10 percent off one later purchase of goods priced at up to 500 gp** (a maximum saving of 50 gp) if they return both items. He is prepared to negotiate if the party finds only one. The trail leads toward the Slums. 
 
 Jord's property is his concern; he has no authority to order the characters to investigate. The strongbox belongs to him, not to the Council.
 
@@ -170,11 +170,11 @@ Any character may visit shops, investigate rumors, pursue personal business, or 
 
 Each character who helped with the storm receives shelter, food, and a safe long rest at Ledger House. The rescued travelers and nearby workers collect **30 gp total** for the group in gratitude by the following morning. A local worker also brings **one Potion of Healing** for the party's use. These are the chapter's fixed material rewards; future jobs pay separately.
 
-A character who chooses a riskier rescue is not guaranteed public praise, and injured civilians do not immediately forget harm. Brakkus nevertheless treats the party as guests unless they give him a reason not to.
+Injured civilians and witnesses can describe what happened at the storm scene. Brakkus treats the party as guests unless their conduct gives him reason not to.
 
 **Advancement:** Characters remain **3rd level** through the initial Slums expedition. Do not award a level solely for finishing this opening.
 
-**End of chapter.** Once the characters choose a lead or decide to pursue another objective, the next scene takes place in Bellweather or at the Slums boundary. The storm has introduced the city through its inhabitants rather than through an instruction to enter a dungeon.
+**End of chapter.** Once the characters choose a lead or decide to pursue another objective, the next scene takes place in Bellweather or at the Slums boundary. The characters can return to Ledger House whenever they have business in the city.
 
 ---
 
