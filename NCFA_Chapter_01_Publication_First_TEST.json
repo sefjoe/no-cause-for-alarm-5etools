@@ -333,7 +333,8 @@
                 "Four 3rd-level characters; 30–45 minutes; no milestone. Draw Southern Road once on the 36×48 TIDYBOSS mat: 22×26 one-inch squares. North up, southward flow. Use pop-up tavern for Ledger House rather than drawing a second map. Stage six civilian figures, one horse token, four Watch figures, PC minis, rope, wagon, rubble and condition markers. Watch enters at end of round 6. No combat encounter required.",
                 "{@link Approved Chapter 1 PDF|https://drive.google.com/file/d/1phHlbjouhiqnamm-X95O9foPr9tF/view}",
                 "{@link Player map pack|https://drive.google.com/file/d/1FMz2EQLkGFGh5bVHxXVeU9SWTzefi0yF/view}",
-                "Miniature assignments below are new proxy selections from the owned Arcknight 161 manifest; they do not establish species or equipment in canon. Brakkus has a dedicated unnumbered Hero Forge figure in the green prescription bottle."
+                "Miniature assignments below are new proxy selections from the owned Arcknight 161 manifest; they do not establish species or equipment in canon. Brakkus has a dedicated unnumbered Hero Forge figure in the green prescription bottle.",
+                "Pull list: #39, #69, #40, #62, #42, #44, #27, #33, #38, #43, #28, #20; dedicated Brakkus; labeled standees for Wren, horse, Hall clerk and optional background staff. All numbered assignments are suggested proxies."
               ]
             },
             {
@@ -430,7 +431,11 @@
                   "type": "entries",
                   "name": "S1. Failing shelter",
                   "entries": [
-                    "Hesta Fen, anxious but responsive, shields her son Wren, who clings to her. They are traveling to relatives in Bellweather. The southern opening is clear but rubble immediately outside is Difficult Terrain. Evacuate. From the opening, spend an Action to guide both onto the road. Hesta carries Wren. If the exit becomes blocked, clear debris first. Brace. A timber and DC 12 Strength (Athletics) or Intelligence check with Carpenter’s or Mason’s Tools holds the roof while others leave. Failure leaves it unsupported. Collapse. At round 4, an unsupported roof falls. Civilians inside become Hurt and Pinned. Characters inside make a DC 12 Dexterity save, taking 1d6 Bludgeoning damage on failure, half on success. Free one victim with an Action and DC 12 Athletics or reliable leverage.",
+                    "Hesta Fen, anxious but responsive, shields her son Wren, who clings to her. They are traveling to relatives in Bellweather. The southern opening is clear but rubble immediately outside is Difficult Terrain.",
+                    "Evacuate. From the opening, spend an Action to guide both onto the road. Hesta carries Wren. If the exit becomes blocked, clear debris first.",
+                    "Brace. A timber and DC 12 Strength (Athletics) or Intelligence check with Carpenter’s or Mason’s Tools holds the roof while others leave. Failure leaves it unsupported.",
+                    "Collapse.",
+                    "At round 4, an unsupported roof falls. Civilians inside become Hurt and Pinned. Characters inside make a DC 12 Dexterity save, taking 1d6 Bludgeoning damage on failure, half on success. Free one victim with an Action and DC 12 Athletics or reliable leverage.",
                     "Hesta Fen: {@b Miniature pull:} #39. Female noble, page 5 back top left. (proposed proxy, not an established NPC assignment).",
                     "Wren:  {@b Miniature pull:} labeled standee; no suitable dedicated numbered figure verified."
                   ]
@@ -439,7 +444,10 @@
                   "type": "entries",
                   "name": "S2. Overturned wagon",
                   "entries": [
-                    "Marek Vale, the dazed driver, knows his tools. Ilen Farrow, pinned beneath the bed, asks rescuers to keep weight off their legs. One horse struggles in the traces. Horse. DC 12 Wisdom (Animal Handling) calms it. Cutting traces frees it; DC 12 Dexterity (Sleight of Hand) avoids a kick while cutting if panicked. At round 2 a still-panicked, harnessed horse kicks the nearest creature within 5 feet of its rear, if any: DC 12 Dexterity save or 1d6 Bludgeoning damage and Prone. Once freed it runs west along the road; Marek can lead it if calm. Freeing Ilen Marek retrieves a lever and two timbers on his next turn if asked. Use an Action and DC 12 Athletics with lever and firm fulcrum (DC 14 without). A helper can use the Help action. On success hold the edge up until someone pulls Ilen clear as an Action, or spend another Action bracing it with timbers before extracting Ilen. Failure leaves the wagon unmoved. At round 4 an unsupported wagon settles; Ilen becomes Hurt and the lifting DC rises by 2. Marek helps carry Ilen to the road.",
+                    "Marek Vale, the dazed driver, knows his tools. Ilen Farrow, pinned beneath the bed, asks rescuers to keep weight off their legs. One horse struggles in the traces.",
+                    "Horse. DC 12 Wisdom (Animal Handling) calms it. Cutting traces frees it; DC 12 Dexterity (Sleight of Hand) avoids a kick while cutting if panicked. At round 2 a still-panicked, harnessed horse kicks the nearest creature within 5 feet of its rear, if any: DC 12 Dexterity save or 1d6 Bludgeoning damage and Prone. Once freed it runs west along the road; Marek can lead it if calm.",
+                    "Freeing Ilen Marek retrieves a lever and two timbers on his next turn if asked. Use an Action and DC 12 Athletics with lever and firm fulcrum (DC 14 without). A helper can use the Help action. On success hold the edge up until someone pulls Ilen clear as an Action, or spend another Action bracing it with timbers before extracting Ilen. Failure leaves the wagon unmoved.",
+                    "At round 4 an unsupported wagon settles; Ilen becomes Hurt and the lifting DC rises by 2. Marek helps carry Ilen to the road.",
                     "Marek Vale: {@b Miniature pull:} #69. Weathered red-coated NPC, page 9 back top left. (proposed proxy, not an established NPC assignment).",
                     "Ilen Farrow: {@b Miniature pull:} #40. Female adventurer, page 5 back bottom right. (proposed proxy, not an established NPC assignment).",
                     "Horse:  {@b Miniature pull:} labeled standee; no suitable dedicated numbered figure verified."
@@ -449,7 +457,10 @@
                   "type": "entries",
                   "name": "S3. Flooded drainage",
                   "entries": [
-                    "Sera Venn (S3a) calls out where the current is weaker. Dalen Rusk (S3b), exhausted, asks to be pulled ashore. Water is 3–5 feet deep. Current. Water is Difficult Terrain. On entering or starting a turn in it without secure support, make DC 12 Athletics, at most once per turn. Failure deals 1d6 Bludgeoning damage and carries the creature 20 feet downstream or until caught on debris. It can climb out next turn with DC 12 Athletics or be hauled clear. Lines. Throw a rope within 30 feet as an Action, DC 12 Dexterity; hand it over within 5 feet without a check. Secure the near end as an Action. A worker holding the line crosses on their next turn with DC 12 Athletics, or a rescuer hauls them ashore as an Action. Reliable flight or a bridge also works. At round 6 unsecured workers drift to the southern debris, become Hurt and remain reachable by rope or pole. Sera knows three Council surveyors are missing in the Slums.",
+                    "Sera Venn (S3a) calls out where the current is weaker. Dalen Rusk (S3b), exhausted, asks to be pulled ashore. Water is 3–5 feet deep.",
+                    "Current. Water is Difficult Terrain. On entering or starting a turn in it without secure support, make DC 12 Athletics, at most once per turn. Failure deals 1d6 Bludgeoning damage and carries the creature 20 feet downstream or until caught on debris. It can climb out next turn with DC 12 Athletics or be hauled clear.",
+                    "Lines. Throw a rope within 30 feet as an Action, DC 12 Dexterity; hand it over within 5 feet without a check. Secure the near end as an Action. A worker holding the line crosses on their next turn with DC 12 Athletics, or a rescuer hauls them ashore as an Action. Reliable flight or a bridge also works.",
+                    "At round 6 unsecured workers drift to the southern debris, become Hurt and remain reachable by rope or pole. Sera knows three Council surveyors are missing in the Slums.",
                     "Sera Venn: {@b Miniature pull:} #62. Commoner, page 8 back top right; visual proxy only. (proposed proxy, not an established NPC assignment).",
                     "Dalen Rusk: {@b Miniature pull:} #42. Blond fighter, page 6 front top right; visual proxy only. (proposed proxy, not an established NPC assignment)."
                   ]
@@ -476,7 +487,7 @@
                   "type": "inset",
                   "name": "Read aloud",
                   "entries": [
-                    "Fresh timberbraces stand against old stone. A crew clears a drain beside a cart of salvaged bricks. A merchant sweeps water from a doorway. Beyond the repaired roofs, abandoned buildings rise against the sky."
+                    "Fresh timber braces stand against old stone. A crew clears a drain beside a cart of salvaged bricks. A merchant sweeps water from a doorway. Beyond the repaired roofs, abandoned buildings rise against the sky."
                   ]
                 },
                 {
@@ -490,15 +501,22 @@
                   "type": "inset",
                   "name": "Read aloud",
                   "entries": [
-                    "Wet coatshang wherever there is room. A broad-shouldered half-orc carries a blanket to a shivering worker. “Travelers. Welcome to Ledger House. Get yourselves warm. We’ll talk in the morning.”"
+                    "Wet coats hang wherever there is room. A broad-shouldered half-orc carries a blanket to a shivering worker. “Travelers. Welcome to Ledger House. Get yourselves warm. We’ll talk in the morning.”"
                   ]
                 },
-                "Brakkus welcomesrescuers and stranded travelers alike. If they did not help, he offers ordinary hospitality without praising their deeds.",
+                "Brakkus welcomes rescuers and stranded travelers alike. If they did not help, he offers ordinary hospitality without praising their deeds.",
                 {
                   "type": "entries",
                   "name": "Location key",
                   "entries": [
-                    "L1. Porch and common room. Two long tables, hearth and seats. Workers, merchants and travelers eat and trade news. L2. Bar. Brakkus serves ale, stew and bread, assigns rooms and records payments. L3. Shrine. Oghma’s blank scroll; guests may pray or leave offerings. L4. Ledger nook and lounge. Guests may write and read; business ledgers are private. L5. Kitchen and storage. Cook prepares meals morning and evening; attendant fetches supplies. L6. Courtyard and stables. Service entrance and animal care. Arrange stabling at the bar. L7. Upper floor. Seven private rooms with beds and storage; shared washroom. Rooms assigned as available. L8. Attic. Laundry, storage, privy and Brakkus’s private quarters. Entry by invitation."
+                    "L1. Porch and common room. Two long tables, hearth and seats. Workers, merchants and travelers eat and trade news.",
+                    "L2. Bar. Brakkus serves ale, stew and bread, assigns rooms and records payments.",
+                    "L3. Shrine. Oghma’s blank scroll; guests may pray or leave offerings.",
+                    "L4. Ledger nook and lounge. Guests may write and read; business ledgers are private.",
+                    "L5. Kitchen and storage. Cook prepares meals morning and evening; attendant fetches supplies.",
+                    "L6. Courtyard and stables. Service entrance and animal care. Arrange stabling at the bar.",
+                    "L7. Upper floor. Seven private rooms with beds and storage; shared washroom. Rooms assigned as available.",
+                    "L8. Attic. Laundry, storage, privy and Brakkus’s private quarters. Entry by invitation."
                   ]
                 },
                 {
@@ -535,7 +553,7 @@
                   "type": "inset",
                   "name": "Read aloud",
                   "entries": [
-                    "“Four strangersdon’t usually start pulling people out of trouble together unless they’re either very good people or very bad planners.”"
+                    "“Four strangers don’t usually start pulling people out of trouble together unless they’re either very good people or very bad planners.”"
                   ]
                 },
                 {
@@ -556,7 +574,7 @@
                   "type": "inset",
                   "name": "Read aloud",
                   "entries": [
-                    "“Everybodylikes rebuilding. Arguments start when something worth owning gets rebuilt.”"
+                    "“Everybody likes rebuilding. Arguments start when something worth owning gets rebuilt.”"
                   ]
                 },
                 {
@@ -592,7 +610,7 @@
                   "type": "inset",
                   "name": "Read aloud",
                   "entries": [
-                    "“I hada horse and a strongbox yesterday. Today I have a wagon and a very expensive stretch of mud. You look like people who can improve that arrangement.”"
+                    "“I had a horse and a strongbox yesterday. Today I have a wagon and a very expensive stretch of mud. You look like people who can improve that arrangement.”"
                   ]
                 },
                 {
