@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.63",
+        "version": "5.64",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1798486860,
-        "_dateLastModifiedHash": "ncfa-v5.63-weavehouse-and-keep-editorial"
+        "dateLastModified": 1798487340,
+        "_dateLastModifiedHash": "ncfa-v5.64-savin-cold-read"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1798486860,
-    "_dateLastModifiedHash": "ncfa-v5.63-weavehouse-and-keep-editorial"
+    "dateLastModified": 1798487340,
+    "_dateLastModifiedHash": "ncfa-v5.64-savin-cold-read"
   },
   "adventure": [
     {
@@ -51,9 +51,54 @@
         {
           "name": "Chapter 2: Bellweather — Current Hub",
           "headers": [
-            "Maps (geography only)",
-            "Current Conditions",
-            "Locations and people"
+            "City reference",
+            "Current campaign"
+          ]
+        },
+        {
+          "name": "2A. Returning to Bellweather — city routes",
+          "headers": [
+            "Arrival",
+            "At a glance"
+          ]
+        },
+        {
+          "name": "2B. Ledger House — Brakkus, Brann and Jord",
+          "headers": [
+            "Brakkus Ledgerhelm",
+            "Bishop Brann",
+            "Jord",
+            "Connections"
+          ]
+        },
+        {
+          "name": "2C. Koven House — Crown contracts and public petitions",
+          "headers": [
+            "Deputy Commissioner Iona Venn",
+            "Crown petitions",
+            "Records offered to the Crown",
+            "Exits"
+          ]
+        },
+        {
+          "name": "2D. Market Road and the shops",
+          "headers": [
+            "The Tiny Mage — Tiera Dame",
+            "The Spare Button — Edda Pell",
+            "The Two Hammers — Joren Viton and Maten",
+            "Jord’s Odds & Ends",
+            "Around town"
+          ]
+        },
+        {
+          "name": "2E. Bellweather landmarks",
+          "headers": [
+            "Paden Square",
+            "Marren Library",
+            "Blackstone Temple",
+            "Cardon Weavehouse",
+            "South Ward, Storen Gate and beyond",
+            "Return to current locations"
           ]
         },
         {
@@ -232,6 +277,21 @@
         {
           "name": "8H. Upper Keep — room key",
           "headers": [
+            "U1 — Gate",
+            "U2 — Guardroom",
+            "U3 — Beacon Court",
+            "U4 — Mess Hall",
+            "U5 — Kitchen",
+            "U6 — Pantry",
+            "U7 — Shared Dormitory",
+            "U8 — Harbor Watch",
+            "U9 — Water Governor",
+            "U10 — Stair A",
+            "U11 — Private Quarters",
+            "U12 — Private Quarters",
+            "U13 — Seaward Horn Tower",
+            "U14 — Private Quarters",
+            "U15 — Private Quarters",
             "Harbor defenses"
           ]
         },
@@ -440,7 +500,7 @@
               },
               "title": "Cover"
             },
-            "{@i No Cause for Alarm: Ruins of Bellweather} is an active D&D campaign. Cardon Weavehouse closed after Session 6; Session 7 ended at Fallen Court. {@adventure Resume Session 8|NCFA-RuinsOfBellweather|17} • {@adventure Keep overview|NCFA-RuinsOfBellweather|15} • {@adventure Bellweather|NCFA-RuinsOfBellweather|2}.",
+            "{@i No Cause for Alarm: Ruins of Bellweather} is an active D&D campaign. Cardon Weavehouse closed after Session 6; Session 7 ended at Fallen Court. {@adventure Resume Session 8|NCFA-RuinsOfBellweather|22} • {@adventure Keep overview|NCFA-RuinsOfBellweather|20} • {@adventure Bellweather|NCFA-RuinsOfBellweather|2}.",
             {
               "type": "entries",
               "name": "Authority and Preparation",
@@ -469,25 +529,25 @@
               "entries": [
                 "{@adventure Chapter 1: The Storm — Played|NCFA-RuinsOfBellweather|1}",
                 "{@adventure Chapter 2: Bellweather — Current Hub|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Chapter 3: The Slums — Played|NCFA-RuinsOfBellweather|3}",
-                "{@adventure Chapter 4: Blackstone Temple — Played|NCFA-RuinsOfBellweather|4}",
-                "{@adventure Chapter 5: Kellan's Well — Played|NCFA-RuinsOfBellweather|5}",
-                "{@adventure Chapter 6: Bellweather Under the Crown — Session 4 Record|NCFA-RuinsOfBellweather|6}",
-                "{@adventure Chapter 7: Cardon Weavehouse — Elowen’s Rescue|NCFA-RuinsOfBellweather|7}",
-                "{@adventure Chapter 8: Savin's Keep — Session 8|NCFA-RuinsOfBellweather|15}",
-                "{@adventure Chapter 9: Marren Library|NCFA-RuinsOfBellweather|27}",
-                "{@adventure Chapter 10: The Mansions|NCFA-RuinsOfBellweather|28}",
-                "{@adventure Chapter 11: Paden Square|NCFA-RuinsOfBellweather|29}",
-                "{@adventure Chapter 12: Storen Gate|NCFA-RuinsOfBellweather|30}",
-                "{@adventure Chapter 13: Valen Cemetery|NCFA-RuinsOfBellweather|31}",
-                "{@adventure Chapter 14: Maren Isle|NCFA-RuinsOfBellweather|32}",
-                "{@adventure Chapter 15: Lands Beyond Bellweather|NCFA-RuinsOfBellweather|33}",
-                "{@adventure Chapter 16: Zennar Outpost|NCFA-RuinsOfBellweather|34}",
-                "{@adventure Chapter 17: Varen Keep and the Radiant Well|NCFA-RuinsOfBellweather|35}",
-                "{@adventure Characters and factions|NCFA-RuinsOfBellweather|37}",
-                "{@adventure Shops|NCFA-RuinsOfBellweather|40}",
-                "{@adventure Liv's Drink Table|NCFA-RuinsOfBellweather|42}",
-                "{@adventure Tavern Brawl|NCFA-RuinsOfBellweather|43}"
+                "{@adventure Chapter 3: The Slums — Played|NCFA-RuinsOfBellweather|8}",
+                "{@adventure Chapter 4: Blackstone Temple — Played|NCFA-RuinsOfBellweather|9}",
+                "{@adventure Chapter 5: Kellan's Well — Played|NCFA-RuinsOfBellweather|10}",
+                "{@adventure Chapter 6: Bellweather Under the Crown — Session 4 Record|NCFA-RuinsOfBellweather|11}",
+                "{@adventure Chapter 7: Cardon Weavehouse — Elowen’s Rescue|NCFA-RuinsOfBellweather|12}",
+                "{@adventure Chapter 8: Savin's Keep — Session 8|NCFA-RuinsOfBellweather|20}",
+                "{@adventure Chapter 9: Marren Library|NCFA-RuinsOfBellweather|32}",
+                "{@adventure Chapter 10: The Mansions|NCFA-RuinsOfBellweather|33}",
+                "{@adventure Chapter 11: Paden Square|NCFA-RuinsOfBellweather|34}",
+                "{@adventure Chapter 12: Storen Gate|NCFA-RuinsOfBellweather|35}",
+                "{@adventure Chapter 13: Valen Cemetery|NCFA-RuinsOfBellweather|36}",
+                "{@adventure Chapter 14: Maren Isle|NCFA-RuinsOfBellweather|37}",
+                "{@adventure Chapter 15: Lands Beyond Bellweather|NCFA-RuinsOfBellweather|38}",
+                "{@adventure Chapter 16: Zennar Outpost|NCFA-RuinsOfBellweather|39}",
+                "{@adventure Chapter 17: Varen Keep and the Radiant Well|NCFA-RuinsOfBellweather|40}",
+                "{@adventure Characters and factions|NCFA-RuinsOfBellweather|42}",
+                "{@adventure Shops|NCFA-RuinsOfBellweather|45}",
+                "{@adventure Liv's Drink Table|NCFA-RuinsOfBellweather|47}",
+                "{@adventure Tavern Brawl|NCFA-RuinsOfBellweather|48}"
               ]
             }
           ]
@@ -531,7 +591,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -540,59 +600,344 @@
           "type": "section",
           "name": "Chapter 2: Bellweather — Current Hub",
           "entries": [
+            "The inhabited city remains under Crown administration. Crown flags hang above the walls, while Ledger House and its proprietor Brakkus remain independent. The Weavehouse rescue is complete; the next public business is the Savin’s Keep commission.",
             {
               "type": "entries",
-              "name": "Maps (geography only)",
+              "name": "City reference",
+              "entries": [
+                "{@adventure 2A. Returning to Bellweather — city routes|NCFA-RuinsOfBellweather|3}",
+                "{@adventure 2B. Ledger House — Brakkus, Brann and Jord|NCFA-RuinsOfBellweather|4}",
+                "{@adventure 2C. Koven House — Crown contracts and public petitions|NCFA-RuinsOfBellweather|5}",
+                "{@adventure 2D. Market Road and the shops|NCFA-RuinsOfBellweather|6}",
+                "{@adventure 2E. Bellweather landmarks|NCFA-RuinsOfBellweather|7}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Savin's Keep|NCFA-RuinsOfBellweather|20}",
+                "{@adventure Crown and resistance|NCFA-RuinsOfBellweather|42}",
+                "{@adventure Shop inventories|NCFA-RuinsOfBellweather|45}",
+                "{@adventure Liv’s Drink Table|NCFA-RuinsOfBellweather|47}",
+                "{@adventure Tavern Brawl|NCFA-RuinsOfBellweather|48}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2A. Returning to Bellweather — city routes",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/bellweather_crown_approved_2026-10-15.webp"
+              },
+              "imageType": "map",
+              "title": "Bellweather — Crown Administration (DM Reference, Approved October 15, 2026)",
+              "width": 1448,
+              "height": 1086
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "The old walls rise above tightly packed roofs. Blue banners bearing the Crown’s gold insignia hang from towers and repaired stretches of wall. Beyond the walls, ruined buildings stretch into the outer districts."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Arrival",
+              "entries": [
+                "The original tunnel reaches the old military hatch outside the eastern walls on the coastal road beyond the Eastern Ruins. A return by ship reaches the waterside; no specific berth is established. From the eastern side, East Way runs through the inhabited city toward the Market Road and Paden Square.",
+                "The map is a DM reference. Its far-off landmarks include locations not yet investigated by the party."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "From the eastern side of Bellweather",
+              "colLabels": [
+                "Destination",
+                "Mapped route"
+              ],
+              "colStyles": [
+                "",
+                ""
+              ],
+              "rows": [
+                [
+                  "Ledger House",
+                  "East Way / Old Grain Store area, eastern side of town"
+                ],
+                [
+                  "Koven House",
+                  "Market Road west toward Crown offices, south of the road"
+                ],
+                [
+                  "Paden Square",
+                  "East Way toward the central fountain and open square"
+                ],
+                [
+                  "Marren Library",
+                  "Northeast of Paden Square; approach from East Way"
+                ],
+                [
+                  "Blackstone Temple",
+                  "Continue west toward the temple compound outside the inhabited core"
+                ],
+                [
+                  "South Ward / Storen Gate",
+                  "From Market Road, take the southbound city streets toward the main southern gate"
+                ]
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "At a glance",
+              "entries": [
+                "{@adventure Ledger House and Brann|NCFA-RuinsOfBellweather|4}",
+                "{@adventure Koven House|NCFA-RuinsOfBellweather|5}",
+                "{@adventure Market and shops|NCFA-RuinsOfBellweather|6}",
+                "{@adventure City landmarks|NCFA-RuinsOfBellweather|7}",
+                "{@adventure Savin’s Keep return|NCFA-RuinsOfBellweather|30}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2B. Ledger House — Brakkus, Brann and Jord",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/ledger_house.webp"
+              },
+              "imageType": "map",
+              "title": "Ledger House",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Beyond the eastern streets and the Old Grain Store, Ledger House offers a familiar refuge. The common room smells of cooking food and drink. Brakkus stands behind the bar, looking up as the adventurers enter."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Brakkus Ledgerhelm",
+              "entries": [
+                "A retired half-orc paladin of Oghma, about forty-eight, accustomed to sheltering travelers and caring for the people under his roof. He remembers the party, negotiated Pepper’s release into his custody, and agreed not to disclose Aaron’s dhampir nature. Those agreements do not give him knowledge of what happened at the keep.",
+                "If they describe the harbor being reopened, he wants to know whether the path is now safe and whether the work cost anyone their life. If they show the old records, he reads them carefully before discussing their significance. He knows the legend of mind-affecting magic, not the location or workings of the Radiant Well."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Bishop Brann",
+              "entries": [
+                "Brann stayed in Bellweather, refused his share of the sale, and asked the party to cooperate publicly with the Crown while sharing discoveries privately. If the party wishes to speak to him discreetly, Brakkus is a familiar contact who can help arrange it. Brann has no prior knowledge of M-17 and cannot act on records the party has not shown him.",
+                "With a surviving copy of the register or catalogue slip, Brann can coordinate a quiet inquiry through trusted community contacts. Without it, he has only the reports brought to him."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Jord",
+              "entries": [
+                "Jord requested information or copies before they left. If encountered, he asks whether the ruined keep held useful old records. If the party shares copies, he gains that information and can make his own plans; a purchase or exchange has not been agreed. His stock and twenty percent discount remain as recorded.",
+                "{@adventure Jord’s inventory|NCFA-RuinsOfBellweather|45}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Connections",
+              "entries": [
+                "{@adventure Market and shops|NCFA-RuinsOfBellweather|6}",
+                "{@adventure Crown verification|NCFA-RuinsOfBellweather|30}",
+                "{@adventure Crown office|NCFA-RuinsOfBellweather|5}",
+                "{@adventure Other city locations|NCFA-RuinsOfBellweather|7}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2C. Koven House — Crown contracts and public petitions",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Blue-and-gold Crown colors mark the municipal headquarters. Inside, clerks process petitions and official records, while royal guards watch the entrance."
+              ]
+            },
+            "Koven House stands south of Market Road toward the western side of the city. The former Council is gone; Prince Reginald and Princess Narcia govern in the Crown's name.",
+            {
+              "type": "entries",
+              "name": "Deputy Commissioner Iona Venn",
+              "entries": [
+                "Human woman in her mid-forties, close-cropped iron-gray hair, ink on her left cuff, neat travel coat and small Crown pin. Precise and quietly impatient, she rubs the edge of folded papers while waiting.",
+                "Venn issued the Savin’s Keep writ. She knows the mission’s conditions, the old tunnel route and the sea obstruction, but has no prior report of the party’s results. When told the keep is accessible, she requests the route and status of the harbor mechanism so officers can inspect it. Payment and Pepper’s service credit follow verification.",
+                "{@adventure Savin’s Keep verification and payment|NCFA-RuinsOfBellweather|30}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Crown petitions",
+              "entries": [
+                "The same office maintains Pepper’s service record and accepts petitions. She was previously released into Brakkus’s custody; exact additional terms were not agreed. Clerks can review the existing contract, not assume new penalties or invent an arrest for the Weavehouse raid. The party left no established evidence linking them to that raid."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Records offered to the Crown",
+              "entries": [
+                "Venn can forward surviving old records to royal scholars, who can pursue a registry request for the Marren Library collection. The Crown’s knowledge is limited to actual documents and reports received.",
+                "{@adventure Faction responses|NCFA-RuinsOfBellweather|30}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Exits",
+              "entries": [
+                "{@adventure Market and shops|NCFA-RuinsOfBellweather|6}",
+                "{@adventure Ledger House and Brann|NCFA-RuinsOfBellweather|4}",
+                "{@adventure City routes|NCFA-RuinsOfBellweather|3}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2D. Market Road and the shops",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "The broad Market Road crosses the inhabited center. Shop signs swing above close-packed houses; carts and neighbors share the streets beneath the Crown banners. The fountain in Paden Square lies north of the road."
+              ]
+            },
+            "The individual shop inventories and owners are established, but precise addresses for most businesses are not marked on the city map. The Tiny Mage is in the Slums; Pepper previously found the Spare Button in the market district.",
+            {
+              "type": "entries",
+              "name": "The Tiny Mage — Tiera Dame",
               "entries": [
                 {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/player/bellweather_crown_approved_2026-10-15.webp"
-                      },
-                      "imageType": "map",
-                      "title": "Bellweather — Crown Administration (DM Reference, Approved October 15, 2026)",
-                      "width": 1448,
-                      "height": 1086
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/img/dm/ledger_house.webp"
-                      },
-                      "imageType": "map",
-                      "title": "Ledger House",
-                      "width": 1536,
-                      "height": 1024
-                    }
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A small halfling with curly auburn hair sorts goods behind the counter, keys and pouches jingling from her green vest and apron."
                   ]
-                }
+                },
+                "General supplies, not magic. Tiera is quick-speaking and observant; she remembers Pepper and previously warned of thieves in the Slums. Rope, torches, rations, lanterns, crowbars and other ordinary supplies are listed in her catalogue. She can describe ordinary local comings and goings, but has no established intelligence about the keep."
               ]
             },
             {
               "type": "entries",
-              "name": "Current Conditions",
+              "name": "The Spare Button — Edda Pell",
               "entries": [
-                "Use the approved Crown-era Bellweather map, including the established South Ward, Maren Isle, surrounding geography and existing landmarks. Do not redraw its basic geography.",
-                "Crown authority operates through Koven House. Ledger House is independently run by Brakkus. Shops and citizens have their own lives and may have differing reactions to the takeover.",
-                "A building shown on an old map remains a location; its former proposed owners, occupants and encounter scripts do not.",
-                "After Session 6, Cardon Weavehouse was empty, its files burned. Nothing ties the party to the raid. See Chapter 7’s Session 6 played record."
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "An old sewing-shop sign hangs above the arcane merchant’s door. Ordinary buttons sit in a tray at the till. Edda watches over round spectacles, sleeves rolled above her many-pocketed apron."
+                  ]
+                },
+                "Practical, dry-witted half-orc with an Irish accent. She offers arcane goods and Identify/appraisal for 100 gp. Pepper had a dispute and reported Edda at Koven House; consequences have not been established. Edda knows her own merchandise, not secret details of the Crown or keep."
               ]
             },
             {
               "type": "entries",
-              "name": "Locations and people",
+              "name": "The Two Hammers — Joren Viton and Maten",
               "entries": [
-                "{@adventure Ledger House and Weavehouse played record|NCFA-RuinsOfBellweather|7}",
-                "{@adventure Royal administration, Brakkus and Brann|NCFA-RuinsOfBellweather|37}",
-                "{@adventure Shop inventories|NCFA-RuinsOfBellweather|40}",
-                "{@adventure Current commission: Savin's Keep|NCFA-RuinsOfBellweather|15}",
-                "{@adventure Tavern brawl|NCFA-RuinsOfBellweather|43}",
-                "{@adventure Liv's Drink Table|NCFA-RuinsOfBellweather|42}"
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The forge’s heat and soot give the shop its character. Joren, a broad-shouldered human with a trimmed beard, attends sales; gray-bearded Maten studies the quality of the work."
+                  ]
+                },
+                "Joren sells ready-stock weapons and armor; Maten examines equipment and handles custom work. Ordinary serviceable equipment may be sold for half its listed value when accepted. They can discuss their stock and commission availability; no secret plot knowledge is established."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Jord’s Odds & Ends",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Among the odds and ends of the gnome merchant’s wagon, spectacles and sandy hair are just visible as Jord rummages for a particular item."
+                  ]
+                },
+                "Practical supplies, trade-ins and curious goods. Previously sold merchandise stays sold until restocked; Pepper bought one camera and a pack of film in Session 7. One camera and five sealed ten-shot packs remain. Jord’s twenty percent discount remains in force.",
+                "{@adventure Inventory and prices — all four merchants|NCFA-RuinsOfBellweather|45}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Around town",
+              "entries": [
+                "{@adventure Slums|NCFA-RuinsOfBellweather|8}",
+                "{@adventure Paden Square and other landmarks|NCFA-RuinsOfBellweather|7}",
+                "{@adventure Ledger House|NCFA-RuinsOfBellweather|4}",
+                "{@adventure Koven House|NCFA-RuinsOfBellweather|5}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2E. Bellweather landmarks",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Paden Square",
+              "entries": [
+                "A central open plaza and fountain north of Market Road on the approved city map. It connects the market, East Way and the northwestern streets toward the Mansions.",
+                "{@adventure Paden Square geography|NCFA-RuinsOfBellweather|34}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Marren Library",
+              "entries": [
+                "A prominent building northeast of Paden Square, near the eastern wall. The approved plan includes a librarian’s office, restricted stacks and storage. The specific M-17 contents and current staff are not yet established.",
+                "{@adventure Marren Library chapter and map|NCFA-RuinsOfBellweather|32}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Blackstone Temple",
+              "entries": [
+                "The temple compound lies west of the inhabited city. The adventurers previously freed captives here and returned the reliquary to Brann. Its current activity has not been established.",
+                "{@adventure Played Blackstone Temple|NCFA-RuinsOfBellweather|9}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Cardon Weavehouse",
+              "entries": [
+                "The Crown-owned textile factory is empty following the rescue. The records were burned, and no established link implicates the adventurers.",
+                "{@adventure Weavehouse played record and map|NCFA-RuinsOfBellweather|12}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "South Ward, Storen Gate and beyond",
+              "entries": [
+                "The South Ward lies below Market Road; Storen Gate opens at the southern edge. Valen Cemetery lies outside to the southeast. The map shows Maren Isle and Varen Keep across waterways to the east; neither is Savin’s Keep. These locations retain their geography without assuming future encounters.",
+                "{@adventure Storen Gate|NCFA-RuinsOfBellweather|35}",
+                "{@adventure Valen Cemetery|NCFA-RuinsOfBellweather|36}",
+                "{@adventure Maren Isle|NCFA-RuinsOfBellweather|37}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Return to current locations",
+              "entries": [
+                "{@adventure Bellweather routes|NCFA-RuinsOfBellweather|3}",
+                "{@adventure Ledger House|NCFA-RuinsOfBellweather|4}",
+                "{@adventure Koven House|NCFA-RuinsOfBellweather|5}",
+                "{@adventure Market Road|NCFA-RuinsOfBellweather|6}"
               ]
             }
           ]
@@ -791,7 +1136,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -896,7 +1241,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -962,7 +1307,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -1002,7 +1347,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -1016,13 +1361,13 @@
               "type": "entries",
               "name": "Reference",
               "entries": [
-                "{@adventure 7A. Weavehouse — played Sessions 5 and 6|NCFA-RuinsOfBellweather|8}",
-                "{@adventure 7B. Ledger House — historical opening|NCFA-RuinsOfBellweather|9}",
-                "{@adventure 7C. Weavehouse — map, approaches and keyed rooms|NCFA-RuinsOfBellweather|10}",
-                "{@adventure 7D. Weavehouse — security and rescue routes (historical)|NCFA-RuinsOfBellweather|11}",
-                "{@adventure 7E. Jaroood’s suite and Elowen (historical)|NCFA-RuinsOfBellweather|12}",
-                "{@adventure 7F. Weavehouse — combat dashboard (historical)|NCFA-RuinsOfBellweather|13}",
-                "{@adventure 7G. Weavehouse — historical prep and recap archive|NCFA-RuinsOfBellweather|14}"
+                "{@adventure 7A. Weavehouse — played Sessions 5 and 6|NCFA-RuinsOfBellweather|13}",
+                "{@adventure 7B. Ledger House — historical opening|NCFA-RuinsOfBellweather|14}",
+                "{@adventure 7C. Weavehouse — map, approaches and keyed rooms|NCFA-RuinsOfBellweather|15}",
+                "{@adventure 7D. Weavehouse — security and rescue routes (historical)|NCFA-RuinsOfBellweather|16}",
+                "{@adventure 7E. Jaroood’s suite and Elowen (historical)|NCFA-RuinsOfBellweather|17}",
+                "{@adventure 7F. Weavehouse — combat dashboard (historical)|NCFA-RuinsOfBellweather|18}",
+                "{@adventure 7G. Weavehouse — historical prep and recap archive|NCFA-RuinsOfBellweather|19}"
               ]
             },
             {
@@ -1030,7 +1375,7 @@
               "name": "Where the campaign is now",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -1083,7 +1428,7 @@
                 "Elowen is back with Tulcornix; the Weavehouse is empty. The files are burned. The false Iron Covenant symbol is not evidence of actual Covenant involvement, and nothing links the party to the raid. The Crown's next commission is genuine."
               ]
             },
-            "{@adventure Bellweather|NCFA-RuinsOfBellweather|2} • {@adventure Savin's Keep|NCFA-RuinsOfBellweather|15}"
+            "{@adventure Bellweather|NCFA-RuinsOfBellweather|2} • {@adventure Savin's Keep|NCFA-RuinsOfBellweather|20}"
           ]
         },
         {
@@ -1188,7 +1533,7 @@
                 "{@b PLAYED UPDATE:} The party received Jord's personal Hat of Disguise. Jarrock used it to impersonate Crown guards during the Weavehouse infiltration. This gift is no longer staged or pending."
               ]
             },
-            "{@adventure Played events|NCFA-RuinsOfBellweather|8} • {@adventure Weavehouse approaches|NCFA-RuinsOfBellweather|10}"
+            "{@adventure Played events|NCFA-RuinsOfBellweather|13} • {@adventure Weavehouse approaches|NCFA-RuinsOfBellweather|15}"
           ]
         },
         {
@@ -1306,7 +1651,7 @@
                 "Western corridor x8–11; main y9–11; east service x23–25; south link x18–20. Room 19 connects to the central hall at D3 x28–31/y11."
               ]
             },
-            "{@adventure Security and rescue routes|NCFA-RuinsOfBellweather|11} • {@adventure Private suite|NCFA-RuinsOfBellweather|12} • {@adventure Combat reference|NCFA-RuinsOfBellweather|13}"
+            "{@adventure Security and rescue routes|NCFA-RuinsOfBellweather|16} • {@adventure Private suite|NCFA-RuinsOfBellweather|17} • {@adventure Combat reference|NCFA-RuinsOfBellweather|18}"
           ]
         },
         {
@@ -1355,7 +1700,7 @@
                 "Groups of 4/4/5/4 flee through the western corridor to D1/Room 21 or southern passage to D2/Room 23 when their doors open. Original guards use restraint and nonlethal force against workers, lethal force against armed intruders; Captain responds to information that reaches him."
               ]
             },
-            "{@adventure Private suite|NCFA-RuinsOfBellweather|12} • {@adventure Map|NCFA-RuinsOfBellweather|10} • {@adventure Played outcomes|NCFA-RuinsOfBellweather|8}"
+            "{@adventure Private suite|NCFA-RuinsOfBellweather|17} • {@adventure Map|NCFA-RuinsOfBellweather|15} • {@adventure Played outcomes|NCFA-RuinsOfBellweather|13}"
           ]
         },
         {
@@ -1415,7 +1760,7 @@
                 "500 gp in coins, approximately 10 lb. Taking it is optional and does not change whether Elowen is rescued; missing money can become evidence in a subsequent Crown investigation if discovered. The cashbox stays in the desk unless an NPC or PC moves it in play."
               ]
             },
-            "{@adventure Combat reference|NCFA-RuinsOfBellweather|13} • {@adventure Map and exits|NCFA-RuinsOfBellweather|10} • {@adventure Played outcomes|NCFA-RuinsOfBellweather|8}"
+            "{@adventure Combat reference|NCFA-RuinsOfBellweather|18} • {@adventure Map and exits|NCFA-RuinsOfBellweather|15} • {@adventure Played outcomes|NCFA-RuinsOfBellweather|13}"
           ]
         },
         {
@@ -1632,7 +1977,7 @@
               ]
             },
             "MINIS: Earth Elemental #151 (p.19 back bottom left); Gargoyle #121 (p.16 front top left); Mimic #115 (p.15 front bottom left); Hobgoblin Captain #72 (p.9 back bottom right); Hobgoblin Warrior #59 (p.8 front bottom left); Bugbear Warrior #70 (p.9 back top right); Jaroood proxy #28 (p.4 front bottom right).",
-            "{@adventure Map|NCFA-RuinsOfBellweather|10} • {@adventure Security|NCFA-RuinsOfBellweather|11} • {@adventure Played outcomes|NCFA-RuinsOfBellweather|8}"
+            "{@adventure Map|NCFA-RuinsOfBellweather|15} • {@adventure Security|NCFA-RuinsOfBellweather|16} • {@adventure Played outcomes|NCFA-RuinsOfBellweather|13}"
           ]
         },
         {
@@ -1706,42 +2051,42 @@
                 "The previous complete one-sheet, original patrol/rescue flow, and original security revisions are retained in the v5.62 GitHub revision. These are historical material, not present-day occupants or events."
               ]
             },
-            "{@adventure Played record|NCFA-RuinsOfBellweather|8} • {@adventure Bellweather|NCFA-RuinsOfBellweather|2}"
+            "{@adventure Played record|NCFA-RuinsOfBellweather|13} • {@adventure Bellweather|NCFA-RuinsOfBellweather|2}"
           ]
         },
         {
           "type": "section",
           "name": "Chapter 8: Savin's Keep — Session 8",
           "entries": [
-            "Session 7 ended at Fallen Court B/L1. The question “Who comes to relieve us?” is unanswered; the voice remains unidentified. The wolf, werewolf, roper and harpy encounters are completed. No overnight rest or unreported treasure is assumed.",
+            "The party reached the Fallen Court (entrance B, L1) after fighting the Roper and Harpies. The voice asked, “Who comes to relieve us?” The adventurers have not answered. Begin with the party’s actual remaining resources; no overnight rest occurred during the tunnel journey.",
             {
               "type": "entries",
               "name": "Commission",
               "entries": [
-                "Reopen the old keep so a Crown garrison can be supplied. The sea beast prevents approach by water; the old acoustic tide-lure can divert it. Keep the resistance and Crown interests distinct."
+                "The Crown commissioned the adventurers to reopen Savin’s Keep and restore access for a garrison. A sea beast blocks the shipping route; the old acoustic machinery can draw it away. The Crown also seeks information about Bellweather’s mysterious magic, although its source is unknown to the Crown."
               ]
             },
             {
               "type": "entries",
               "name": "Run the keep",
               "entries": [
-                "{@adventure 8A. Savin's Keep — maps and positions|NCFA-RuinsOfBellweather|16}",
-                "{@adventure 8B. Fallen Court — resume Session 8|NCFA-RuinsOfBellweather|17}",
-                "{@adventure 8C. Lower keep — room key|NCFA-RuinsOfBellweather|18}",
-                "{@adventure 8D. Records Walk and Sealed Archive (L2–L4)|NCFA-RuinsOfBellweather|19}",
-                "{@adventure 8E. Jailer’s Post and Old Cellblock (L5–L6)|NCFA-RuinsOfBellweather|20}",
-                "{@adventure 8F. Tide Engine, Watch Vault and Stair (L9/L10/L13/L14)|NCFA-RuinsOfBellweather|21}",
-                "{@adventure 8G. Flooded Sump (L11)|NCFA-RuinsOfBellweather|22}",
-                "{@adventure 8H. Upper Keep — room key|NCFA-RuinsOfBellweather|23}",
-                "{@adventure 8I. Acoustic Tide-Lure|NCFA-RuinsOfBellweather|24}",
-                "{@adventure 8J. Crown verification, reward and consequences|NCFA-RuinsOfBellweather|25}"
+                "{@adventure 8A. Savin's Keep — maps and positions|NCFA-RuinsOfBellweather|21}",
+                "{@adventure 8B. Fallen Court — resume Session 8|NCFA-RuinsOfBellweather|22}",
+                "{@adventure 8C. Lower keep — room key|NCFA-RuinsOfBellweather|23}",
+                "{@adventure 8D. Records Walk and Sealed Archive (L2–L4)|NCFA-RuinsOfBellweather|24}",
+                "{@adventure 8E. Jailer’s Post and Old Cellblock (L5–L6)|NCFA-RuinsOfBellweather|25}",
+                "{@adventure 8F. Tide Engine, Watch Vault and Stair (L9/L10/L13/L14)|NCFA-RuinsOfBellweather|26}",
+                "{@adventure 8G. Flooded Sump (L11)|NCFA-RuinsOfBellweather|27}",
+                "{@adventure 8H. Upper Keep — room key|NCFA-RuinsOfBellweather|28}",
+                "{@adventure 8I. Acoustic Tide-Lure|NCFA-RuinsOfBellweather|29}",
+                "{@adventure 8J. Crown verification, reward and consequences|NCFA-RuinsOfBellweather|30}"
               ]
             },
             {
               "type": "entries",
               "name": "Expedition record and writ",
               "entries": [
-                "{@adventure 8K. Session 7 and expedition materials|NCFA-RuinsOfBellweather|26}",
+                "{@adventure 8K. Session 7 and expedition materials|NCFA-RuinsOfBellweather|31}",
                 "ROYAL RECOMMISSIONING WRIT — SAVIN'S KEEP",
                 "By authority of Prince Reginald Stucky, the undersigned adventurers are commissioned to enter the ancient approach to Savin's Keep, remove or neutralize the monsters occupying the keep's foundations, and restore access sufficient for the Crown to place a lawful garrison at its harbor fortification.",
                 "The harbor creature preventing ordinary passage must be dealt with by practicable means so that supply vessels may approach. Destruction of the creature is not expressly required.",
@@ -1755,9 +2100,9 @@
               "name": "Treasure and supply",
               "entries": [
                 "See the keyed locations for treasure placement. No coins are stored in the keep.",
-                "{@adventure L4 archive|NCFA-RuinsOfBellweather|19}",
-                "{@adventure L9 engine / L14 staircase|NCFA-RuinsOfBellweather|21}",
-                "{@adventure L11 sump|NCFA-RuinsOfBellweather|22}"
+                "{@adventure L4 archive|NCFA-RuinsOfBellweather|24}",
+                "{@adventure L9 engine / L14 staircase|NCFA-RuinsOfBellweather|26}",
+                "{@adventure L11 sump|NCFA-RuinsOfBellweather|27}"
               ]
             }
           ]
@@ -1853,9 +2198,9 @@
               "type": "entries",
               "name": "Routes",
               "entries": [
-                "{@adventure Fallen Court|NCFA-RuinsOfBellweather|17}",
-                "{@adventure Lower room key|NCFA-RuinsOfBellweather|18}",
-                "{@adventure Upper room key|NCFA-RuinsOfBellweather|23}"
+                "{@adventure Fallen Court|NCFA-RuinsOfBellweather|22}",
+                "{@adventure Lower room key|NCFA-RuinsOfBellweather|23}",
+                "{@adventure Upper room key|NCFA-RuinsOfBellweather|28}"
               ]
             }
           ]
@@ -1870,20 +2215,20 @@
                 "The sea murmurs beyond broken stone. Old shields lean against the damp walls. Metal scrapes from deeper in the ruined fortress. The voice that spoke a moment before waits in the darkness: “Who comes to relieve us?”"
               ]
             },
-            "Session 7 ended here; the question remains unanswered, the voice unidentified. The party stands at L1 west entrance B, after the chasm fight. No immediate combat is triggered by their arrival. The watch order found earlier was “Remain at your posts until relieved.”",
+            "The party stands at the west tunnel entrance B in L1, with the question still hanging in the air. The watch station inscription they found earlier read “Remain at your posts until relieved.” No enemy is yet visible.",
             {
               "type": "entries",
               "name": "Exploring",
               "entries": [
                 "The north passages lead toward dry store rooms and the linking corridor. Reflected water glimmers beneath the court to the east. Far overhead, wind moans through a bronze horn.",
-                "North exits at C8/R25 into L15 and C3/R25 into L7; east exit C10/R28 into L11. {@adventure Lower room key|NCFA-RuinsOfBellweather|18} • {@adventure Flooded sump|NCFA-RuinsOfBellweather|22} • {@adventure Map|NCFA-RuinsOfBellweather|16}"
+                "North exits at C8/R25 into L15 and C3/R25 into L7; east exit C10/R28 into L11. {@adventure Lower room key|NCFA-RuinsOfBellweather|23} • {@adventure Flooded sump|NCFA-RuinsOfBellweather|27} • {@adventure Map|NCFA-RuinsOfBellweather|21}"
               ]
             },
             {
               "type": "entries",
               "name": "The unresolved challenge",
               "entries": [
-                "When the party answers, the speaker’s identity and intention are still an open campaign decision. There is no keyed creature established as its source. No reply is prescribed by the played scene."
+                "The speaker has not been identified in play. Its identity and response remain an open campaign decision. The watch fragments and keyed creatures below are unchanged. The passages remain accessible; the question does not itself bar the way."
               ]
             }
           ]
@@ -1896,7 +2241,7 @@
               "type": "entries",
               "name": "L1 Fallen Court",
               "entries": [
-                "West tunnel entrance B. {@adventure Opening|NCFA-RuinsOfBellweather|17}"
+                "West tunnel entrance B. {@adventure Opening|NCFA-RuinsOfBellweather|22}"
               ]
             },
             {
@@ -1909,7 +2254,7 @@
                     "Empty shelves sag over shattered ration crates; the air smells of brine and wet timber."
                   ]
                 },
-                "No surviving food or coin cache. North toward the jailer’s post and south toward Fallen Court."
+                "The north passage leads toward the jailer’s post (L5); the south door returns to the Fallen Court (L1). The spoiled supplies are unusable."
               ]
             },
             {
@@ -1922,7 +2267,7 @@
                     "The dry passage runs above the pooled water. Iron brackets jut from the wall where lamps once hung."
                   ]
                 },
-                "Dry route to L8 and L9."
+                "The passage connects the Fallen Court to the Armory (L8) and the Tide Engine (L9). It remains above the flooded sump."
               ]
             },
             {
@@ -1935,7 +2280,7 @@
                     "Rust-streaked racks have empty weapon sockets. Beyond a brass-edged doorway comes a metallic rumble."
                   ]
                 },
-                "East door C15/R22→C16/R22 enters {@adventure L9 Tide Engine|NCFA-RuinsOfBellweather|21}."
+                "East door C15/R22→C16/R22 enters {@adventure L9 Tide Engine|NCFA-RuinsOfBellweather|26}."
               ]
             },
             {
@@ -1948,14 +2293,14 @@
                     "Broken masonry narrows the winding passages. The far records walkway reappears beyond the rubble."
                   ]
                 },
-                "Rubble difficult terrain where shown. Route via L6→L12→L2E avoids the collapsed bridge."
+                "Mapped rubble is difficult terrain. The passage connects L6 to the eastern records walk (L2E), avoiding the missing bridge."
               ]
             },
             {
               "type": "entries",
               "name": "Other rooms",
               "entries": [
-                "{@adventure L2–4 records and archive|NCFA-RuinsOfBellweather|19} • {@adventure L5–6 jailer and cellblock|NCFA-RuinsOfBellweather|20} • {@adventure L9–10 and L13–14 engine, vault and stair|NCFA-RuinsOfBellweather|21} • {@adventure L11 sump|NCFA-RuinsOfBellweather|22} • {@adventure Map|NCFA-RuinsOfBellweather|16}"
+                "{@adventure L2–4 records and archive|NCFA-RuinsOfBellweather|24} • {@adventure L5–6 jailer and cellblock|NCFA-RuinsOfBellweather|25} • {@adventure L9–10 and L13–14 engine, vault and stair|NCFA-RuinsOfBellweather|26} • {@adventure L11 sump|NCFA-RuinsOfBellweather|27} • {@adventure Map|NCFA-RuinsOfBellweather|21}"
               ]
             }
           ]
@@ -1971,10 +2316,10 @@
                 {
                   "type": "insetReadaloud",
                   "entries": [
-                    "The northern walkway ends abruptly where a bridge once joined its halves. Across the fifteen-foot gap the path continues, broken shelving visible thirty feet below."
+                    "The northern walkway ends abruptly where a bridge once joined its halves. Fifteen feet away, the eastern walkway continues. Broken shelving lies thirty feet below."
                   ]
                 },
-                "Jump, flight or ropes can cross; the alternate path L6→L12→L2E bypasses the gap."
+                "The west and east halves can be crossed by jumping, flying or rigging a rope. The cellblock and maze offer a solid-floor route to the eastern walkway. Follow L6 through L12 to L2E."
               ]
             },
             {
@@ -1987,7 +2332,7 @@
                     "Old waterskins, a field caliper and a crumbling bench lie in the guard niche."
                   ]
                 },
-                "A secured niche can shelter a short rest; east to L2W, south to L5."
+                "The niche offers shelter for a short rest if it remains secure. Its east doorway opens into L2W, and the southern passage leads to L5."
               ]
             },
             {
@@ -2000,7 +2345,7 @@
                     "Wax seals cling to faded ledgers. A waterproof tube lies among collapsed shelves."
                   ]
                 },
-                "Door from L2E C17/R2→C18/R2; door from L10 C19/R9→R10. Ordinary inspection finds the Last Watch Account, Transfer Register and later M-17 catalogue notation; DC12 Investigation/History adds dating. The tube holds a third-level {@item Spell Scroll|XDMG} of {@spell Water Breathing|XPHB}."
+                "The archive door is east of L2E (C17/R2→C18/R2); a second door connects to L10 (C19/R9→R10). Examination reveals the Last Watch Account, Transfer Register and later catalogue slip. A DC 12 Intelligence (Investigation or History) check distinguishes the older documents from the later annotation. The waterproof tube holds a third-level {@item Spell Scroll|XDMG} of {@spell Water Breathing|XPHB}."
               ]
             },
             {
@@ -2018,8 +2363,8 @@
               "type": "entries",
               "name": "What the records establish",
               "entries": [
-                "Historical testimony and the Marren Library lead, not the cause of the collapse or the Radiant Well. The party can copy, keep, leave or destroy the papers.",
-                "{@adventure Cellblock|NCFA-RuinsOfBellweather|20} • {@adventure Engine vault|NCFA-RuinsOfBellweather|21} • {@adventure Faction consequences|NCFA-RuinsOfBellweather|25} • {@adventure Map|NCFA-RuinsOfBellweather|16}"
+                "The account is historical testimony, not proof of the collapse’s cause. The transfer register and catalogue slip identify Marren Library, Restricted Collection M-17. They do not establish the Radiant Well’s location or role. The documents can be carried away, copied or left in the archive.",
+                "{@adventure Cellblock|NCFA-RuinsOfBellweather|25} • {@adventure Engine vault|NCFA-RuinsOfBellweather|26} • {@adventure Faction consequences|NCFA-RuinsOfBellweather|30} • {@adventure Map|NCFA-RuinsOfBellweather|21}"
               ]
             }
           ]
@@ -2031,10 +2376,10 @@
             {
               "type": "insetReadaloud",
               "entries": [
-                "Abandoned restraints hang from the bars. Scratched names mark the masonry beside a broken register. Metal rattles deeper within the cellblock."
+                "Abandoned restraints hang beside the bars. Scratched names mark the masonry, and a broken register sits in the jailer’s post. Metal rattles from the cellblock."
               ]
             },
-            "L5 C0–5/R8–13; L6 C6–10/R5–15. Undead follow fragments of old watch duty and respond to meaningful intrusion into the cellblock. They are not automatically drawn by entering nearby rooms and have no new library lead.",
+            "L5 occupies C0–5/R8–13; L6 occupies C6–10/R5–15. The undead perform fragments of their old watch duty. No creature leaves these posts merely because a party passes through adjoining rooms. They react when someone enters or interferes with the cellblock.",
             {
               "type": "table",
               "caption": "Encounter — 850 XP",
@@ -2093,22 +2438,22 @@
               "type": "entries",
               "name": "Wight",
               "entries": [
-                "Two attacks in any combination: necrotic sword +4 (5-ft reach) or bow +4 (150/600 ft), 1d8+2 weapon damage plus 1d8 necrotic. Replace one attack with Life Drain (Con DC13; failed save 1d8+2 necrotic and equal reduction in maximum HP). Saves Str +2 Dex +2 Con +3 Int +0 Wis +1 Cha +2. Necrotic resistance, poison immunity; sunlight impairs attacks. Humanoid killed by Life Drain rises as a zombie after 24 hours unless revived or body destroyed; up to 12 zombies controlled."
+                "Multiattack: make two attacks in any combination, Necrotic Sword (+4, reach 5 ft., 1d8+2 slashing plus 1d8 necrotic) or Necrotic Bow (+4, range 150/600 ft., 1d8+2 piercing plus 1d8 necrotic). May replace one with Life Drain: one creature within 5 ft., DC 13 Constitution saving throw; on failure 1d8+2 necrotic damage and maximum HP reduced by that amount. A humanoid slain by Life Drain rises 24 hours later as a zombie unless restored to life or its body is destroyed; up to twelve controlled zombies. Saves Str +2, Dex +2, Con +3, Int +0, Wis +1, Cha +2. Resistance necrotic; immune poison, Exhaustion, Poisoned. Sunlight gives disadvantage on ability checks and attack rolls."
               ]
             },
             {
               "type": "entries",
               "name": "Skeletons",
               "entries": [
-                "Shortsword/shortbow +5, 1d6+3 piercing, bow 80/320 ft. Saves Str +0 Dex +3 Con +2 Int −2 Wis −1 Cha −3. Vulnerable to bludgeoning, immune poison."
+                "Shortsword (+5, reach 5 ft., 1d6+3 piercing) or Shortbow (+5, range 80/320 ft., 1d6+3 piercing). Saves Str +0, Dex +3, Con +2, Int −2, Wis −1, Cha −3. Vulnerability bludgeoning; immune poison, Exhaustion, Poisoned."
               ]
             },
             {
               "type": "entries",
               "name": "Tactics and routes",
               "entries": [
-                "Wight uses ranged fire across the cellblock, switching to sword/drain when approached. Skeletons defend their existing positions and advance through actual doorways. Withdrawal or avoidance is possible. The old patrol strip adds no library lead.",
-                "{@adventure Records east through L12|NCFA-RuinsOfBellweather|19} • {@adventure Lower rooms|NCFA-RuinsOfBellweather|18} • {@adventure DM map|NCFA-RuinsOfBellweather|16}"
+                "The Wight fires across the cellblock and switches to sword or Life Drain within reach. The skeletons defend their posts and close along the passages. The Wight carries the old garrison patrol strip. The eastern maze passage leads to the records walk; the southern route returns toward Fallen Court.",
+                "{@adventure Records east through L12|NCFA-RuinsOfBellweather|24} • {@adventure Lower rooms|NCFA-RuinsOfBellweather|23} • {@adventure DM map|NCFA-RuinsOfBellweather|21}"
               ]
             }
           ]
@@ -2120,10 +2465,10 @@
             {
               "type": "insetReadaloud",
               "entries": [
-                "Huge bronze gears vanish into ancient masonry. A worn relief shows water driving a succession of horn-shaped instruments, the last aimed toward open water. Scraps of wreckage are dragged around the machinery."
+                "Huge bronze gears vanish into the masonry. A worn relief shows a wheel driving water through three horn-shaped instruments, the last pointed toward open water. Scraps of wreckage lie scattered around the machinery."
               ]
             },
-            "The resident troll scavenges here and knows nothing of the old magical calamity.",
+            "The troll scavenges in the engine room and knows nothing of the old city’s calamity. It pursues visible intruders within reach and through passages large enough to accommodate it.",
             {
               "type": "table",
               "caption": "Engine encounter",
@@ -2158,8 +2503,8 @@
               "type": "entries",
               "name": "Troll actions and tracking",
               "entries": [
-                "Three Rends, +7, 10-ft reach, 2d6+4 slashing each. Bonus Charge: half speed toward visible enemy. Saves Str +4 Dex +1 Con +5 Int −2 Wis −1 Cha −2. Regeneration: restores 15 HP at turn start; acid/fire damage suppresses regeneration on its next turn; dies only if it starts its turn at 0 HP without regeneration. Loathsome Limbs 4/day: at the end of a turn, if Bloodied and it took ≥15 slashing damage during that turn, severed limb acts just after troll; +1 exhaustion per missing limb; missing limbs regrow the next time it regains HP. Track remaining uses and limbs; see linked {@creature Troll Limb|XMM}. Troll uses doorway reach and pursues intruders where it fits.",
-                "{@adventure Water Elemental overlap|NCFA-RuinsOfBellweather|22}."
+                "Multiattack: three Rend attacks, +7 to hit, reach 10 ft., 2d6+4 slashing damage each. Bonus Action Charge: move up to half speed straight toward a visible enemy. Saves Str +4, Dex +1, Con +5, Int −2, Wis −1, Cha −2. Regeneration restores 15 HP at turn start; acid or fire damage disables it on the next turn. The troll dies only when it starts its turn with 0 HP and fails to regenerate. Loathsome Limbs (4/day): at turn end, if the troll is Bloodied and took at least 15 slashing damage that turn, a severed {@creature Troll Limb|XMM} falls in its space and acts immediately after its turn. Each missing limb gives the troll one Exhaustion level. Missing limbs regrow the next time it regains HP. Limb uses remaining: □ □ □ □; missing limbs: ___.",
+                "{@adventure Water Elemental overlap|NCFA-RuinsOfBellweather|27}."
               ]
             },
             {
@@ -2202,7 +2547,7 @@
                     ]
                   ]
                 },
-                "X governs the separate sluice, not intake pressure. Engraved sequence reads WATER INTAKE → GOVERNOR → HORN → RESONATOR."
+                "The cross-valve X opens the grated connection to the flooded sump; it does not prime the acoustic intake. The relief's arrows read WATER INTAKE → GOVERNOR → HORN → RESONATOR."
               ]
             },
             {
@@ -2215,7 +2560,7 @@
                     "Three bronze tuning sleeves lie in racks beside six empty watch cases and a water-damaged maintenance ledger."
                   ]
                 },
-                "Door C19/R17→R18 joins L9 and L10. No monsters. Intact sleeve marked HARBOR / OPEN SEA and governor-to-horn diagram help aim U13; the horn also has its own markings."
+                "The door between L9 and L10 lies at C19/R17→R18. The intact tuning sleeve is inscribed HARBOR / OPEN SEA. The maintenance diagram shows how the governor feeds the horn. The same markings are visible on the upper equipment itself."
               ]
             },
             {
@@ -2228,9 +2573,9 @@
                     "A narrow path turns toward a worn stair. A heavy counterweight case sits beside it."
                   ]
                 },
-                "L13 connects at C17/R29; L9 connects at C20/R27→R28. Stair A footprint C18–19/R29–30. Jammed mechanism: DC15 suitable tools or one minute manual counterweight. ",
-                "{@adventure Upper keep via Stair A|NCFA-RuinsOfBellweather|23} • {@adventure Lower rooms|NCFA-RuinsOfBellweather|18} • {@adventure Sump|NCFA-RuinsOfBellweather|22} • {@adventure DM map|NCFA-RuinsOfBellweather|16}",
-                "The case contains a {@item Pearl of Power|XDMG}; elsewhere in L9 are two {@item Potion of Healing|XPHB|Potions of Healing}, a rope winch, brass tools and maintenance diagram."
+                "The L13 dry bypass reaches the stair at C17/R29; the engine door enters it at C20/R27→R28. Stair A occupies C18–19/R29–30 on both floors. If jammed, a DC 15 check with suitable tools releases it; alternatively, a character can operate the manual counterweight for one minute.",
+                "{@adventure Upper keep via Stair A|NCFA-RuinsOfBellweather|28} • {@adventure Lower rooms|NCFA-RuinsOfBellweather|23} • {@adventure Sump|NCFA-RuinsOfBellweather|27} • {@adventure DM map|NCFA-RuinsOfBellweather|21}",
+                "Treasure: the counterweight case holds a {@item Pearl of Power|XDMG}. In L9 are two {@item Potion of Healing|XPHB|Potions of Healing}, a rope winch, brass tools and a maintenance diagram."
               ]
             }
           ]
@@ -2242,10 +2587,16 @@
             {
               "type": "insetReadaloud",
               "entries": [
-                "Black water fills the sunken chamber, six to eight feet deep. A waterproof chest rests on a dry lip; pipes lead toward the engine. The water pulls away from the walls and begins to rise."
+                "Black water fills the sunken chamber, six to eight feet deep. A waterproof chest rests on the dry lip. Pipes disappear into the adjoining engine room."
               ]
             },
-            "The elemental reacts to disturbance of its pool or activated machinery. It is neither a Radiant Well guardian nor the sea creature outside. Dry routes and an undisturbed pool permit avoidance.",
+            "The elemental remains beneath the surface until intruders disturb its pool or the machinery draws it out. The dry bypass avoids the sump. When it emerges, read:",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Water gathers into a rising column. A moving shape lifts above the surface and reaches toward the ledge."
+              ]
+            },
             {
               "type": "table",
               "caption": "Encounter",
@@ -2280,15 +2631,15 @@
               "type": "entries",
               "name": "Actions and saves",
               "entries": [
-                "Two Slams +7, 5-ft reach, 2d8+4 bludgeoning each; Medium/smaller target prone. Whelm recharge 4–6: creatures occupying its space Str DC15, fail 4d8+4 bludgeoning plus Large or smaller targets grappled (subject to capacity), success half damage only. Escape DC14; caught targets restrained and suffocating unless breathing water, take 2d8 bludgeoning at elemental turn start. Capacity one Large or two Medium/smaller; nearby rescuer action DC14 Athletics frees target. Recharge and grappled targets: □ Whelm available; target(s) ______.",
-                "Saves Str +4 Dex +2 Con +4 Int −3 Wis +0 Cha −1. Acid/fire resistance, poison immunity; condition immunities: Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained and Unconscious; cold reduces speed by 20 ft until end of next turn. It can occupy enemies’ spaces and pass narrow gaps. Full linked stat block governs."
+                "Multiattack: two Slam attacks (+7, reach 5 ft., 2d8+4 bludgeoning); a Medium or smaller target is also knocked Prone. Whelm (Recharge 4–6): each creature in its space makes a DC 15 Strength saving throw. Failure: 4d8+4 bludgeoning, and a Large or smaller target is Grappled (escape DC 14), Restrained, suffocating unless it can breathe water, and takes 2d8 bludgeoning at the start of each elemental turn. Success: half damage only. Whelm holds one Large or up to two Medium or smaller creatures. A creature within 5 ft. can use an action and succeed on DC 14 Strength (Athletics) to pull a victim free. Whelm available □; grappled targets: ___.",
+                "Saves Str +4, Dex +2, Con +4, Int −3, Wis +0, Cha −1. Resistances acid, fire; immune poison, Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained and Unconscious. Taking cold damage reduces Speed by 20 ft. until the end of its next turn. Water Form: can enter an enemy’s space and stay there; can pass through a gap as narrow as 1 inch without extra movement."
               ]
             },
             {
               "type": "entries",
               "name": "Tactics and movement",
               "entries": [
-                "Slams at dry edge; Whelm when it can occupy targets’ squares. X opening allows ordinary movement through physical sluice C15/R26→C16/R26 into L9. Roll initiative if it joins the existing troll fight; no free turn, teleport, or alliance. Combined 3,600 XP and 208 initial HP."
+                "The elemental slams from the edge of the pool and uses Whelm when it occupies intruders’ spaces. Opening X at the engine opens the sluice (C15/R26→C16/R26). If the elemental moves through the passage while the troll fight is underway, it joins on its own initiative and moves normally. Both creatures are independent; the troll and elemental may also obstruct or attack one another. Combined encounter: 3,600 XP; starting HP 94 and 114."
               ]
             },
             {
@@ -2296,7 +2647,7 @@
               "name": "Treasure and exits",
               "entries": [
                 "{@item Cloak of the Manta Ray|XDMG} in the dry-lip chest, recoverable without defeating the elemental.",
-                "{@adventure Engine and valve|NCFA-RuinsOfBellweather|21} • {@adventure Court|NCFA-RuinsOfBellweather|17} • {@adventure DM map|NCFA-RuinsOfBellweather|16}"
+                "{@adventure Engine and valve|NCFA-RuinsOfBellweather|26} • {@adventure Court|NCFA-RuinsOfBellweather|22} • {@adventure DM map|NCFA-RuinsOfBellweather|21}"
               ]
             }
           ]
@@ -2311,29 +2662,213 @@
                 "A salt draught moves through the abandoned mess hall. Above it, the broad beacon court and bronze horn tower overlook the breakers."
               ]
             },
-            "U10 connects to U4 through C17/R30→C18/R30. The mess hall opens north to U3 and east to U9; the harbor watch U8 connects to U13. Follow amber doors on {@adventure the map|NCFA-RuinsOfBellweather|16}.",
-            "{@b U1 — Gate:} Salt-frosted gatehouse, warped inner winch and a fallen beam across one side of the approach. The original-city crest remains over the arch. The gate can be worked from inside with ordinary effort or tools; it opens onto the exterior keep,",
-            "{@b U2 — Guardroom:} Two benches, empty spear sockets, a wall rack of rotted straps and a watch slate with the final shifts left unfinished. The final watch entries stop abruptly. Its doorway leads back toward U1.",
-            "{@b U3 — Beacon Court / Resonator:} A broad, wind-scoured court containing the bronze resonator, its activating handle and lines of tuning vanes. The inscription reads: {@i 'Drive the call seaward. Do not summon the deep hunter into our own harbor.'} A pressure-fed pipe rises from below. {@adventure Lure controls|NCFA-RuinsOfBellweather|24}.",
-            "{@b U4 — Mess Hall:} Long tables have splintered beneath a roof breach. Tin bowls are still stacked near the old serving hatch; an unfinished meal has become only dust and salt. This is the main route from Stair A (U10) toward U3 and U9, with",
-            "{@b U5 — Kitchen:} A cold brick hearth, two overturned cauldrons and a soot-blackened chimney provide cover and a possible place to shelter from the upper-floor wind. Its stoves are ordinary equipment; nothing here is required to operate the harbor machinery.",
-            "{@b U6 — Pantry:} Shelves sag under smashed pottery, ruined sacks and the remains of sealed garrison ration bins. A hand-marked stock tally indicates dwindling supplies during the final defense. The rations have spoiled.",
-            "{@b U7 — Shared Dormitory:} Six stone-supported bunks line a cracked wall. Bedding has decayed, leaving a row of abandoned wooden footlockers and painted troop identifiers. The beds and narrow aisles make this room usable for searching or shelter.",
-            "{@b U8 — Harbor Watch:} The elevated lookout has an unobstructed view across the strait. The sea beast can be seen crossing the shipping approach, with the open-water direction clear from the coast and old sighting markers. From here the party can compare the creature's position before and after the acoustic lure.",
-            "{@b U9 — Water Governor:} A brass pressure gauge, governor wheel and service cabinet occupy this machinery room. The gauge shows whether pressure has reached the governor. {@adventure Lure controls|NCFA-RuinsOfBellweather|24}. A surviving catalogue slip in the cabinet identifies Marren Library, Restricted Collection M-17; it is an independent backup for the L4 register, not a new destination.",
-            "{@b U10 — Stair A:} The worn stair drops to lower L14 on the matching 2×2 footprint LOCAL C18–19/R29–30. Its upper doorway opens into U4. Dust and a collapsed rail show long abandonment, but the stair is physically passable once accessed.",
-            "{@b U11 — Private Quarters:} A small room with a narrow bed, a peg for an officer's coat and a writing desk split by damp. A household inventory survives as illegible fragments, giving a view of ordinary life in the old garrison.",
-            "{@b U12 — Private Quarters:} A surveyor's former room: chalked wall measurements, a broken straightedge and the underside of a folded, badly faded harbor outline. The shape of the channel and the distinction between harbor and open sea are still apparent, useful context for aiming U13.",
-            "{@b U13 — Seaward Horn Tower:} A heavy bronze acoustic horn rests on a pivoting mount beneath a weather-vane pointing toward open water. Its fixed marks distinguish HARBOR from OPEN SEA. The horn pivots on its mount. {@adventure Lure controls|NCFA-RuinsOfBellweather|24}.",
-            "{@b U14 — Private Quarters:} A room of folded blankets, a cracked mirror and a neatly stacked pile of equipment tags. Several tags are marked for workers never relieved from duty.",
-            "{@b U15 — Private Quarters:} A bare chamber with a hand-carved tally of days above the bed and a view slit facing the ruined city. The tally ends abruptly.",
+            "Stair A enters U10 from L14. U10 opens west into U4, which connects north to U3 and east to U9. Harbor Watch (U8) connects to the Horn Tower (U13). {@adventure DM map|NCFA-RuinsOfBellweather|21}.",
+            {
+              "type": "entries",
+              "name": "U1 — Gate",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A salt-frosted gatehouse stands beneath the old city’s crest. A fallen beam blocks one side of the approach; the inner winch is warped."
+                  ]
+                },
+                "The gate can be opened from inside with ordinary effort or suitable tools. Beyond it lies the exterior island approach."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U2 — Guardroom",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Behind the gate, two benches stand beneath empty spear sockets. Rotted straps hang from a rack, and a watch slate bears unfinished shifts."
+                  ]
+                },
+                "The watch entries stop abruptly. The doorway leads back to U1."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U3 — Beacon Court",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A bronze resonator stands in the wind-scoured court. Tuning vanes surround an activating handle, and a pressure pipe enters from below."
+                  ]
+                },
+                "An inscription reads: “Drive the call seaward. Do not summon the deep hunter into our own harbor.” The handle releases the pulse after the system is primed and aimed.",
+                "{@adventure Lure operation|NCFA-RuinsOfBellweather|29}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U4 — Mess Hall",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Long tables have splintered beneath a breach in the roof. Tin bowls are stacked beside the serving hatch; dust and salt coat the remains of an unfinished meal."
+                  ]
+                },
+                "The west passage from U10 meets the mess hall. Doors lead toward U3 and U9."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U5 — Kitchen",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Two overturned cauldrons stand before a cold brick hearth. The chimney is soot-blackened."
+                  ]
+                },
+                "The hearth affords shelter from the upper-floor wind, and the cauldrons can provide cover."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U6 — Pantry",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Shelves sag under pottery shards, torn sacks and the remains of sealed ration bins."
+                  ]
+                },
+                "A tally marks declining supplies during the last defense. The rations have spoiled."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U7 — Shared Dormitory",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Six bunks line the cracked wall. Bedding has decayed, exposing wooden footlockers beneath painted troop identifiers."
+                  ]
+                },
+                "Bunks and narrow aisles offer places to search or shelter."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U8 — Harbor Watch",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "From the elevated lookout, the strait stretches out between the fortress and Bellweather. Old sighting markers face the shipping channel and open water."
+                  ]
+                },
+                "The beast crosses the shipping approach. Its movement is visible from here before and after the lure.",
+                "{@adventure Lure observation|NCFA-RuinsOfBellweather|29}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U9 — Water Governor",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A brass pressure gauge and governor wheel stand beside a service cabinet. Corroded pictograms mark the water-pressure mechanism."
+                  ]
+                },
+                "The gauge shows whether pressure has reached the governor. A surviving catalogue slip inside the cabinet names Marren Library, Restricted Collection M-17, duplicating the archive reference.",
+                "{@adventure Lure operation|NCFA-RuinsOfBellweather|29}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U10 — Stair A",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A worn stair descends past dust and a collapsed railing."
+                  ]
+                },
+                "The stair drops to L14 at matching local C18–19/R29–30. Its upper door opens into U4 at C17/R30→C18/R30.",
+                "{@adventure Lower stair and counterweight|NCFA-RuinsOfBellweather|26}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U11 — Private Quarters",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A narrow bed faces a peg for an officer’s coat. Damp has split the writing desk."
+                  ]
+                },
+                "Illegible fragments of a household inventory lie in the desk."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U12 — Private Quarters",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Chalk measurements mark the wall. A broken straightedge lies beside the underside of a folded, faded harbor outline."
+                  ]
+                },
+                "The outline distinguishes the channel from open sea, useful for orienting the horn."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U13 — Seaward Horn Tower",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A heavy bronze horn rests on a pivoting mount below a weather-vane. Two fixed alignment marks read HARBOR and OPEN SEA."
+                  ]
+                },
+                "From the tower, the open-water bearing is visible. The mount rotates toward either mark.",
+                "{@adventure Lure operation|NCFA-RuinsOfBellweather|29}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U14 — Private Quarters",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Folded blankets, a cracked mirror and a neatly stacked pile of equipment tags remain in the room."
+                  ]
+                },
+                "Several tags record workers who were never relieved from duty."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "U15 — Private Quarters",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A hand-carved tally runs above the bed. The final marks stop abruptly. A narrow view slit faces the ruined original city."
+                  ]
+                }
+              ]
+            },
             {
               "type": "entries",
               "name": "Harbor defenses",
               "entries": [
-                "{@adventure Four-step lure|NCFA-RuinsOfBellweather|24}",
-                "{@adventure Engine below|NCFA-RuinsOfBellweather|21}",
-                "{@adventure Crown verification|NCFA-RuinsOfBellweather|25}"
+                "{@adventure Lure operation and results|NCFA-RuinsOfBellweather|29}",
+                "{@adventure Tide engine|NCFA-RuinsOfBellweather|26}",
+                "{@adventure Crown verification|NCFA-RuinsOfBellweather|30}"
               ]
             }
           ]
@@ -2346,9 +2881,9 @@
               "type": "entries",
               "name": "The harbor obstacle",
               "entries": [
-                "{@b FIRST SIGHT:} From the sea-facing approach, the party sees a moving ridge beyond the breakers, then something immense twisting around the channel markers. Fishing boats lie hauled ashore; a broken harbor spar is lodged high in ruined masonry. The beast patrols the water between Bellweather and Savin's island.",
-                "{@b OBSERVED BEHAVIOR:} The sea hunter investigates deep rhythmic sounds and splashes and moves toward offshore waters when sustained high-pitched resonance carries over the waves. Its exact species and origin are unknown.",
-                "{@b OTHER APPROACHES:} Venn's old military tunnel is the reliable route to the island. Flight, a coastal detour, spells or a ship diversion are possible with their ordinary risks and costs. Crown captains and fishermen will not knowingly sacrifice their boats. The lower keep remains accessible to explorers who reach the island another way."
+                "From Harbor Watch (U8) a moving ridge crosses the breakers; an enormous shape twists around the channel markers. Fishing boats lie hauled ashore. A broken harbor spar is lodged high in ruined masonry.",
+                "The sea beast patrols between Bellweather and the island. It investigates deep rhythmic sounds and splashes, and follows sustained high-pitched resonance toward its source. The party has not yet identified its species.",
+                "The military tunnels provide reliable dry access. A ship diversion, magic, flight or other plausible means may provide another approach. Captains and fishermen will not knowingly sacrifice their boats."
               ]
             },
             {
@@ -2367,27 +2902,27 @@
               "rows": [
                 [
                   "L9 intake",
-                  "Remove P (1 min tools), turn W (2 actions or DC14 Athletics/1 action)",
+                  "Remove keeper pin and prime the tide wheel using the controls in L9.",
                   "Supply pipe thrums; gauge rises"
                 ],
                 [
                   "U9 governor",
-                  "2 actions or DC14 Athletics/suitable tools",
-                  "Pressure builds; zero if intake unprimed"
+                  "Two actions at the governor, or one action with a successful DC 14 Strength (Athletics) or suitable tools check.",
+                  "Pressure builds; gauge stays at zero until L9 is primed."
                 ],
                 [
                   "U13 horn",
-                  "Aim OPEN SEA (2 adults/1 min or DC13 quick tools/Strength)",
-                  "Horn points offshore"
+                  "Turn toward OPEN SEA (two adults, one minute; or DC 13 Strength or suitable tools check to speed the turn).",
+                  "Horn aims offshore."
                 ],
                 [
                   "U3 resonator",
-                  "Activate handle (1 action)",
-                  "Sustained pulse draws beast to open sea"
+                  "Use the handle (one action) with intake primed, pressure built and horn aligned.",
+                  "Sustained pulse travels in the horn’s direction."
                 ]
               ]
             },
-            "Visible clues: L9 engraved sequence, U9 governor pictogram, U13 HARBOR / OPEN SEA marks and U3 inscription: “Drive the call seaward. Do not summon the deep hunter into our own harbor.” DC12 Intelligence speeds interpretation only.",
+            "The L9 relief, U9 pictogram, U13 alignment marks and U3 inscription identify the sequence without a check. A DC 12 Intelligence check speeds interpretation. Checks accelerate operation; failure consumes time rather than making the system unusable.",
             {
               "type": "entries",
               "name": "From Harbor Watch",
@@ -2398,8 +2933,8 @@
                     "A deep note rolls across the breakers. The moving ridge turns toward the open water, following the call."
                   ]
                 },
-                "Aiming inward turns the beast toward the harbor instead, visibly and correctably. Physically plausible alternate diversions can clear ship access. If disabled, engineers can repair the machinery later once access is safe.",
-                "{@adventure Upper keep|NCFA-RuinsOfBellweather|23} • {@adventure Engine|NCFA-RuinsOfBellweather|21} • {@adventure Crown verification|NCFA-RuinsOfBellweather|25}"
+                "If the horn faces HARBOR, the beast turns toward the shipping channel instead. Its movement is visible from U8 and the horn can be turned seaward and sounded again. Other sustained sounds or diversions may clear the channel. If the party leaves the mechanism disabled, Crown engineers can repair it once they have safe access.",
+                "{@adventure Upper keep|NCFA-RuinsOfBellweather|28} • {@adventure Engine|NCFA-RuinsOfBellweather|26} • {@adventure Crown verification|NCFA-RuinsOfBellweather|30}"
               ]
             }
           ]
@@ -2412,29 +2947,29 @@
               "type": "entries",
               "name": "Completion",
               "entries": [
-                "The Crown needs a safe garrison route, accessible upper keep and practicable ship resupply. Monsters can be avoided, contained or defeated where the route remains secure. Killing the sea creature is not required."
+                "The contract is complete when the Crown has a secure route into the fortress, access to its upper keep, and an open shipping approach for garrison supplies. A surviving monster that can still threaten the route must be dealt with; destruction of the sea beast is not required."
               ]
             },
             {
               "type": "entries",
               "name": "Verification and compensation",
               "entries": [
-                "Crown officers inspect the route and mechanism over the following days by safe ship or military tunnel. Venn authorizes 100 gp per named participant (125 only with written amendment; six signers total 600 or 750) and one paid service term for Pepper. No dungeon coins."
+                "Crown officers inspect the accessible route and working mechanism over the following days, travelling by safe ship or through the military tunnel. After verification, Venn authorizes 100 gp per participant named on the writ, or 125 gp each if a written amendment was approved (600 or 750 gp for six signers). Pepper receives one term of service credit."
               ]
             },
             {
               "type": "entries",
               "name": "Records and faction consequences",
               "entries": [
-                "M-17 identifies Marren Library’s restricted catalogue. Brakkus values surviving historical testimony; Brann can enlist trusted contacts; neither already knows M-17. Jord receives what the party shares. Crown officers can forward surviving papers through legitimate registry requests. Crown does not know the Radiant Well’s role.",
-                "Unclaimed surviving records can be found during Crown inventory. Destroyed copies are not recovered automatically. Party decides whom to tell, if anyone, and may independently investigate."
+                "When shown the papers, Brakkus recognizes the significance of the old accounts; Brann can organize a quiet catalogue inquiry. Neither knows accession M-17 beforehand. Jord learns only what the adventurers share. Crown officers can forward recovered papers to their scholars, who can seek the Marren Library records. These inquiries give no faction knowledge of the Radiant Well’s role.",
+                "If papers remain in the keep when Crown investigators arrive, a subsequent physical inventory can uncover the surviving archive or duplicate catalogue slip. The investigators can then make a registry enquiry at Marren Library. Their activities may be noticed by the party or by Brann's contacts. If the records were destroyed, the officials cannot recover the lost information through that inventory."
               ]
             },
             {
               "type": "entries",
               "name": "Return",
               "entries": [
-                "The opened ship route or original tunnel returns to {@adventure Bellweather|NCFA-RuinsOfBellweather|2}. {@adventure Marren Library|NCFA-RuinsOfBellweather|27} • {@adventure Characters and factions|NCFA-RuinsOfBellweather|37}. Library contents and current occupants remain open."
+                "The party can depart by the opened shipping route or retrace the tunnel to {@adventure Bellweather|NCFA-RuinsOfBellweather|2}. {@adventure Marren Library|NCFA-RuinsOfBellweather|32} • {@adventure Characters and factions|NCFA-RuinsOfBellweather|42}."
               ]
             }
           ]
@@ -2646,7 +3181,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -2668,7 +3203,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -2771,7 +3306,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -2874,7 +3409,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -2977,7 +3512,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -3080,7 +3615,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -3393,7 +3928,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -3415,7 +3950,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -3518,7 +4053,7 @@
               "name": "Current campaign",
               "entries": [
                 "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
-                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|15}"
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|20}"
               ]
             }
           ]
@@ -3531,8 +4066,8 @@
               "type": "entries",
               "name": "Current checkpoint",
               "entries": [
-                "{@adventure Session 7 played details|NCFA-RuinsOfBellweather|26}",
-                "{@adventure Resume Session 8|NCFA-RuinsOfBellweather|17}"
+                "{@adventure Session 7 played details|NCFA-RuinsOfBellweather|31}",
+                "{@adventure Resume Session 8|NCFA-RuinsOfBellweather|22}"
               ]
             },
             {
@@ -3634,7 +4169,7 @@
               "type": "entries",
               "name": "Current expedition maps",
               "entries": [
-                "{@adventure Savin's Keep DM and player maps|NCFA-RuinsOfBellweather|16}"
+                "{@adventure Savin's Keep DM and player maps|NCFA-RuinsOfBellweather|21}"
               ]
             },
             "These maps and image files remain visual references. Keyed legacy spaces must be re-populated according to the present world.",
@@ -5854,7 +6389,7 @@
                 "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
               ]
             },
-            "{@adventure Go to the tavern brawl|NCFA-RuinsOfBellweather|43}"
+            "{@adventure Go to the tavern brawl|NCFA-RuinsOfBellweather|48}"
           ]
         },
         {
@@ -5956,7 +6491,7 @@
                 "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|NCFA} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
               ]
             },
-            "{@adventure Go to Liv's Drink Table|NCFA-RuinsOfBellweather|42}"
+            "{@adventure Go to Liv's Drink Table|NCFA-RuinsOfBellweather|47}"
           ]
         }
       ]
