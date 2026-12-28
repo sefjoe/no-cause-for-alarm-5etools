@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.61",
+        "version": "5.62",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1796606504,
-        "_dateLastModifiedHash": "ncfa-v5.60-session7-played-debrief-camera-stock"
+        "dateLastModified": 1798486326,
+        "_dateLastModifiedHash": "ncfa-v5.62-live-session8-navigation"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1798421731,
-    "_dateLastModifiedHash": "ncfa-v5.60-session7-played-debrief-camera-stock"
+    "dateLastModified": 1798486326,
+    "_dateLastModifiedHash": "ncfa-v5.62-live-session8-navigation"
   },
   "adventure": [
     {
@@ -37,54 +37,61 @@
           "headers": [
             "Authority and Preparation",
             "The World — ESTABLISHED",
-            "Campaign Play Standard"
+            "Campaign index"
           ]
         },
         {
           "name": "Chapter 1: The Storm — Played",
           "headers": [
             "Maps (geography only)",
-            "Historical Position"
+            "Historical Position",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 2: Bellweather — Current Hub",
           "headers": [
             "Maps (geography only)",
-            "Current Conditions"
+            "Current Conditions",
+            "Locations and people"
           ]
         },
         {
           "name": "Chapter 3: The Slums — Played",
           "headers": [
             "Maps (geography only)",
-            "Historical Position"
+            "Historical Position",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 4: Blackstone Temple — Played",
           "headers": [
             "Maps (geography only)",
-            "Established Outcomes"
+            "Established Outcomes",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 5: Kellan's Well — Played",
           "headers": [
             "Maps (geography only)",
-            "Established Outcomes"
+            "Established Outcomes",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 6: Bellweather Under the Crown — Session 4 Record",
           "headers": [
             "Session 4 — PLAYED / Authoritative",
-            "Crown Knowledge — DM Reference"
+            "Crown Knowledge — DM Reference",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 7: Cardon Weavehouse — Elowen’s Rescue",
           "headers": [
+            "Current status",
             "Session 6 — Played Record (November 15, 2026)",
             "Session 6 — Opening Checkpoint (Historical)",
             "Session 6 — Weavehouse One-Sheet (Original Prep)",
@@ -112,7 +119,99 @@
           ]
         },
         {
-          "name": "Chapter 8: Savin's Keep — Last Holdout of Old Bellweather",
+          "name": "Chapter 8: Savin's Keep — Session 8",
+          "headers": [
+            "Commission",
+            "Run the keep",
+            "Expedition record and writ",
+            "Treasure"
+          ]
+        },
+        {
+          "name": "8A. Savin's Keep — maps and positions",
+          "headers": [
+            "Floor boundaries",
+            "Routes"
+          ]
+        },
+        {
+          "name": "8B. Fallen Court — resume Session 8",
+          "headers": [
+            "Exploring",
+            "The unresolved challenge"
+          ]
+        },
+        {
+          "name": "8C. Lower keep — room key",
+          "headers": [
+            "L1 Fallen Court",
+            "L7 Provisions — C0–5/R14–24",
+            "L15 linking passage — C6–10/R16–24",
+            "L8 Armory — C11–15/R18–24",
+            "L12 Broken Maze — C11–17/R5–17",
+            "Other rooms"
+          ]
+        },
+        {
+          "name": "8D. Records Walk and Sealed Archive (L2–L4)",
+          "headers": [
+            "L2 Records Walk",
+            "L3 Guard Niche",
+            "L4 Sealed Archive",
+            "Handouts",
+            "What the records establish"
+          ]
+        },
+        {
+          "name": "8E. Jailer’s Post and Old Cellblock (L5–L6)",
+          "headers": [
+            "Wight",
+            "Skeletons",
+            "Tactics and routes"
+          ]
+        },
+        {
+          "name": "8F. Tide Engine, Watch Vault and Stair (L9/L10/L13/L14)",
+          "headers": [
+            "Troll actions and tracking",
+            "Controls",
+            "L10 Watch Vault",
+            "L13/L14 dry bypass and stair"
+          ]
+        },
+        {
+          "name": "8G. Flooded Sump (L11)",
+          "headers": [
+            "Actions and saves",
+            "Tactics and movement",
+            "Treasure and exits"
+          ]
+        },
+        {
+          "name": "8H. Upper Keep — room key",
+          "headers": [
+            "Room coordinates",
+            "Harbor defenses"
+          ]
+        },
+        {
+          "name": "8I. Acoustic Tide-Lure",
+          "headers": [
+            "The harbor obstacle",
+            "From Harbor Watch"
+          ]
+        },
+        {
+          "name": "8J. Crown verification, reward and consequences",
+          "headers": [
+            "Completion",
+            "Verification and compensation",
+            "Records and faction consequences",
+            "Return"
+          ]
+        },
+        {
+          "name": "8K. Session 7 played record and historical expedition",
           "headers": [
             "Session 7 — Canon and Continuity",
             "Chapter 8 — At-the-Table Plan (Sessions 7 and 8)",
@@ -125,86 +224,83 @@
             "T3 — Dry Watch Station / Long Rest",
             "T4 — Day-Two Drowned Passage (Pressure Chamber and Emergency Overflow Room)",
             "T2 — Day-Two Spindle Chasm",
-            "MAP MASTER — 48×36 Session Maps",
-            "D1 — Island Tunnel Mouth / Fallen Court, Map L1",
-            "D2 — Records Walk L2, L3 Guard Niche and Sealed Archive L4",
-            "D2b — L5 Jailer Post and L6 Old Cellblock (Optional Undead Patrol)",
-            "HANDOUT 1 — Last Watch Account (Ancient; Partly Ruined)",
-            "HANDOUT 2 — Transfer Register / Marren Library Lead",
-            "D3 — L9 Tide Engine, L13 Dry Bypass and Stair A Controls",
-            "D4 — L11 Flooded Sump (Water Elemental, Owned Mini #138)",
-            "D5 — L9 Tide Engine Troll and L10 Investigative Watch Vault",
-            "Upper Savin's Keep — Expanded 22×32 Garrison, Aligned Stair A",
-            "Final Puzzle — L9 Intake → U9 Governor → U13 Horn → U3 Resonator",
-            "Dungeon Treasure and Supplies — No Coins; Current v7 Map Coordinates",
-            "Clue and Faction Response Tracker — Brakkus, Brann, Jord, Crown",
-            "Crown Verification, Pepper's Credit and Future Campaign"
+            "Session 7 maps"
           ]
         },
         {
           "name": "Chapter 9: Marren Library",
           "headers": [
             "Maps (geography only)",
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 10: The Mansions",
           "headers": [
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 11: Paden Square",
           "headers": [
             "Maps (geography only)",
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 12: Storen Gate",
           "headers": [
             "Maps (geography only)",
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 13: Valen Cemetery",
           "headers": [
             "Maps (geography only)",
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 14: Maren Isle",
           "headers": [
             "Maps (geography only)",
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 15: Lands Beyond Bellweather",
           "headers": [
             "Maps (geography only)",
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 16: Zennar Outpost",
           "headers": [
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Chapter 17: Varen Keep and the Radiant Well",
           "headers": [
             "Maps (geography only)",
-            "Future Location Placeholder — OPEN"
+            "Future Location Placeholder — OPEN",
+            "Current campaign"
           ]
         },
         {
           "name": "Appendix A: Canon Ledger and Open Decisions",
           "headers": [
+            "Current checkpoint",
             "Campaign Checkpoint — After Session 6",
             "Long-Arc Villain and Crown — ESTABLISHED / DM ONLY",
             "Dragon Finale and Encounter Design — ESTABLISHED / DM ONLY",
@@ -222,7 +318,9 @@
         },
         {
           "name": "Appendix D: Map Index — Assets, Not Adventures",
-          "headers": []
+          "headers": [
+            "Current expedition maps"
+          ]
         },
         {
           "name": "Appendix G: Generic DM Quick Reference",
@@ -301,16 +399,13 @@
               },
               "title": "Cover"
             },
-            "{@i No Cause for Alarm: Ruins of Bellweather} is an active D&D campaign. Session 6 resolved the Cardon Weavehouse and closed Elowen’s rescue. Chapter 7 holds the played record. Chapter 8 holds the pending Crown commission and the road to Savin Keep.",
+            "{@i No Cause for Alarm: Ruins of Bellweather} is an active D&D campaign. Cardon Weavehouse closed after Session 6; Session 7 ended at Fallen Court. {@adventure Resume Session 8|NCFA-RuinsOfBellweather|10} • {@adventure Keep overview|NCFA-RuinsOfBellweather|8} • {@adventure Bellweather|NCFA-RuinsOfBellweather|2}.",
             {
               "type": "entries",
               "name": "Authority and Preparation",
               "entries": [
                 "{@b PLAYED} = occurred at the table. {@b ESTABLISHED} = explicitly set by DM. {@b PREPARED} = future premise but not yet played. {@b OPEN} = uncertain and must not be invented as already true.",
-                "The former live campaign is preserved unchanged on GitHub branch archive/pre-nov-2026-canon-reset. That archive is not active canon. Only location geography/maps, selected useful rules, shops, established personal history, and actual play are carried forward.",
-                "The DM prepares deeply to understand the DNA of the world, then improvises NPC and world responses. Do not replace comprehensive preparation with a short scene script. Build maps, routines, motivations, checks, encounters, stats, consequences, and test the material.",
-                "The world exists independently of the PCs; people have jobs, disputes, relationships and priorities of their own. Not every person, site, or event relates to the central conflict.",
-                "Do not decide outcomes or destinies in advance. The party can accept or refuse jobs, split up, negotiate, sneak, attack, retreat or invent a different answer."
+                "The former live campaign is preserved unchanged on GitHub branch archive/pre-nov-2026-canon-reset. That archive is not active canon. Only location geography/maps, selected useful rules, shops, established personal history, and actual play are carried forward."
               ]
             },
             {
@@ -329,11 +424,29 @@
             },
             {
               "type": "entries",
-              "name": "Campaign Play Standard",
+              "name": "Campaign index",
               "entries": [
-                "Give named NPCs established physical descriptions and reliable portrayal cues on their first appearance. Let them react according to beliefs, information and circumstances.",
-                "Preserve all established shop catalogs and the approved Bellweather Crown-era overview and Ledger House map.",
-                "Future chapter locations remain. Former events, enemy lineups, property disputes, treasure placements, villains, predetermined advancement and finales are not current canon."
+                "{@adventure Chapter 1: The Storm — Played|NCFA-RuinsOfBellweather|1}",
+                "{@adventure Chapter 2: Bellweather — Current Hub|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Chapter 3: The Slums — Played|NCFA-RuinsOfBellweather|3}",
+                "{@adventure Chapter 4: Blackstone Temple — Played|NCFA-RuinsOfBellweather|4}",
+                "{@adventure Chapter 5: Kellan's Well — Played|NCFA-RuinsOfBellweather|5}",
+                "{@adventure Chapter 6: Bellweather Under the Crown — Session 4 Record|NCFA-RuinsOfBellweather|6}",
+                "{@adventure Chapter 7: Cardon Weavehouse — Elowen’s Rescue|NCFA-RuinsOfBellweather|7}",
+                "{@adventure Chapter 8: Savin's Keep — Session 8|NCFA-RuinsOfBellweather|8}",
+                "{@adventure Chapter 9: Marren Library|NCFA-RuinsOfBellweather|20}",
+                "{@adventure Chapter 10: The Mansions|NCFA-RuinsOfBellweather|21}",
+                "{@adventure Chapter 11: Paden Square|NCFA-RuinsOfBellweather|22}",
+                "{@adventure Chapter 12: Storen Gate|NCFA-RuinsOfBellweather|23}",
+                "{@adventure Chapter 13: Valen Cemetery|NCFA-RuinsOfBellweather|24}",
+                "{@adventure Chapter 14: Maren Isle|NCFA-RuinsOfBellweather|25}",
+                "{@adventure Chapter 15: Lands Beyond Bellweather|NCFA-RuinsOfBellweather|26}",
+                "{@adventure Chapter 16: Zennar Outpost|NCFA-RuinsOfBellweather|27}",
+                "{@adventure Chapter 17: Varen Keep and the Radiant Well|NCFA-RuinsOfBellweather|28}",
+                "{@adventure Characters and factions|NCFA-RuinsOfBellweather|30}",
+                "{@adventure Shops|NCFA-RuinsOfBellweather|33}",
+                "{@adventure Liv's Drink Table|NCFA-RuinsOfBellweather|35}",
+                "{@adventure Tavern Brawl|NCFA-RuinsOfBellweather|36}"
               ]
             }
           ]
@@ -370,6 +483,14 @@
               "entries": [
                 "The campaign opened with the storm and the adventurers' arrival around Bellweather. Ledger House became the party's home base.",
                 "The old playable encounter outline is archived. It does not imply every originally drafted beat occurred."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
               ]
             }
           ]
@@ -419,6 +540,18 @@
                 "Crown authority operates through Koven House. Ledger House is independently run by Brakkus. Shops and citizens have their own lives and may have differing reactions to the takeover.",
                 "A building shown on an old map remains a location; its former proposed owners, occupants and encounter scripts do not.",
                 "After Session 6, Cardon Weavehouse was empty, its files burned. Nothing ties the party to the raid. See Chapter 7’s Session 6 played record."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Locations and people",
+              "entries": [
+                "{@adventure Ledger House and Weavehouse played record|NCFA-RuinsOfBellweather|7}",
+                "{@adventure Royal administration, Brakkus and Brann|NCFA-RuinsOfBellweather|30}",
+                "{@adventure Shop inventories|NCFA-RuinsOfBellweather|33}",
+                "{@adventure Current commission: Savin's Keep|NCFA-RuinsOfBellweather|8}",
+                "{@adventure Tavern brawl|NCFA-RuinsOfBellweather|36}",
+                "{@adventure Liv's Drink Table|NCFA-RuinsOfBellweather|35}"
               ]
             }
           ]
@@ -611,6 +744,14 @@
                 "The party's earlier city exploration included the Slums; what was formerly the Slums is reflected in the South Ward of the approved city map.",
                 "The party helped traveling merchant Jord recover a strongbox and missing horse; his promised discount remains. Previous unplayed encounters are archived."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -708,6 +849,14 @@
                 "The PCs reached level 4 after Blackstone.",
                 "The former Council sentenced Pepper for killing Kaleb to five service missions: Kellan's Well unpaid, four subsequent paid missions. That sentence has never been formally discharged."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -766,6 +915,14 @@
                 "The Decanter of Endless Water was recovered and went to Pepper. Jarrock's drinking and Pepper's refusal to heal him were player-driven moments.",
                 "The proposed sluice repair was removed. The mission counted as COMPLETE without restoring a sluice. No automatic level-up beyond level 4 is established."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -798,6 +955,14 @@
                 "The Radiant Well is a real magical phenomenon below Bellweather (DM knowledge). Brakkus and the party know only an old legend; its location, workings and the Crown's involvement remain unestablished.",
                 "The Crown has no known connection between Tulcornix and the adventurers."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -805,6 +970,13 @@
           "type": "section",
           "name": "Chapter 7: Cardon Weavehouse — Elowen’s Rescue",
           "entries": [
+            {
+              "type": "entries",
+              "name": "Current status",
+              "entries": [
+                "Weavehouse closed; the files burned; no established trail from the raid to the party. The played records supersede historical rescue preparation. {@adventure Bellweather|NCFA-RuinsOfBellweather|2} • {@adventure Savin's Keep|NCFA-RuinsOfBellweather|8}"
+              ]
+            },
             {
               "type": "entries",
               "name": "Session 6 — Played Record (November 15, 2026)",
@@ -1333,7 +1505,802 @@
         },
         {
           "type": "section",
-          "name": "Chapter 8: Savin's Keep — Last Holdout of Old Bellweather",
+          "name": "Chapter 8: Savin's Keep — Session 8",
+          "entries": [
+            "Session 7 ended at Fallen Court B/L1. The question “Who comes to relieve us?” is unanswered; the voice remains unidentified. The wolf, werewolf, roper and harpy encounters are completed. No overnight rest or unreported treasure is assumed.",
+            {
+              "type": "entries",
+              "name": "Commission",
+              "entries": [
+                "Reopen the old keep so a Crown garrison can be supplied. The sea beast prevents approach by water; the old acoustic tide-lure can divert it. Keep the resistance and Crown interests distinct."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Run the keep",
+              "entries": [
+                "{@adventure 8A. Savin's Keep — maps and positions|NCFA-RuinsOfBellweather|9}",
+                "{@adventure 8B. Fallen Court — resume Session 8|NCFA-RuinsOfBellweather|10}",
+                "{@adventure 8C. Lower keep — room key|NCFA-RuinsOfBellweather|11}",
+                "{@adventure 8D. Records Walk and Sealed Archive (L2–L4)|NCFA-RuinsOfBellweather|12}",
+                "{@adventure 8E. Jailer’s Post and Old Cellblock (L5–L6)|NCFA-RuinsOfBellweather|13}",
+                "{@adventure 8F. Tide Engine, Watch Vault and Stair (L9/L10/L13/L14)|NCFA-RuinsOfBellweather|14}",
+                "{@adventure 8G. Flooded Sump (L11)|NCFA-RuinsOfBellweather|15}",
+                "{@adventure 8H. Upper Keep — room key|NCFA-RuinsOfBellweather|16}",
+                "{@adventure 8I. Acoustic Tide-Lure|NCFA-RuinsOfBellweather|17}",
+                "{@adventure 8J. Crown verification, reward and consequences|NCFA-RuinsOfBellweather|18}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Expedition record and writ",
+              "entries": [
+                "{@adventure 8K. Session 7 and expedition materials|NCFA-RuinsOfBellweather|19}",
+                "ROYAL RECOMMISSIONING WRIT — SAVIN'S KEEP",
+                "By authority of Prince Reginald Stucky, the undersigned adventurers are commissioned to enter the ancient approach to Savin's Keep, remove or neutralize the monsters occupying the keep's foundations, and restore access sufficient for the Crown to place a lawful garrison at its harbor fortification.",
+                "The harbor creature preventing ordinary passage must be dealt with by practicable means so that supply vessels may approach. Destruction of the creature is not expressly required.",
+                "Upon verification by the Crown's appointed officer, the Crown shall pay each named participant one hundred gold pieces, subject to any written approved amendment. Completion counts as one paid term of Pepper's outstanding service.",
+                "Signed, Deputy Commissioner Iona Venn, Koven House, Bellweather.",
+                "Participating adventurers: (1) __________  (2) __________  (3) __________  (4) __________  (5) __________  (6) __________. Written amendment, if authorized: __________."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Treasure",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Recoverable valuables",
+                  "colLabels": [
+                    "Location",
+                    "Item"
+                  ],
+                  "colStyles": [
+                    "",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "L4",
+                      "Water Breathing spell scroll"
+                    ],
+                    [
+                      "L9",
+                      "2 healing potions, maintenance tools"
+                    ],
+                    [
+                      "L11",
+                      "Cloak of the Manta Ray"
+                    ],
+                    [
+                      "L14",
+                      "Pearl of Power"
+                    ]
+                  ]
+                },
+                "No dungeon coins. Crown compensation is separate.",
+                "Ordinary gear includes rope, pitons, lantern, pry bar and foldable grapnel. The Crown’s pay is distinct from anything in the dungeon."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8A. Savin's Keep — maps and positions",
+          "entries": [
+            "Each square = 5 ft. Upper and lower floors are separately represented on one 48×36 mat. Local coordinates are zero-based; add 1 column and 2 rows for upper, 25 columns and 2 rows for lower. Amber marks indicate doors.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_DM.svg"
+              },
+              "imageType": "map",
+              "title": "Session 8 — Savin's Keep (DM map, 48×36)",
+              "grid": {
+                "type": "none"
+              },
+              "width": 2016,
+              "height": 1512
+            },
+            {
+              "type": "entries",
+              "name": "Floor boundaries",
+              "entries": [
+                "{@b EXACT VERTICAL STAIR A CHECK:} Upper U10 and lower L14 have identical 2×2 stair footprints at LOCAL C18–19/R29–30. U10 shares an actual doorway into U4 Mess from LOCAL C17/R30; L14 shares a doorway with L13 dry bypass across LOCAL C17/R29, and another entrance from L9 at LOCAL C20/R27→R28. Both connected floors have no isolated stair cells. Exterior U1 gate G is upper LOCAL C0/R28; the two-day military tunnel emerges into underkeep L1 entrance B at lower LOCAL C0/R29.",
+                "{@b UPPER ROOM KEY AND COORDINATES:} U1 Gate local x0–5/y26–31, U2 Guardroom x0–5/y21–25; U3 Beacon Court/Resonator x6–17/y11–20; U4 Mess Hall x6–17/y21–31; U5 Kitchen x0–5/y13–20; U6 Pantry x0–5/y8–12; U7 Shared Dorm (six bunks) x12–17/y0–10; U8 raised Harbor Watch x6–11/y0–10; U9 Water Governor x18–21/y25–28; U10 Stair A x18–21/y29–31; U11/U12/U14/U15 four separate Private Quarters on the east edge; U13 Seaward Horn Tower x0–5/y0–7. Actual door openings connect adjacent rooms; U3→U4, U4→U9/U10 and U8→U13 are present.",
+                "{@b LOWER ROOM KEY AND COORDINATES:} L1 Fallen Court x0–10/y25–31 (tunnel B); L2W Records West x6–10/y0–4; L2E Records East x14–17/y0–4; L2 VOID is the 15-ft-wide x11–13/y0–4 missing bridge (lower alternate through maze); L3 Guard Niche x0–5/y0–7; L4 Sealed Archive x18–21/y0–9; L5 Jailer Post x0–5/y8–13; L6 Old Prison x6–10/y5–15; L7 Provisions x0–5/y14–24; L8 Armory x11–15/y18–24; L9 Tide Engine x16–21/y18–27; L10 Sealed Watch Vault x18–21/y10–17 (noncombat); L11 Flooded Sump x11–15/y25–31; L12 Broken Maze x11–17/y5–17; L13 Dry Bypass x16–17/y28–31; L14 Stair A x18–21/y28–31; L15 linking passage x6–10/y16–24."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Starting squares — lower floor",
+              "colLabels": [
+                "Creature",
+                "Local C/R",
+                "Global C/R",
+                "Room"
+              ],
+              "colStyles": [
+                "",
+                "",
+                "",
+                ""
+              ],
+              "rows": [
+                [
+                  "Party",
+                  "0/29",
+                  "25/31",
+                  "L1 entrance B"
+                ],
+                [
+                  "Wight #82",
+                  "8/10",
+                  "33/12",
+                  "L6"
+                ],
+                [
+                  "Skeleton #80",
+                  "7/7",
+                  "32/9",
+                  "L6"
+                ],
+                [
+                  "Skeleton #81",
+                  "9/6",
+                  "34/8",
+                  "L6"
+                ],
+                [
+                  "Skeleton #83",
+                  "9/13",
+                  "34/15",
+                  "L6"
+                ],
+                [
+                  "Troll #148",
+                  "18/22",
+                  "43/24",
+                  "L9"
+                ],
+                [
+                  "Water Elemental #138",
+                  "12/28",
+                  "37/30",
+                  "L11"
+                ],
+                [
+                  "Stair A",
+                  "18–19/29–30",
+                  "43–44/31–32",
+                  "L14; aligned to U10"
+                ]
+              ]
+            },
+            "Large creatures occupy legal 2×2 footprints at indicated markers. Solid walls stop passage; the records gap is 15 ft across with a 30-ft drop. Blue sump is water. Player map omits enemies and secrets.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_PLAYER.svg"
+              },
+              "imageType": "mapPlayer",
+              "title": "Session 8 — Savin's Keep (player map, 48×36)",
+              "grid": {
+                "type": "none"
+              },
+              "width": 2016,
+              "height": 1512
+            },
+            {
+              "type": "entries",
+              "name": "Routes",
+              "entries": [
+                "{@adventure Fallen Court|NCFA-RuinsOfBellweather|10}",
+                "{@adventure Lower room key|NCFA-RuinsOfBellweather|11}",
+                "{@adventure Upper room key|NCFA-RuinsOfBellweather|16}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8B. Fallen Court — resume Session 8",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "The sea murmurs beyond broken stone. Old shields lean against the damp walls. Metal scrapes from deeper in the ruined fortress. The voice that spoke a moment before waits in the darkness: “Who comes to relieve us?”"
+              ]
+            },
+            "Session 7 ended here; the question remains unanswered, the voice unidentified. The party stands at L1 west entrance B, after the chasm fight. No immediate combat is triggered by their arrival. The watch order found earlier was “Remain at your posts until relieved.”",
+            {
+              "type": "entries",
+              "name": "Exploring",
+              "entries": [
+                "The north passages lead toward dry store rooms and the linking corridor. Reflected water glimmers beneath the court to the east. Far overhead, wind moans through a bronze horn.",
+                "North exits at C8/R25 into L15 and C3/R25 into L7; east exit C10/R28 into L11. {@adventure Lower room key|NCFA-RuinsOfBellweather|11} • {@adventure Flooded sump|NCFA-RuinsOfBellweather|15} • {@adventure Map|NCFA-RuinsOfBellweather|9}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The unresolved challenge",
+              "entries": [
+                "When the party answers, the speaker’s identity and intention are still an open campaign decision. There is no keyed creature established as its source. No reply is prescribed by the played scene."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8C. Lower keep — room key",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "L1 Fallen Court",
+              "entries": [
+                "West tunnel entrance B. {@adventure Opening|NCFA-RuinsOfBellweather|10}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "L7 Provisions — C0–5/R14–24",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Empty shelves sag over shattered ration crates; the air smells of brine and wet timber."
+                  ]
+                },
+                "No surviving food or coin cache. North toward the jailer’s post and south toward Fallen Court."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "L15 linking passage — C6–10/R16–24",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The dry passage runs above the pooled water. Iron brackets jut from the wall where lamps once hung."
+                  ]
+                },
+                "Dry route to L8 and L9."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "L8 Armory — C11–15/R18–24",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Rust-streaked racks have empty weapon sockets. Beyond a brass-edged doorway comes a metallic rumble."
+                  ]
+                },
+                "East door C15/R22→C16/R22 enters {@adventure L9 Tide Engine|NCFA-RuinsOfBellweather|14}."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "L12 Broken Maze — C11–17/R5–17",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Broken masonry narrows the winding passages. The far records walkway reappears beyond the rubble."
+                  ]
+                },
+                "Rubble difficult terrain where shown. Route via L6→L12→L2E avoids the collapsed bridge."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Other rooms",
+              "entries": [
+                "{@adventure L2–4 records and archive|NCFA-RuinsOfBellweather|12} • {@adventure L5–6 jailer and cellblock|NCFA-RuinsOfBellweather|13} • {@adventure L9–10 and L13–14 engine, vault and stair|NCFA-RuinsOfBellweather|14} • {@adventure L11 sump|NCFA-RuinsOfBellweather|15} • {@adventure Map|NCFA-RuinsOfBellweather|9}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8D. Records Walk and Sealed Archive (L2–L4)",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "L2 Records Walk",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The northern walkway ends abruptly where a bridge once joined its halves. Across the fifteen-foot gap the path continues, broken shelving visible thirty feet below."
+                  ]
+                },
+                "Jump, flight or ropes can cross; the alternate path L6→L12→L2E bypasses the gap."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "L3 Guard Niche",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Old waterskins, a field caliper and a crumbling bench lie in the guard niche."
+                  ]
+                },
+                "A secured niche can shelter a short rest; east to L2W, south to L5."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "L4 Sealed Archive",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Wax seals cling to faded ledgers. A waterproof tube lies among collapsed shelves."
+                  ]
+                },
+                "Door from L2E C17/R2→C18/R2; door from L10 C19/R9→R10. Ordinary inspection finds the Last Watch Account, Transfer Register and later M-17 catalogue notation; DC12 Investigation/History adds dating. The tube holds a third-level {@item Spell Scroll|XDMG} of {@spell Water Breathing|XPHB}."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Handouts",
+              "entries": [
+                "{@b PLAYER-FACING DOCUMENT:} {@i 'Day after day, fewer of us spoke alone. The millers rose when the night watch rose. Children answered questions that had not yet been asked. There were no shouted orders. A thousand people simply turned together, as though one thought had passed through them.'}",
+                "{@i 'We withdrew to the sea fortress, the last wall of our city. By dawn the western lamps had all gone dark. The old chronicle says that [NAME ILLEGIBLE — INK AND PARCHMENT DESTROYED] consumed the city.'}",
+                "{@i 'We held the gates until there was no one left to relieve us.'}",
+                "{@b PLAYER-FACING OLD REGISTER:} {@i 'Relief is not coming. Duplicate watch narratives, treatment notes, and the First-Day accounts are to be sent to the Marren collection in Bellweather. Keep no complete index in this fortress.'}",
+                "{@b LATER CATALOGUE SLIP (PHYSICALLY SEPARATE FROM ANCIENT PAGE):} A clerk from a LATER, RECLAIMED era annotated the register: {@i 'Marren Library. Restricted collection. Accessions marked M-17. Refer to the restricted catalogue, not the public reading shelves.'} This does NOT establish the hidden documents are still present now; the current library exists and its APPROVED DM MAP includes Restricted Stacks, area 8, and Storage, area 9. A concealed basement has NOT been established."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "What the records establish",
+              "entries": [
+                "Historical testimony and the Marren Library lead, not the cause of the collapse or the Radiant Well. The party can copy, keep, leave or destroy the papers.",
+                "{@adventure Cellblock|NCFA-RuinsOfBellweather|13} • {@adventure Engine vault|NCFA-RuinsOfBellweather|14} • {@adventure Faction consequences|NCFA-RuinsOfBellweather|18} • {@adventure Map|NCFA-RuinsOfBellweather|9}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8E. Jailer’s Post and Old Cellblock (L5–L6)",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Abandoned restraints hang from the bars. Scratched names mark the masonry beside a broken register. Metal rattles deeper within the cellblock."
+              ]
+            },
+            "L5 C0–5/R8–13; L6 C6–10/R5–15. Undead follow fragments of old watch duty and respond to meaningful intrusion into the cellblock. They are not automatically drawn by entering nearby rooms and have no new library lead.",
+            {
+              "type": "table",
+              "caption": "Encounter — 850 XP",
+              "colLabels": [
+                "Creature",
+                "Start local",
+                "AC",
+                "HP",
+                "Init.",
+                "Speed"
+              ],
+              "colStyles": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "rows": [
+                [
+                  "{@creature Wight|XMM} #82",
+                  "8/10",
+                  "14",
+                  "82",
+                  "+4",
+                  "30"
+                ],
+                [
+                  "{@creature Skeleton|XMM} #80",
+                  "7/7",
+                  "14",
+                  "13",
+                  "+3",
+                  "30"
+                ],
+                [
+                  "{@creature Skeleton|XMM} #81",
+                  "9/6",
+                  "14",
+                  "13",
+                  "+3",
+                  "30"
+                ],
+                [
+                  "{@creature Skeleton|XMM} #83",
+                  "9/13",
+                  "14",
+                  "13",
+                  "+3",
+                  "30"
+                ]
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Wight",
+              "entries": [
+                "Twice per action: necrotic sword/bow +4, 1d8+2 weapon damage plus 1d8 necrotic. Replace one attack with Life Drain (Con DC13; failed save 1d8+2 necrotic and equal reduction in maximum HP). Saves Str +2 Dex +2 Con +3 Int +0 Wis +1 Cha +2. Necrotic resistance, poison immunity; sunlight impairs attacks. Full linked stat block covers victims raised as zombies."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Skeletons",
+              "entries": [
+                "Shortsword/shortbow +5, 1d6+3 piercing, bow 80/320 ft. Saves Str +0 Dex +3 Con +2 Int −2 Wis −1 Cha −3. Vulnerable to bludgeoning, immune poison."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and routes",
+              "entries": [
+                "Wight uses ranged fire across the cellblock, switching to sword/drain when approached. Skeletons defend their existing positions and advance through actual doorways. Withdrawal or avoidance is possible. The old patrol strip adds no library lead.",
+                "{@adventure Records east through L12|NCFA-RuinsOfBellweather|12} • {@adventure Lower rooms|NCFA-RuinsOfBellweather|11} • {@adventure DM map|NCFA-RuinsOfBellweather|9}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8F. Tide Engine, Watch Vault and Stair (L9/L10/L13/L14)",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Huge bronze gears vanish into ancient masonry. A worn relief shows water driving a succession of horn-shaped instruments, the last aimed toward open water. Scraps of wreckage are dragged around the machinery."
+              ]
+            },
+            "The resident troll scavenges here and knows nothing of the old magical calamity.",
+            {
+              "type": "table",
+              "caption": "Engine encounter",
+              "colLabels": [
+                "Creature",
+                "Start local",
+                "AC",
+                "HP",
+                "Init.",
+                "Speed"
+              ],
+              "colStyles": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "rows": [
+                [
+                  "{@creature Troll|XMM} #148",
+                  "18/22",
+                  "15",
+                  "94",
+                  "+1",
+                  "30"
+                ],
+                [
+                  "{@creature Water Elemental|XMM} #138, conditional",
+                  "12/28 L11",
+                  "14",
+                  "114",
+                  "+2",
+                  "30, swim 90"
+                ]
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Troll actions and tracking",
+              "entries": [
+                "Three Rends, +7, 10-ft reach, 2d6+4 slashing each. Bonus Charge: half speed toward visible enemy. Saves Str +4 Dex +1 Con +5 Int −2 Wis −1 Cha −2. Regen 15 at turn start unless fire/acid since last turn; dies at 0 when regeneration is suppressed. Loathsome Limbs 4/day: when bloodied and ≥15 slashing during one turn, severed limb acts just after troll; +1 exhaustion per missing limb; limbs regrow on healing. Track remaining uses and limbs; see linked {@creature Troll Limb|XMM}. Troll uses doorway reach and pursues intruders where it fits.",
+                "{@adventure Water Elemental overlap|NCFA-RuinsOfBellweather|15}."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Controls",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Lower local positions",
+                  "colLabels": [
+                    "Device",
+                    "Position",
+                    "Operation",
+                    "Effect"
+                  ],
+                  "colStyles": [
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "P keeper pin",
+                      "20/25",
+                      "1 min tools",
+                      "Unlocks W"
+                    ],
+                    [
+                      "W tide wheel",
+                      "19/21",
+                      "2 actions or 1 DC14 Athletics action",
+                      "Primes intake; supply pipe thrums"
+                    ],
+                    [
+                      "X cross-valve",
+                      "17/26",
+                      "DC13 tools or 5 min oil",
+                      "Opens L11↔L9 at C15/R26→C16/R26"
+                    ]
+                  ]
+                },
+                "X governs the separate sluice, not intake pressure. Engraved sequence reads WATER INTAKE → GOVERNOR → HORN → RESONATOR."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "L10 Watch Vault",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Three bronze tuning sleeves lie in racks beside six empty watch cases and a water-damaged maintenance ledger."
+                  ]
+                },
+                "Door C19/R17→R18 joins L9 and L10. No monsters. Intact sleeve marked HARBOR / OPEN SEA and governor-to-horn diagram help aim U13; the horn also has its own markings."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "L13/L14 dry bypass and stair",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A narrow path turns toward a worn stair. A heavy counterweight case sits beside it."
+                  ]
+                },
+                "L13 connects at C17/R29; L9 connects at C20/R27→R28. Stair A footprint C18–19/R29–30. Jammed mechanism: DC15 suitable tools or one minute manual counterweight. ",
+                "{@adventure Upper keep via Stair A|NCFA-RuinsOfBellweather|16} • {@adventure Lower rooms|NCFA-RuinsOfBellweather|11} • {@adventure Sump|NCFA-RuinsOfBellweather|15} • {@adventure DM map|NCFA-RuinsOfBellweather|9}",
+                "The case contains a {@item Pearl of Power|XDMG}; elsewhere in L9 are two {@item Potion of Healing|XPHB|Potions of Healing}, a rope winch, brass tools and maintenance diagram."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8G. Flooded Sump (L11)",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Black water fills the sunken chamber, six to eight feet deep. A waterproof chest rests on a dry lip; pipes lead toward the engine. The water pulls away from the walls and begins to rise."
+              ]
+            },
+            "The elemental reacts to disturbance of its pool or activated machinery. It is neither a Radiant Well guardian nor the sea creature outside. Dry routes and an undisturbed pool permit avoidance.",
+            {
+              "type": "table",
+              "caption": "Encounter",
+              "colLabels": [
+                "Creature",
+                "Start local",
+                "AC",
+                "HP",
+                "Init.",
+                "Speed"
+              ],
+              "colStyles": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              "rows": [
+                [
+                  "{@creature Water Elemental|XMM} #138",
+                  "12/28",
+                  "14",
+                  "114",
+                  "+2",
+                  "30, swim 90"
+                ]
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Actions and saves",
+              "entries": [
+                "Two Slams +7, 5-ft reach, 2d8+4 bludgeoning each; Medium/smaller target prone. Whelm recharge 4–6: creatures occupying its space Str DC15, fail 4d8+4 bludgeoning plus eligible targets caught, success half damage only. Escape DC14; caught targets restrained and suffocating unless breathing water, take 2d8 bludgeoning at elemental turn start. Capacity one Large or two Medium/smaller; nearby rescuer action DC14 Athletics frees target. Track recharge and caught targets.",
+                "Saves Str +4 Dex +2 Con +4 Int −3 Wis +0 Cha −1. Acid/fire resistance, poison immunity and several movement-condition immunities; cold reduces speed by 20 ft until end of next turn. It can occupy enemies’ spaces and pass narrow gaps. Full linked stat block governs."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and movement",
+              "entries": [
+                "Slams at dry edge; Whelm when it can occupy targets’ squares. X opening allows ordinary movement through physical sluice C15/R26→C16/R26 into L9. Roll initiative if it joins the existing troll fight; no free turn, teleport, or alliance. Combined 3,600 XP and 208 initial HP."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Treasure and exits",
+              "entries": [
+                "{@item Cloak of the Manta Ray|XDMG} in the dry-lip chest, recoverable without defeating the elemental.",
+                "{@adventure Engine and valve|NCFA-RuinsOfBellweather|14} • {@adventure Court|NCFA-RuinsOfBellweather|10} • {@adventure DM map|NCFA-RuinsOfBellweather|9}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8H. Upper Keep — room key",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "A salt draught moves through the abandoned mess hall. Above it, the broad beacon court and bronze horn tower overlook the breakers."
+              ]
+            },
+            "U10 connects to U4 through C17/R30→C18/R30. The mess hall opens north to U3 and east to U9; the harbor watch U8 connects to U13. Follow amber doors on {@adventure the map|NCFA-RuinsOfBellweather|9}.",
+            {
+              "type": "entries",
+              "name": "Room coordinates",
+              "entries": [
+                "{@b UPPER ROOM KEY AND COORDINATES:} U1 Gate local x0–5/y26–31, U2 Guardroom x0–5/y21–25; U3 Beacon Court/Resonator x6–17/y11–20; U4 Mess Hall x6–17/y21–31; U5 Kitchen x0–5/y13–20; U6 Pantry x0–5/y8–12; U7 Shared Dorm (six bunks) x12–17/y0–10; U8 raised Harbor Watch x6–11/y0–10; U9 Water Governor x18–21/y25–28; U10 Stair A x18–21/y29–31; U11/U12/U14/U15 four separate Private Quarters on the east edge; U13 Seaward Horn Tower x0–5/y0–7. Actual door openings connect adjacent rooms; U3→U4, U4→U9/U10 and U8→U13 are present."
+              ]
+            },
+            "{@b U1 — Gate:} Salt-frosted gatehouse, warped inner winch and a fallen beam across one side of the approach. The original-city crest remains over the arch. The gate can be worked from inside with ordinary effort or tools; it opens onto the exterior keep, not a new route around the island tunnels. ",
+            "{@b U2 — Guardroom:} Two benches, empty spear sockets, a wall rack of rotted straps and a watch slate with the final shifts left unfinished. The main detail is how abruptly routine duties stopped; the slate provides atmosphere, not another mandatory clue. Its doorway leads back toward U1.",
+            "{@b U3 — Beacon Court / Resonator:} A broad, wind-scoured court containing the bronze resonator, its activating handle and lines of tuning vanes. The inscription reads: {@i 'Drive the call seaward. Do not summon the deep hunter into our own harbor.'} A pressure-fed line reaches the mechanism from below; when primed and aimed, one action releases the pulse as keyed in Final Puzzle.",
+            "{@b U4 — Mess Hall:} Long tables have splintered beneath a roof breach. Tin bowls are still stacked near the old serving hatch; an unfinished meal has become only dust and salt. This is the main route from Stair A (U10) toward U3 and U9, with its doors and corridor openings as drawn.",
+            "{@b U5 — Kitchen:} A cold brick hearth, two overturned cauldrons and a soot-blackened chimney provide cover and a possible place to shelter from the upper-floor wind. Its stoves are ordinary equipment; nothing here is required to operate the harbor machinery.",
+            "{@b U6 — Pantry:} Shelves sag under smashed pottery, ruined sacks and the remains of sealed garrison ration bins. A hand-marked stock tally indicates dwindling supplies during the final defense. No surviving food treasure or hidden coin cache.",
+            "{@b U7 — Shared Dormitory:} Six stone-supported bunks line a cracked wall. Bedding has decayed, leaving a row of abandoned wooden footlockers and painted troop identifiers. The beds and narrow aisles make this room usable for searching or shelter.",
+            "{@b U8 — Harbor Watch:} The elevated lookout has an unobstructed view across the strait. The sea beast can be seen crossing the shipping approach, with the open-water direction clear from the coast and old sighting markers. From here the party can compare the creature's position before and after the acoustic lure.",
+            "{@b U9 — Water Governor:} A brass pressure gauge, governor wheel and service cabinet occupy this machinery room. With L9's tide wheel unprimed the gauge reads zero even if the upper wheel moves. After L9 is primed, two actions at the governor or one DC14 Strength (Athletics)/suitable tools attempt build usable pressure. A surviving catalogue slip in the cabinet identifies Marren Library, Restricted Collection M-17; it is an independent backup for the L4 register, not a new destination.",
+            "{@b U10 — Stair A:} The worn stair drops to lower L14 on the matching 2×2 footprint LOCAL C18–19/R29–30. Its upper doorway opens into U4. Dust and a collapsed rail show long abandonment, but the stair is physically passable once accessed; no extra keeper or defeat condition.",
+            "{@b U11 — Private Quarters:} A small room with a narrow bed, a peg for an officer's coat and a writing desk split by damp. A household inventory survives as illegible fragments, giving a view of ordinary life in the old garrison without introducing another lead.",
+            "{@b U12 — Private Quarters:} A surveyor's former room: chalked wall measurements, a broken straightedge and the underside of a folded, badly faded harbor outline. The shape of the channel and the distinction between harbor and open sea are still apparent, useful context for aiming U13.",
+            "{@b U13 — Seaward Horn Tower:} A heavy bronze acoustic horn rests on a pivoting mount beneath a weather-vane pointing toward open water. Its fixed marks distinguish HARBOR from OPEN SEA. Two adults can rotate it in about one minute; a DC13 suitable tools/Strength attempt can speed this. The horn is only aligned when it faces seaward; a signal is released from U3 once the whole system is prepared.",
+            "{@b U14 — Private Quarters:} A room of folded blankets, a cracked mirror and a neatly stacked pile of equipment tags. Several tags are marked for workers never relieved from duty. ",
+            "{@b U15 — Private Quarters:} A bare chamber with a hand-carved tally of days above the bed and a view slit facing the ruined city. The tally ends abruptly. The old garrison left no useful coin treasure or extra magic item here.",
+            {
+              "type": "entries",
+              "name": "Harbor defenses",
+              "entries": [
+                "{@adventure Four-step lure|NCFA-RuinsOfBellweather|17}",
+                "{@adventure Engine below|NCFA-RuinsOfBellweather|14}",
+                "{@adventure Crown verification|NCFA-RuinsOfBellweather|18}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8I. Acoustic Tide-Lure",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "The harbor obstacle",
+              "entries": [
+                "{@b FIRST SIGHT:} From the sea-facing approach, the party sees a moving ridge beyond the breakers, then something immense twisting around the channel markers. Fishing boats lie hauled ashore; a broken harbor spar is lodged high in ruined masonry. The beast patrols the water between Bellweather and Savin's island.",
+                "{@b OBSERVED BEHAVIOR:} The sea hunter investigates deep rhythmic sounds and splashes and moves toward offshore waters when sustained high-pitched resonance carries over the waves. Its exact species and origin are unknown.",
+                "{@b OTHER APPROACHES:} Venn's old military tunnel is the reliable route to the island. Flight, a coastal detour, spells or a ship diversion are possible with their ordinary risks and costs. Crown captains and fishermen will not knowingly sacrifice their boats. The lower keep remains accessible to explorers who reach the island another way."
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Controls and feedback",
+              "colLabels": [
+                "Room",
+                "Operation",
+                "Result"
+              ],
+              "colStyles": [
+                "",
+                "",
+                ""
+              ],
+              "rows": [
+                [
+                  "L9 intake",
+                  "Remove P (1 min tools), turn W (2 actions or DC14 Athletics/1 action)",
+                  "Supply pipe thrums; gauge rises"
+                ],
+                [
+                  "U9 governor",
+                  "2 actions or DC14 Athletics/suitable tools",
+                  "Pressure builds; zero if intake unprimed"
+                ],
+                [
+                  "U13 horn",
+                  "Aim OPEN SEA (2 adults/1 min or DC13 quick tools/Strength)",
+                  "Horn points offshore"
+                ],
+                [
+                  "U3 resonator",
+                  "Activate handle (1 action)",
+                  "Sustained pulse draws beast to open sea"
+                ]
+              ]
+            },
+            "Visible clues: L9 engraved sequence, U9 governor pictogram, U13 HARBOR / OPEN SEA marks and U3 inscription: “Drive the call seaward. Do not summon the deep hunter into our own harbor.” DC12 Intelligence speeds interpretation only.",
+            {
+              "type": "entries",
+              "name": "From Harbor Watch",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A deep note rolls across the breakers. The moving ridge turns toward the open water, following the call."
+                  ]
+                },
+                "Aiming inward turns the beast toward the harbor instead, visibly and correctably. Physically plausible alternate diversions can clear ship access. If disabled, engineers can repair the machinery later once access is safe.",
+                "{@adventure Upper keep|NCFA-RuinsOfBellweather|16} • {@adventure Engine|NCFA-RuinsOfBellweather|14} • {@adventure Crown verification|NCFA-RuinsOfBellweather|18}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8J. Crown verification, reward and consequences",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Completion",
+              "entries": [
+                "The Crown needs a safe garrison route, accessible upper keep and practicable ship resupply. Monsters can be avoided, contained or defeated where the route remains secure. Killing the sea creature is not required."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Verification and compensation",
+              "entries": [
+                "Crown officers inspect the route and mechanism over the following days by safe ship or military tunnel. Venn authorizes 100 gp per named participant (125 only with written amendment; six signers total 600 or 750) and one paid service term for Pepper. No dungeon coins."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Records and faction consequences",
+              "entries": [
+                "M-17 identifies Marren Library’s restricted catalogue. Brakkus values surviving historical testimony; Brann can enlist trusted contacts; neither already knows M-17. Jord receives what the party shares. Crown officers can forward surviving papers through legitimate registry requests. Crown does not know the Radiant Well’s role.",
+                "Unclaimed surviving records can be found during Crown inventory. Destroyed copies are not recovered automatically. Party decides whom to tell, if anyone, and may independently investigate."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Return",
+              "entries": [
+                "The opened ship route or original tunnel returns to {@adventure Bellweather|NCFA-RuinsOfBellweather|2}. {@adventure Marren Library|NCFA-RuinsOfBellweather|20} • {@adventure Characters and factions|NCFA-RuinsOfBellweather|30}. Library contents and current occupants remain open."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8K. Session 7 played record and historical expedition",
           "entries": [
             {
               "type": "entries",
@@ -1471,237 +2438,39 @@
             },
             {
               "type": "entries",
-              "name": "MAP MASTER — 48×36 Session Maps",
+              "name": "Session 7 maps",
               "entries": [
-                "{@b BATTLE-MAT FILES:} Use one 48×36 grid mat for each session, redrawing between them. Session 7: Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg and matching PLAYER SVG. Session 8: Savins_Keep_48x36_v7_Session8_Keep_DM.svg and matching PLAYER SVG. Files and PNG counterparts are in assets/savins_keep/. Each square is 5 ft.",
                 {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg"
-                      },
-                      "imageType": "map",
-                      "title": "Session 7 — Ancient Tunnels (DM map, 48×36)",
-                      "grid": {
-                        "type": "none"
-                      },
-                      "width": 2016,
-                      "height": 1512
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session7_Tunnels_PLAYER.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "Session 7 — Ancient Tunnels (player map, 48×36)",
-                      "grid": {
-                        "type": "none"
-                      },
-                      "width": 2016,
-                      "height": 1512
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_DM.svg"
-                      },
-                      "imageType": "map",
-                      "title": "Session 8 — Savin's Keep (DM map, 48×36)",
-                      "grid": {
-                        "type": "none"
-                      },
-                      "width": 2016,
-                      "height": 1512
-                    },
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session8_Keep_PLAYER.svg"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "Session 8 — Savin's Keep (player map, 48×36)",
-                      "grid": {
-                        "type": "none"
-                      },
-                      "width": 2016,
-                      "height": 1512
-                    }
-                  ]
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session7_Tunnels_DM.svg"
+                  },
+                  "imageType": "map",
+                  "title": "Session 7 — Ancient Tunnels (DM map, 48×36)",
+                  "grid": {
+                    "type": "none"
+                  },
+                  "width": 2016,
+                  "height": 1512
                 },
-                "{@b SESSION 7 PANEL LOCATIONS (GLOBAL GRID):} T1 Collapsed Gallery C1–22/R2–15; T3 Dry Watch Station C25–46/R2–15; T2 Spindle Chasm C1–46/R18–33. The panels represent distant locations along the two-day route, not connecting rooms. Encounter-specific elevations, entrances, exits and hazards are keyed in T1–T4.",
-                "{@b SESSION 8 FORTRESS FLOOR POSITIONS (GLOBAL 0-BASED):} Upper Keep C1–22/R2–33 = **22×32** squares. Underkeep C25–46/R2–33 = **22×32** squares. The two panels are stacked floors represented side-by-side for DM convenience, NOT adjacent ground-level buildings. Both are substantially larger than the prior 21×19 floor footprints. Erase/retrace only between Session 7 and Session 8; there is no need to redraw between the upper and lower keep during Session 8.",
-                "{@b EXACT VERTICAL STAIR A CHECK:} Upper U10 and lower L14 have identical 2×2 stair footprints at LOCAL C18–19/R29–30. U10 shares an actual doorway into U4 Mess from LOCAL C17/R30; L14 shares a doorway with L13 dry bypass across LOCAL C17/R29, and another entrance from L9 at LOCAL C20/R27→R28. Both connected floors have no isolated stair cells. Exterior U1 gate G is upper LOCAL C0/R28; the two-day military tunnel emerges into underkeep L1 entrance B at lower LOCAL C0/R29.",
-                "{@b UPPER ROOM KEY AND COORDINATES:} U1 Gate local x0–5/y26–31, U2 Guardroom x0–5/y21–25; U3 Beacon Court/Resonator x6–17/y11–20; U4 Mess Hall x6–17/y21–31; U5 Kitchen x0–5/y13–20; U6 Pantry x0–5/y8–12; U7 Shared Dorm (six bunks) x12–17/y0–10; U8 raised Harbor Watch x6–11/y0–10; U9 Water Governor x18–21/y25–28; U10 Stair A x18–21/y29–31; U11/U12/U14/U15 four separate Private Quarters on the east edge; U13 Seaward Horn Tower x0–5/y0–7. Actual door openings connect adjacent rooms; U3→U4, U4→U9/U10 and U8→U13 are present.",
-                "{@b LOWER ROOM KEY AND COORDINATES:} L1 Fallen Court x0–10/y25–31 (tunnel B); L2W Records West x6–10/y0–4; L2E Records East x14–17/y0–4; L2 VOID is the 15-ft-wide x11–13/y0–4 missing bridge (lower alternate through maze); L3 Guard Niche x0–5/y0–7; L4 Sealed Archive x18–21/y0–9; L5 Jailer Post x0–5/y8–13; L6 Old Prison x6–10/y5–15; L7 Provisions x0–5/y14–24; L8 Armory x11–15/y18–24; L9 Tide Engine x16–21/y18–27; L10 Sealed Watch Vault x18–21/y10–17 (noncombat); L11 Flooded Sump x11–15/y25–31; L12 Broken Maze x11–17/y5–17; L13 Dry Bypass x16–17/y28–31; L14 Stair A x18–21/y28–31; L15 linking passage x6–10/y16–24.",
-                "{@b VERIFIED ROUTES:} Exact cell/door graph traversal on newly drawn map: **704/704 upper-floor cells** accessible from U1 Gate, **689/689 lower-floor walkable cells** accessible from B after excluding the 15 void cells of the ruined records walkway. The upper stair A is reached in 21 grid steps from the gate; lower stair A in 24 from entrance B, before difficult terrain or obstacles. L4 archive and all named rooms are reachable using actual amber doors. The lower alternative around the collapsed L2 bridge travels by L6 and L12 rather than jumping the 15-ft gap. Geometric door connectivity is verified, not monster-survival outcomes.",
-                "{@b TIDE ENGINE / WATER LINK:} The physical sluice lies along the shared L11/L9 room border between LOWER LOCAL C15/R26 and C16/R26. X cross-valve at local C17/R26 opens this one-square grated crossing. L9 contains the Troll #148 (map initial C18/R22); L11 holds Water Elemental #138 (initial C12/R28). Neither is instantly transported between rooms when X opens. The elemental crosses only using its normal movement, initiative, available space and 2024 Water Form rules.",
-                "{@b REVISIONS / SYMBOLS:} Pale walls stop travel, dashed amber marks are doorway edges, amber stair A is 2×2, the black record gap is impassable at records level, blue sump indicates flooded floor rather than a hard wall, light debris tiles in L12 suggest broken masonry/difficult terrain. DM map has miniature numbers and M-17; player map retains room boundaries but hides creatures and secrets. Mummy minis #84/#86 removed, L10 is the watch-equipment vault. The rooms can be copied once onto a dry-erase mat for each evening; no mandatory third map."
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/main/assets/savins_keep/Savins_Keep_48x36_v7_Session7_Tunnels_PLAYER.svg"
+                  },
+                  "imageType": "mapPlayer",
+                  "title": "Session 7 — Ancient Tunnels (player map, 48×36)",
+                  "grid": {
+                    "type": "none"
+                  },
+                  "width": 2016,
+                  "height": 1512
+                }
               ]
             },
-            {
-              "type": "entries",
-              "name": "D1 — Island Tunnel Mouth / Fallen Court, Map L1",
-              "entries": [
-                "{@b ARRIVAL:} The Day 2 tunnel emerges at underkeep entrance B into L1 Fallen Court. {@i A ruined court lies beneath the island fortress. Ancient shields still lean where old defenders stacked them. Saltwater catches the light beneath broken stairs, and far above the wind moans through a bronze horn.}",
-                "{@b SESSION 7 ENDING — READ ALOUD:} {@i For the first time in two days, you can hear the sea. Then you hear something else: footsteps. Slow and uneven, metal scraping against stone. From deeper in the darkness, a voice speaks. 'Remain at your posts until relieved.' The exact words carved into the watch station where you slept. The footsteps stop. 'Who comes to relieve us?'} End Session 7 on the question, before revealing the speaker. The source of the voice and footsteps is not yet established; resolve in Session 8 without assuming the Wight or another keyed creature is responsible.",
-                "{@b MAP:} On Session 8 keep-only map v7, L1 occupies LOWER LOCAL C0–10/R25–31; B is the open west entry at local C0/R29. L1 connects north into L15 via LOCAL C8/R25 and L7 at C3/R25, and east to flooded L11 at LOCAL C10/R28. From L15 the dry route goes through L8 Armory to L9 Tide Engine and L13/L14 stairs. L1 has no immediate triggered combat. The voice heard at the end of Session 7 does not add an enemy to the court or block ordinary exploration at the start of Session 8.",
-                "{@b HISTORY:} These are material signs of the ORIGINAL Bellweather's last defensive position, not the later reclaimed city or the Crown's forced-debt system. No Radiant Well proof in the court."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D2 — Records Walk L2, L3 Guard Niche and Sealed Archive L4",
-              "entries": [
-                "{@b WALK:} Session 8 LOWER north records walk has L2W local x6–10/y0–4, the actual ruined 15-ft-wide gap x11–13/y0–4 (30-ft drop), and L2E x14–17/y0–4. Legal jumps/flight/ropes work. A physical alternate route connects L6→L12→L2E, so the east half of the walkway and L4 archive remain reachable when players avoid the gap.",
-                "{@b L3:} Guard niche is on-grid at LOWER LOCAL C0–5/R0–7 with a doorway into L5 and eastern link to L2W; old waterskins, field caliper, short rest if secured.",
-                "{@b L4 SEALED ARCHIVE:} The actual on-grid archive is LOWER LOCAL C18–21/R0–9, reachable from eastern L2E records at C17/R2→C18/R2 and from L10 watch vault below via shared door at C19/R9→R10. Wax-sealed ledgers, the Last Watch Account, old Transfer Register and the later accession label Marren Library M-17 survive. The {@item Spell Scroll|XDMG} of {@spell Water Breathing|XPHB} is inside a waterproof tube. Search finds documents without a critical die roll; DC12 Investigation/History adds dating.",
-                "{@b PARTY CHOICE:} Copy, destroy, carry, tell the Crown, Jord, Brakkus or Brann. The Marren lead survives only if an actual copy does. Crown investigators can find unclaimed surviving documents several days later, not omnisciently know what was destroyed."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D2b — L5 Jailer Post and L6 Old Cellblock (Optional Undead Patrol)",
-              "entries": [
-                "{@b SITE:} L5 is the old jailer's post off the lower northwestern corridor; L6 is the prison cellblock, with real doorways and access onward to L12. A broken guard register and abandoned restraints survive. These were part of the last original-city defense, not Crown debt cells.",
-                "{@b OPTIONAL ENCOUNTER / OWNED MINIS:} 1 {@creature Wight|XMM} (#82, P11 front top right; CR3/700 XP, AC14 HP82) and 3 {@creature Skeleton|XMM} (#80 P10 back bottom right, #81 P11 front top left, #83 P11 front bottom left; CR1/4, 50 XP, AC14 HP13 each). Total 850 XP. This is an atmospheric minor combat for SIX level-5 PCs, not a boss, and it isn't required for operating the harbor machinery.",
-                "{@b BEHAVIOR:} The surviving dead perform fragments of old watch duty; the Wight carries an old garrison patrol strip with no new library lead. They respond to meaningful intrusion of the cellblock, not automatically to entering any nearby room. 2024 Wight Life Drain remains dangerous if it acts early. Darkvision and sight lines use actual walls and doors.",
-                "{@b FIREBALL STRESS TEST:} A 28-damage Fireball kills all three 13-HP skeletons caught in the area even if they make successful Dex saves (14 damage); if Wight fails it drops 82→54. An 18-damage failed-save third-level Shatter drops it to 36 only if also within range. The battle is extremely short if the six PCs focus-fire and the enemies start grouped. Keep established starting squares; no forced survival.",
-                "{@b EXPLORE:} Dust, skeletonized records and scratched names can communicate the original defense. The significant LAST WATCH ACCOUNT and actual transfer register are in L4, not secretly behind this optional encounter."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "HANDOUT 1 — Last Watch Account (Ancient; Partly Ruined)",
-              "entries": [
-                "{@b PLAYER-FACING DOCUMENT:} {@i 'Day after day, fewer of us spoke alone. The millers rose when the night watch rose. Children answered questions that had not yet been asked. There were no shouted orders. A thousand people simply turned together, as though one thought had passed through them.'}",
-                "{@i 'We withdrew to the sea fortress, the last wall of our city. By dawn the western lamps had all gone dark. The old chronicle says that [NAME ILLEGIBLE — INK AND PARCHMENT DESTROYED] consumed the city.'}",
-                "{@i 'We held the gates until there was no one left to relieve us.'}",
-                "{@b DM EVIDENCE STANDARD:} A terrified old-city witness has written this. It does not establish that every resident acted that way, identify a spell or controller, name the destroyed word, or explain the Radiant Well. Players may investigate and argue about it. Detect Magic on the mundane surviving ink does not reveal the missing word; restoration magic or further research may reveal additional evidence, but the account alone cannot establish the source of the city's collapse."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "HANDOUT 2 — Transfer Register / Marren Library Lead",
-              "entries": [
-                "{@b PLAYER-FACING OLD REGISTER:} {@i 'Relief is not coming. Duplicate watch narratives, treatment notes, and the First-Day accounts are to be sent to the Marren collection in Bellweather. Keep no complete index in this fortress.'}",
-                "{@b LATER CATALOGUE SLIP (PHYSICALLY SEPARATE FROM ANCIENT PAGE):} A clerk from a LATER, RECLAIMED era annotated the register: {@i 'Marren Library. Restricted collection. Accessions marked M-17. Refer to the restricted catalogue, not the public reading shelves.'} This does NOT establish the hidden documents are still present now; the current library exists and its APPROVED DM MAP includes Restricted Stacks, area 8, and Storage, area 9. A concealed basement has NOT been established.",
-                "{@b ACTIONABLE FOR RESISTANCE:} The PARTY can tell Brakkus and Bishop Brann: Marren Library, restricted catalogue/collection accession M-17, First-Day accounts. It is specific enough that they can discreetly research the actual building before the Crown secures the shelves. Brakkus's Oghma devotion and librarian mother explain why he takes the clue seriously, not a secret preexisting relationship to the present library.",
-                "{@b IF PCs MISS BOTH ITEMS:} After the party reopens the keep, Crown investigators conduct an ordinary multi-day inventory of L4 and the upper U9 governor cabinet, FIND the surviving register and follow the same Marren lead. This happens OFFSCREEN through their legitimate search, not omniscient notice of party decisions. The party need not receive an automatic DM announcement, but observable royal inquiries and records requests can later alert Brakkus. If the PCs destroyed every copy, Crown recovery is not automatic; respond to what genuinely survives."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D3 — L9 Tide Engine, L13 Dry Bypass and Stair A Controls",
-              "entries": [
-                "{@b MAP:} On the dedicated Session 8 lower plan, L9 Tide Engine occupies LOCAL C16–21/R18–27, with W tide wheel at local C19/R21, X cross-valve C17/R26 and P keeper pin C20/R25. L8 Armory lies west at C11–15/R18–24 through a real door at C15/R22→C16/R22; L10 noncombat watch vault lies immediately north of the engine (C18–21/R10–17) and connects through a door at C19/R17→R18. L13 dry bypass lies south at C16–17/R28–31 and L14 stair A at C18–21/R28–31. From L9 a second doorway leads into L14 at C20/R27→R28.",
-                "{@b REVEAL:} {@i Huge bronze gears vanish into ancient masonry. A worn relief shows a wheel driving water through three horn-shaped instruments, the last aimed toward open water.}",
-                "{@b ENGINE CONTROLS:} P keeper pin at LOCAL C20/R25 holds the dormant tide wheel W in place; removing P takes one minute with mundane tools. Turning W at LOCAL C19/R21 then takes two creature actions, or one action with DC14 Strength (Athletics); suitable spells or tools can operate the mechanism. This primes the intake feeding the upper governor U9: the L9 gauge rises and the vertical supply pipe begins to thrum. Without this step, U9's controls can move but cannot build pressure, and its zero gauge points back to L9. X cross-valve at LOCAL C17/R26 opens the separate L11/L9 grated sluice with DC13 suitable tools or five minutes of oil; X governs the water route and possible Elemental passage, not the acoustic device's pressure supply. Engraved arrows WATER INTAKE (L9) → GOVERNOR (U9) → HORN (U13) → RESONATOR (U3) are visible on the machine. These mechanisms are old physical sea defenses, not Radiant Well magic.",
-                "{@b ENTRY & EXIT:} Stair A is not hard-locked behind killing the Troll or the Water Elemental. If jammed, a DC15 suitable tools/lever attempt or one-minute manual counterweight workaround opens it; failure consumes time, not access. No Hydra ring, no mandatory keeper kill. The Pearl of Power is in the original captain's counterweight case near lower L14, discoverable on physical inspection, not spawned as loot after monster death.",
-                "{@b TREASURE:} Two Potions of Healing, rope winch, brass tools, waterproof case and useful maintenance diagram. No coins."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D4 — L11 Flooded Sump (Water Elemental, Owned Mini #138)",
-              "entries": [
-                "{@b SETTING:} L11 is the smaller flooded sump at LOWER LOCAL C11–15/R25–31, with 6–8 ft pooled water, a dry chest lip, and pipes toward L9. The older Hydra cistern has been removed. The external sea leviathan never appears inside. Water Elemental #138 begins at LOCAL C12/R28 on the Session 8 v7 DM map.",
-                "{@b ROSTER / MINI:} 1 {@creature Water Elemental|XMM}, CR5/1800XP, AC14/114 HP, exact inventory mini #138 (P18 front top right). It formed in stagnant pressure channels and remains a water predator/elemental, NOT a Radiant Well guardian. Fire resistance means a failed-save 28-damage Fireball deals only 14, successful save 7; a failed-save Shatter averages 18 thunder damage. This is an optional Low-minus encounter for six level-5 PCs, not a multi-monster fight.",
-                "{@b TRIGGERS:} Disturbing its pool or opening the ancient tide engine may draw the Water Elemental out; otherwise travelers can avoid the sump. The elemental moves through physically accessible water or passages. The entirely dry lower route B→L1→L15→L8→L9→L13→L14 reaches the upper keep, so swimming or defeating this guardian is NOT a hard gate. The sluice at lower local boundary C15/R26→C16/R26 from L11 to L9 is a real grated water connection opened by the X cross-valve. Water Elemental #138 can flow through the opening toward Troll #148 in the engine using its normal Water Form and movement. This is the featured Session 8 engine encounter when both creatures enter the same battlefield and creates a possible 3,600 XP two-creature overlap (starting HP 114+94=208) if players activate the valve while both are active; neither monster is automatically allied and the Elemental does not teleport or receive a free turn.",
-                "{@b MAGIC ITEM:} {@item Cloak of the Manta Ray|XDMG} sits in waterproof maintainer's chest on dry edge, discoverable by exploring or draining the lip, not dependent on killing the elemental.",
-                "{@b RULES:} Follow actual 2024 water movement, Fire resistance, Slam effects, underwater fighting and lighting; no invented drowning timers."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "D5 — L9 Tide Engine Troll and L10 Investigative Watch Vault",
-              "entries": [
-                "{@b FEATURED ENGINE THREAT (SESSION 8):} 1 {@creature Troll|XMM} (#148, P19 front bottom right; CR5/1,800 XP, AC15 HP94) resides in L9 around the machinery. It scavenged the abandoned lower keep and knows nothing of the old magical calamity. Its Regeneration restores 15 HP at the start of its turn unless it took Fire/Acid damage; run Loathsome Limbs as written with temporary markers if severed, rather than silently omitting that mechanic. The party's known Fireball/Fire Bolt can suppress regeneration. Six full level-5 PCs can focus down a lone Troll in a round under favorable initiative and rolls.",
-                "{@b IN-WORLD INTERACTION WITH L11:} Opening the real L11↔L9 sluice at lower local boundary C15/R26→C16/R26 can permit Water Elemental #138 (CR5/1,800 XP, AC14 HP114, Fire resistance) to move toward the running engine while the Troll remains. Combined 3,600 XP, 208 starting HP, a low-to-moderate six-PC encounter by the 2024 XP table. Both use legal actual movement, may obstruct/attack each other naturally, and are not magically allied or instant reinforcements. When X is shut, this is a Troll-only encounter unless PCs independently disturb the Elemental's pool.",
-                "{@b SPATIAL STRESS TEST:} On failed saves and average damage, Pepper Fireball 28 takes Troll 94→66, Elemental 114→100 (resistant to fire); Detritus's third-level Shatter for 18 would take them to 48 and 82 if BOTH are within its 10-ft radius and both fail Con saves. These damage results require actual area overlap, failed saves and favorable initiative; monster hit points remain those listed above.",
-                "{@b L10 — SEALED WATCH-EQUIPMENT VAULT, NO MONSTERS:} Remove the two Mummies (#84 and #86) from the roster completely. The actual room remains at lower LOCAL C18–21/R10–17 with intact doors and ordinary old storage locks. Inside: three disassembled bronze acoustic tuning sleeves, six empty slotted watch cases, and a water-ruined maintenance ledger. Nothing is magical or valuable as coin treasure; salt corrosion and garrison markings establish the original fort's practical engineering history.",
-                "{@b VAULT INVESTIGATION — USEFUL RESULT:} A complete metal tuning sleeve bears the engraving 'HARBOR / OPEN SEA' with matching alignment marks, and a hand-drawn governor-to-horn diagram survives on a backboard. Taking it to U13 can aid setting the seaward horn without trying the wrong direction. It duplicates, rather than replaces, clues readable at L9 and U13: finding the vault is useful but never an essential step. The six empty watch cases and defaced labels raise historical questions without establishing a cause for the collapse.",
-                "{@b ACCESS / OBJECTIVE:} From L9, a real closed door leads to L10; the stair A through L13/L14 remains accessible without opening L10 or winning any fight. Reasonably securing the garrison path and operating the acoustic device are the Crown's goals, not an extermination checklist. The vault has NO mummy encounter, resurrection trigger or second-wave combat."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Upper Savin's Keep — Expanded 22×32 Garrison, Aligned Stair A",
-              "entries": [
-                "{@b GEOMETRY:} Upper plan uses 22 local columns × 32 local rows on the Session 8 v7 keep-only map. Upper and underkeep are side-by-side on the mat but separate vertically in the world. U1 Gate C0–5/R26–31, U2 Guardroom C0–5/R21–25, U3 Beacon Court C6–17/R11–20, U4 Mess Hall C6–17/R21–31, U5 Kitchen C0–5/R13–20, U6 Pantry C0–5/R8–12, U7 six-bed Dorm C12–17/R0–10, U8 Harbor Watch C6–11/R0–10, U9 Governor C18–21/R25–28, U10 Stair A C18–21/R29–31, U11/U12/U14/U15 private east rooms, U13 Horn Tower C0–5/R0–7. Real amber door edges connect these rooms.",
-                "{@b VERTICAL STAIR A:} U10 and L14 share exact LOCAL 2×2 stair footprint C18–19/R29–30. From U10, door to U4 Mess at local C17/R30→C18/R30. On the lower floor L14 has east approach through L13 dry bypass. U1 exterior gate G at west C0/R28 remains independently reachable by actual connected corridors.",
-                "{@b WHAT THEY FIND:} Abandoned upper keep, wind-shattered dorm, kitchen, guardroom, four private quarters, elevated harbor watch, governor and bronze acoustic horn. This remains old Bellweather's final holdout. The keep is still empty of a Crown garrison.",
-                "{@b HARBOR DEVICES:} W tide wheel in lower L9 primes the intake; U9 water governor builds and regulates pressure, U13 turns the seaward horn toward open water, and U3 releases the central beacon/resonator's sound. From U8 the sea creature can be observed patrolling the harbor. The assembly is a physical acoustic decoy, not Radiant Well magic.",
-                "{@b ARCHIVE BACKUP:} A separate surviving later catalogue slip in U9's service cabinet names Marren Library Restricted Collection M-17; ordinary searching can find it. The Crown's later survey can also find still-intact records.",
-                "{@b U1 — Gate:} Salt-frosted gatehouse, warped inner winch and a fallen beam across one side of the approach. The original-city crest remains over the arch. The gate can be worked from inside with ordinary effort or tools; it opens onto the exterior keep, not a new route around the island tunnels. No occupants or combat trigger.",
-                "{@b U2 — Guardroom:} Two benches, empty spear sockets, a wall rack of rotted straps and a watch slate with the final shifts left unfinished. The main detail is how abruptly routine duties stopped; the slate provides atmosphere, not another mandatory clue. Its doorway leads back toward U1.",
-                "{@b U3 — Beacon Court / Resonator:} A broad, wind-scoured court containing the bronze resonator, its activating handle and lines of tuning vanes. The inscription reads: {@i 'Drive the call seaward. Do not summon the deep hunter into our own harbor.'} A pressure-fed line reaches the mechanism from below; when primed and aimed, one action releases the pulse as keyed in Final Puzzle.",
-                "{@b U4 — Mess Hall:} Long tables have splintered beneath a roof breach. Tin bowls are still stacked near the old serving hatch; an unfinished meal has become only dust and salt. This is the main route from Stair A (U10) toward U3 and U9, with its doors and corridor openings as drawn.",
-                "{@b U5 — Kitchen:} A cold brick hearth, two overturned cauldrons and a soot-blackened chimney provide cover and a possible place to shelter from the upper-floor wind. Its stoves are ordinary equipment; nothing here is required to operate the harbor machinery.",
-                "{@b U6 — Pantry:} Shelves sag under smashed pottery, ruined sacks and the remains of sealed garrison ration bins. A hand-marked stock tally indicates dwindling supplies during the final defense. No surviving food treasure or hidden coin cache.",
-                "{@b U7 — Shared Dormitory:} Six stone-supported bunks line a cracked wall. Bedding has decayed, leaving a row of abandoned wooden footlockers and painted troop identifiers. The beds and narrow aisles make this room usable for searching or shelter; it adds no newly named ancient-city witness.",
-                "{@b U8 — Harbor Watch:} The elevated lookout has an unobstructed view across the strait. The sea beast can be seen crossing the shipping approach, with the open-water direction clear from the coast and old sighting markers. From here the party can compare the creature's position before and after the acoustic lure.",
-                "{@b U9 — Water Governor:} A brass pressure gauge, governor wheel and service cabinet occupy this machinery room. With L9's tide wheel unprimed the gauge reads zero even if the upper wheel moves. After L9 is primed, two actions at the governor or one DC14 Strength (Athletics)/suitable tools attempt build usable pressure. A surviving catalogue slip in the cabinet identifies Marren Library, Restricted Collection M-17; it is an independent backup for the L4 register, not a new destination.",
-                "{@b U10 — Stair A:} The worn stair drops to lower L14 on the matching 2×2 footprint LOCAL C18–19/R29–30. Its upper doorway opens into U4. Dust and a collapsed rail show long abandonment, but the stair is physically passable once accessed; no extra keeper or defeat condition.",
-                "{@b U11 — Private Quarters:} A small room with a narrow bed, a peg for an officer's coat and a writing desk split by damp. A household inventory survives as illegible fragments, giving a view of ordinary life in the old garrison without introducing another lead.",
-                "{@b U12 — Private Quarters:} A surveyor's former room: chalked wall measurements, a broken straightedge and the underside of a folded, badly faded harbor outline. The shape of the channel and the distinction between harbor and open sea are still apparent, useful context for aiming U13.",
-                "{@b U13 — Seaward Horn Tower:} A heavy bronze acoustic horn rests on a pivoting mount beneath a weather-vane pointing toward open water. Its fixed marks distinguish HARBOR from OPEN SEA. Two adults can rotate it in about one minute; a DC13 suitable tools/Strength attempt can speed this. The horn is only aligned when it faces seaward; a signal is released from U3 once the whole system is prepared.",
-                "{@b U14 — Private Quarters:} A room of folded blankets, a cracked mirror and a neatly stacked pile of equipment tags. Several tags are marked for workers never relieved from duty. It supports the last-holdout atmosphere without naming the cause of Bellweather's disappearance.",
-                "{@b U15 — Private Quarters:} A bare chamber with a hand-carved tally of days above the bed and a view slit facing the ruined city. The tally ends abruptly. The old garrison left no useful coin treasure or extra magic item here."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Final Puzzle — L9 Intake → U9 Governor → U13 Horn → U3 Resonator",
-              "entries": [
-                "{@b PRINCIPLE:} The ancient ACOUSTIC TIDE-LURE is not Radiant Well magic. L9's tide wheel primes the water intake; U9's governor builds and regulates pressure; U13 aims the seaward bronze horn; U3 releases the resonator's pulse. The huge sea beast follows the moving rhythmic sound offshore, allowing ships to approach the keep. It is not a dungeon combat boss.",
-                "{@b CLUES:} L9 relief reads WATER → HORN → SEA. U9 corroded pictogram shows pressure governor. U13 weathervane points toward open water. U3 inscription: {@i 'Drive the call seaward. Do not summon the deep hunter into our own harbor.'} All main clues can be inspected without a single successful DC check. A DC12 Intelligence check expedites interpretation only.",
-                "{@b FOUR-STEP SEQUENCE:} (1) In L9 remove P keeper pin (one minute with tools) and turn W tide wheel (two creature actions, or one DC14 Strength [Athletics] action) to prime the intake. (2) In U9 build pressure with two suitable actions at the governor, or one DC14 Strength (Athletics)/appropriate tools attempt; its gauge stays at zero if L9 was not primed. (3) In U13 aim the horn toward OPEN WATER, about one minute for two adults or DC13 quick tools/Strength check. (4) In U3 release the resonator in one action while pressurized and aligned. A sustained seaward acoustic pulse draws the beast away from the harbor, visibly opening a route for ship resupply. Failed checks consume time; these mechanisms remain operable by ordinary effort, ingenuity or plausible magic.",
-                "{@b FAILURE AND AGENCY:} Pointing horn inward makes beast turn TOWARD the harbor, visibly and correctably; no instant fatal script. Other magic, sound tricks and alternative diversions work if physically plausible. If they leave equipment disabled, Crown engineers may later fix it and claim the result. No mandatory monster kill gates puzzle.",
-                "{@b LAYOUT:} The three devices are on actual current upper-room footprints U9, U13 and U3, with a walking route between all and matched Stair A in U10."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Dungeon Treasure and Supplies — No Coins; Current v7 Map Coordinates",
-              "entries": [
-                "{@b HARD LIMIT:} No coins, jewelry, hidden purses or sale-price treasure in tunnels or underkeep. Crown pay is distinct 600gp for six signers (up to 750gp after negotiated 125 each); Pepper gets ONE paid term only after proper verification.",
-                "{@b UNCOMMON ITEM 1:} {@item Cloak of the Manta Ray|XDMG} in waterproof maintainer chest on accessible L11 flooded sump lip. Can find without killing Water Elemental.",
-                "{@b UNCOMMON ITEM 2:} {@item Pearl of Power|XDMG} in ancient captain's counterweight case near matched lower stair A (L14). Open with tools or other clever physical means, never require Hydra keeper ring or Troll/Elemental victory.",
-                "{@b SCROLL:} {@item Spell Scroll|XDMG} of {@spell Water Breathing|XPHB} (3rd-level, Uncommon) in L4 sealed archive tube, before entering sump if explored in that order. Correct normal class-list spell-scroll restrictions apply.",
-                "{@b GEAR:} Rope, pitons, lantern, two Potions of Healing, pry bar, foldable grapnel, maintenance diagrams. No 2014 raider goods from archived v5.30 adventure."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Clue and Faction Response Tracker — Brakkus, Brann, Jord, Crown",
-              "entries": [
-                "{@b REVELATION LEVEL 1:} The Last Watch Account makes old-city residents' shared behavior and an erased consuming name credible testimony, but not established cause. It cannot directly identify the Radiant Well, Varen Keep, a villain name or a mind-control engine. Any players who ask can distinguish the historic original city from later reclaimed Bellweather.",
-                "{@b REVELATION LEVEL 2 — THE ACTIONABLE LEAD:} The Transfer Register and later shelf notation identify Marren Library's Restricted Collection, accession M-17, as the next documented lead. The actual current Library (Chapter 9) has an APPROVED map with Restricted Stacks AREA 8 and Storage AREA 9; no secret basement, alternate temple archive, new librarians, or guaranteed magical item is placed there by this session. The transfer register may be old and the matching books may or may not survive; that uncertainty makes the next expedition meaningful.",
-                "{@b IF GIVEN TO BRANN AND BRAKKUS:} The resistance leaders can discreetly check or secure the library catalogue BEFORE the Crown's historical staff has public access. Brakkus knows knowledge and the value of books through Oghma and his mother; he does NOT secretly already know M-17. Bishop Brann can coordinate trusted community contacts, but the resistance is still emerging. Neither automatically starts a fully funded rebellion or steals the documents off screen without real work.",
-                "{@b IF GIVEN TO JORD:} He independently receives M-17 and can plan his next move, while maintaining his real friendly relationship. His hidden motives and precise knowledge remain unrevealed; he listens, asks questions and makes his own plans.",
-                "{@b IF GIVEN TO CROWN:} Iona Venn may forward papers to Koven House and royal scholars; these people have a practical political mandate to inspect old-city material. They will send staff to Marren Library through legitimate registry requests, possibly clashing with the resistance. The Crown still does NOT know the Radiant Well is the source.",
-                "{@b IF THE PARTY FINDS NOTHING:} Clearing the keep gives royal investigators physical access. Over several days they discover the unclaimed L4 archive or the upper U9 duplicate and recover the Marren Library lead themselves, then begin an ordinary registry request/visit. The party can later notice Crown messengers at the library or hear from Brann, provided that observation has a credible path. No forced metagame summary tells them what they missed.",
-                "{@b PLAYER CHOICE AND AGENCY:} They can copy the register, tell multiple patrons, withhold, falsify, destroy (real consequences), personally go to Marren Library, or prioritize other things. A mission success DOES NOT automatically mean they have given away their intelligence, and a failure to find it DOES NOT halt the campaign; it gives the Crown a head start."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Crown Verification, Pepper's Credit and Future Campaign",
-              "entries": [
-                "{@b WHAT SUCCESS LOOKS LIKE:} The lower keep can be used without resident monsters threatening the new garrison; the upper keep is accessible and enough of its mechanical defenses work for the royal engineers to occupy it; and the exterior sea beast has been drawn away or otherwise neutralized long enough that safe resupply can begin. A monster kill alone is not mission success, nor is finding the library record essential.",
-                "{@b VERIFICATION:} Crown officers arrive by a safer vessel or along the ancient approach after the party demonstrates opening access; they inspect the cleared route and horn mechanism over the next day(s), not instantly. They record completion and Venn/Koven House authorize the previously negotiated 100 gp per signatory (125 if amended) and ONE paid service credit for Pepper. No dungeon coin loot. Rescue, recovered records and alternate solutions affect faction reactions, while the Crown payment remains the negotiated amount.",
-                "{@b POLITICAL CONSEQUENCE:} The Crown truly gains the coastal fortress it wants, which improves its control of the occupied city. At the same time, royal scholars gain a legitimate pretext to inspect records from original Bellweather. The players might have advanced BOTH a public good (secure sea access) and an authoritarian intelligence objective; let them discover this through unfolding events, not omniscient narration.",
-                "{@b THE NEXT CHAPTER:} Marren Library is already Chapter 9 and has a real approved DM/player map. Its nine rooms include Librarian's Office 3, Restricted Stacks 8, Storage 9. The new M-17 lead gives the resistance a target; contents/current occupants, concealed architecture, and any link to the Radiant Well remain genuinely OPEN until developed. Varen Keep and the Radiant Well stay separately located; NEVER rename Savin's Keep to Varen Keep.",
-                "{@b STOP POINTS:} Planned Session 7 finishes in L1 Fallen Court with the words 'Remain at your posts until relieved,' followed by the unknown voice asking, 'Who comes to relieve us?' The speaker is left unrevealed for the planned four-week hiatus. T3 after the overnight watch remains an earlier pause if time runs short. Session 8 resumes in the court, then continues to the keep's interior, acoustic lure and Crown verification."
-              ]
-            }
+            "Full prior preparation and stress tests remain in v5.61 repository history."
           ]
         },
         {
@@ -1745,6 +2514,14 @@
                 "Preserve the library and maps. No required old clue, manuscript, undead occupant or possession revelation.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -1758,6 +2535,14 @@
               "entries": [
                 "Preserve the mansions as a location. Their tenants and events will be established later.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
               ]
             }
           ]
@@ -1854,6 +2639,14 @@
                 "Preserve the square. Old faction battles and political set pieces are not canon.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -1948,6 +2741,14 @@
               "entries": [
                 "Preserve the gate and maps. Future authority and encounters remain open.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
               ]
             }
           ]
@@ -2044,6 +2845,14 @@
                 "Preserve the cemetery and maps. No required undead plot, enemy or plot connection.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -2138,6 +2947,14 @@
               "entries": [
                 "Preserve Maren Isle, including the approved city-map geography. Future events open.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
               ]
             }
           ]
@@ -2444,6 +3261,14 @@
                 "Preserve the region and its maps. Future routes and events open.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -2457,6 +3282,14 @@
               "entries": [
                 "Preserve the outpost as a place. No old antagonist or programmed showdown.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
               ]
             }
           ]
@@ -2553,6 +3386,14 @@
                 "Preserve Varen Keep and the independently established subterranean Radiant Well. The route to the Well and all events, dangers and resolution remain open.",
                 "Only the location and existing map survive the prior outline. No previous chapter's NPC roster, treasure, fixed level-up, villain, clue sequence or predetermined outcome is canon."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Current campaign",
+              "entries": [
+                "{@adventure Bellweather|NCFA-RuinsOfBellweather|2}",
+                "{@adventure Savin's Keep expedition|NCFA-RuinsOfBellweather|8}"
+              ]
             }
           ]
         },
@@ -2560,6 +3401,14 @@
           "type": "section",
           "name": "Appendix A: Canon Ledger and Open Decisions",
           "entries": [
+            {
+              "type": "entries",
+              "name": "Current checkpoint",
+              "entries": [
+                "{@adventure Session 7 played details|NCFA-RuinsOfBellweather|19}",
+                "{@adventure Resume Session 8|NCFA-RuinsOfBellweather|10}"
+              ]
+            },
             {
               "type": "entries",
               "name": "Campaign Checkpoint — After Session 6",
@@ -2655,6 +3504,13 @@
           "type": "section",
           "name": "Appendix D: Map Index — Assets, Not Adventures",
           "entries": [
+            {
+              "type": "entries",
+              "name": "Current expedition maps",
+              "entries": [
+                "{@adventure Savin's Keep DM and player maps|NCFA-RuinsOfBellweather|9}"
+              ]
+            },
             "These maps and image files remain visual references. Keyed legacy spaces must be re-populated according to the present world.",
             {
               "type": "list",
@@ -4872,7 +5728,7 @@
                 "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
               ]
             },
-            "{@adventure Go to the tavern brawl|NCFA-RuinsOfBellweather|25}"
+            "{@adventure Go to the tavern brawl|NCFA-RuinsOfBellweather|36}"
           ]
         },
         {
@@ -4974,7 +5830,7 @@
                 "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|NCFA} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
               ]
             },
-            "{@adventure Go to Liv's Drink Table|NCFA-RuinsOfBellweather|24}"
+            "{@adventure Go to Liv's Drink Table|NCFA-RuinsOfBellweather|35}"
           ]
         }
       ]
