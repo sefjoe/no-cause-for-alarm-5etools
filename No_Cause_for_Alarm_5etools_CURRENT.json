@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: Ruins of Bellweather",
-        "version": "5.64",
+        "version": "5.65",
         "authors": [
           "No Cause for Alarm Campaign"
         ],
-        "dateLastModified": 1798487340,
-        "_dateLastModifiedHash": "ncfa-v5.64-savin-cold-read"
+        "dateLastModified": 1798487669,
+        "_dateLastModifiedHash": "ncfa-v5.65-last-watch"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1798487340,
-    "_dateLastModifiedHash": "ncfa-v5.64-savin-cold-read"
+    "dateLastModified": 1798487669,
+    "_dateLastModifiedHash": "ncfa-v5.65-last-watch"
   },
   "adventure": [
     {
@@ -225,7 +225,9 @@
           "name": "8B. Fallen Court — resume Session 8",
           "headers": [
             "Exploring",
-            "The unresolved challenge"
+            "The last watch",
+            "Approaching the voice",
+            "Other routes"
           ]
         },
         {
@@ -2058,7 +2060,7 @@
           "type": "section",
           "name": "Chapter 8: Savin's Keep — Session 8",
           "entries": [
-            "The party reached the Fallen Court (entrance B, L1) after fighting the Roper and Harpies. The voice asked, “Who comes to relieve us?” The adventurers have not answered. Begin with the party’s actual remaining resources; no overnight rest occurred during the tunnel journey.",
+            "The party reached the Fallen Court (entrance B, L1) after fighting the Roper and Harpies. The voice asked, “Who comes to relieve us?” The adventurers have not answered. Begin with the party’s actual remaining resources; no overnight rest occurred during the tunnel journey. The Wight in the cellblock is the source of the challenge; its response is in {@adventure the Fallen Court|NCFA-RuinsOfBellweather|22}.",
             {
               "type": "entries",
               "name": "Commission",
@@ -2226,9 +2228,33 @@
             },
             {
               "type": "entries",
-              "name": "The unresolved challenge",
+              "name": "The last watch",
               "entries": [
-                "The speaker has not been identified in play. Its identity and response remain an open campaign decision. The watch fragments and keyed creatures below are unchanged. The passages remain accessible; the question does not itself bar the way."
+                "The voice belongs to the Wight at L6, a dead officer guarding the old cellblock. It still remembers its last orders and has kept the three skeletons at their posts. Its challenge carries down the northern passage from L6 through L15; none of the undead have moved from their marked positions. It does not know what happened outside the keep or why the old city fell.",
+                "If the adventurers claim they are the relief, it calls, “Then speak the order. Who sent you?” If they admit they are explorers, it answers, “Then keep clear of the watch.” Asked where it stands, it says, “At my post.” It waits for an answer, but does not pursue anyone who leaves the court."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Approaching the voice",
+              "entries": [
+                "Following the sound north through L15 reaches the southern entrance to L6; the western route through L7 and L5 also reaches the cellblock. {@adventure Lower keep room key|NCFA-RuinsOfBellweather|23} · {@adventure Cellblock encounter and positions|NCFA-RuinsOfBellweather|25}.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Beyond the doorway, a gaunt figure in tarnished armor turns toward you. Its hand rests on the hilt of a corroded sword. Three skeletons stand among the rusted bars, weapons in their bony hands. “Who has sent the relief?”"
+                  ]
+                },
+                "The officer wants to be relieved of the watch. It recognizes the order “Remain at your posts until relieved,” which the party found in the barracks, but the words alone are not proof. It has never heard of Prince Reginald or the modern Crown. The writ, the old order and a plausible account of why the relief is late can support a convincing claim.",
+                "A character making a credible case can attempt a DC 13 Charisma (Persuasion or Deception) check. On success the Wight says, “Then the watch is yours. We have held long enough.” It orders the skeletons to lower their weapons and retires with them into the cellblock. It allows passage, but remains undead and will defend itself if attacked. The party may secure the old cells or negotiate safe withdrawal for the undead before reporting the route clear.",
+                "On a failed check the Wight refuses to surrender its post: “No such order has reached me. Leave us.” The party can withdraw or present new evidence; simply repeating the same claim does not grant another check. Crossing the cellblock threshold after the warning, attacking, or attempting to disarm it starts the {@adventure cellblock combat|NCFA-RuinsOfBellweather|25}."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Other routes",
+              "entries": [
+                "The watch does not guard the entire fortress. The party can leave the cellblock undisturbed and take the dry route from L15 through the Armory to the Tide Engine, or investigate the flooded sump. {@adventure Tide Engine|NCFA-RuinsOfBellweather|26} · {@adventure Flooded Sump|NCFA-RuinsOfBellweather|27}. A temporary truce or bypass alone does not guarantee the Crown a secure garrison route; see {@adventure Crown verification|NCFA-RuinsOfBellweather|30}."
               ]
             }
           ]
@@ -2379,7 +2405,7 @@
                 "Abandoned restraints hang beside the bars. Scratched names mark the masonry, and a broken register sits in the jailer’s post. Metal rattles from the cellblock."
               ]
             },
-            "L5 occupies C0–5/R8–13; L6 occupies C6–10/R5–15. The undead perform fragments of their old watch duty. No creature leaves these posts merely because a party passes through adjoining rooms. They react when someone enters or interferes with the cellblock.",
+            "L5 occupies C0–5/R8–13; L6 occupies C6–10/R5–15. The Wight is the officer whose challenge was heard in the Fallen Court. It and the three skeletons remain at the mapped starting positions until the party enters or interferes with the cellblock. The {@adventure last watch conversation|NCFA-RuinsOfBellweather|22} may secure peaceful passage. A refused claim does not itself begin combat; crossing the threshold after a warning or attacking does.",
             {
               "type": "table",
               "caption": "Encounter — 850 XP",
@@ -2452,7 +2478,7 @@
               "type": "entries",
               "name": "Tactics and routes",
               "entries": [
-                "The Wight fires across the cellblock and switches to sword or Life Drain within reach. The skeletons defend their posts and close along the passages. The Wight carries the old garrison patrol strip. The eastern maze passage leads to the records walk; the southern route returns toward Fallen Court.",
+                "If combat begins, the Wight fires across the cellblock and switches to sword or Life Drain within reach. The skeletons defend their posts and close along the passages. The Wight carries the old garrison patrol strip. If it accepted relief and no one attacks, the undead withdraw into the cellblock and hold their weapons. The eastern maze passage leads to the records walk; the southern route returns toward Fallen Court.",
                 "{@adventure Records east through L12|NCFA-RuinsOfBellweather|24} • {@adventure Lower rooms|NCFA-RuinsOfBellweather|23} • {@adventure DM map|NCFA-RuinsOfBellweather|21}"
               ]
             }
@@ -2947,7 +2973,8 @@
               "type": "entries",
               "name": "Completion",
               "entries": [
-                "The contract is complete when the Crown has a secure route into the fortress, access to its upper keep, and an open shipping approach for garrison supplies. A surviving monster that can still threaten the route must be dealt with; destruction of the sea beast is not required."
+                "The contract is complete when the Crown has a secure route into the fortress, access to its upper keep, and an open shipping approach for garrison supplies. A surviving monster that can still threaten the route must be dealt with; destruction of the sea beast is not required.",
+                "If the watch accepts the party as its relief, the Crown still requires a practicable secure route. Returning officers must not be exposed to hostile undead; containment, a negotiated withdrawal, or a cleared alternate route can satisfy the commission."
               ]
             },
             {
