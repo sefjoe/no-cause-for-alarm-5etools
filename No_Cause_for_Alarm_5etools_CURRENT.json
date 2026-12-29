@@ -6,18 +6,18 @@
         "json": "NCFA",
         "abbreviation": "NCFA",
         "full": "No Cause for Alarm: The Crown, The Magic, and The People",
-        "version": "5.68",
+        "version": "5.69",
         "authors": [
           "Offscreen Worlds"
         ],
-        "dateLastModified": 1798492651,
-        "_dateLastModifiedHash": "publication-v5.68-1798492651"
+        "dateLastModified": 1798573992,
+        "_dateLastModifiedHash": "publication-v5.69-1798573992"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1798492651,
-    "_dateLastModifiedHash": "publication-v5.68-1798492651"
+    "dateLastModified": 1798573992,
+    "_dateLastModifiedHash": "publication-v5.69-1798573992"
   },
   "adventure": [
     {
@@ -35,12 +35,11 @@
         {
           "name": "Introduction: No Cause for Alarm",
           "headers": [
-            "A city being rebuilt",
-            "Jord: the principal antagonist",
-            "The Crown and the Council",
-            "The ancient power",
-            "Campaign progression",
-            "Chapters"
+            "A city worth saving",
+            "Adventure background",
+            "The Crown, the magic, and the people",
+            "The opening adventure",
+            "Campaign chapters"
           ]
         },
         {
@@ -76,13 +75,13 @@
           "name": "I.C Rescue in the storm",
           "headers": [
             "S1. Failing shelter",
-            "Procedure",
+            "Shelter rescue",
             "S2. Overturned wagon",
-            "Procedure",
-            "Developments",
+            "Wagon rescue",
+            "Jord’s property",
             "S3. Flooded drainage",
             "Terrain and procedure",
-            "Developments",
+            "The Watch arrives",
             "Where the paths lead"
           ]
         },
@@ -129,7 +128,7 @@
             "Leaving Ledger House",
             "Market Road",
             "Where the paths lead",
-            "Market Road — along the occupied streets"
+            "Merchants and passersby"
           ]
         },
         {
@@ -161,6 +160,7 @@
             "Objectives",
             "Preparation",
             "Key contacts",
+            "Expedition routes",
             "Where the paths lead"
           ]
         },
@@ -879,50 +879,44 @@
               "maxWidth": 620
             },
             {
-              "type": "insetReadaloud",
+              "type": "entries",
+              "name": "A city worth saving",
               "entries": [
-                "Bellweather rises from the broken stones of an older city. On its northern streets, masons lay fresh mortar and merchant carts rattle across newly repaired cobbles. Beyond the Watch barricades, long-abandoned homes and workshops wait to be reclaimed. For travelers arriving on the Southern Road, there is honest work and a place to begin again."
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A city is rising on the Sword Coast. In Bellweather, the ring of a mason’s hammer mingles with the calls of traders hauling their wares over freshly laid cobbles. Beyond the Watch barricades stand the roofless homes, shuttered workshops and forgotten streets of an older city. To people who have lost everything, those streets offer the promise of a new beginning. To anyone willing to venture beyond the barricades, they offer honest work and a chance to make a name."
+                  ]
+                }
               ]
             },
             {
               "type": "entries",
-              "name": "A city being rebuilt",
+              "name": "Adventure background",
               "entries": [
-                "Bellweather stands on the Sword Coast beside the ruins of its former city. At the beginning of the campaign, the Council governs the reclaimed district and hires adventurers to reopen unsafe streets. Ledger House is their refuge; the ruined districts offer work, discoveries and dangers."
+                "No Cause for Alarm follows adventurers who come to a city being rebuilt and discover that saving its people is not the same thing as securing its streets. Bellweather’s Council employs reclamation workers and adventurers to recover the old districts. The innkeeper Brakkus Ledgerhelm provides shelter at Ledger House, where travelers and townspeople soon become more than strangers passing through.",
+                "On the Southern Road, a storm overturns a merchant’s wagon, strands two workers in floodwater and threatens a mother and child. The rescue brings the adventurers to Ledger House. By morning the merchant, Jord Milar, wants his missing horse and strongbox recovered, while the Council wants to find its missing survey crew. Neither assignment requires accepting the other. The Slums also remain open to adventurers who prefer to explore on their own."
               ]
             },
             {
               "type": "entries",
-              "name": "Jord: the principal antagonist",
+              "name": "The Crown, the magic, and the people",
               "entries": [
-                "Jord is the campaign’s principal antagonist. He is a merchant the characters meet in Chapter 1, and his affection for them is genuine. He brokers the eventual sale of Bellweather to the Crown and profits by brokering goods produced by indentured servants. His commercial interests take precedence over the welfare of the people whose labor enriches him.",
-                "Portray him as cheerful, helpful and shrewd. The loss of his horse and strongbox is real. He did not arrange the rescue of Elowen. He maintains relationships that may serve him even when his interests conflict with the party’s."
+                "The reclaimed streets are becoming valuable. As the adventurers free Blackstone Temple and prepare to clear Kellan’s Well, the Council agrees to sell Bellweather to the Crown. While they are at the Well, the sale takes effect. When they return, royal banners hang over the old city crest, and the people now answer to a different government. Bishop Brann refuses his payout and remains in Bellweather.",
+                "Jord helped broker the sale. He genuinely likes the adventurers, remembers their favors and honors his promises, but his business profits from goods made by people held in indentured labor. In the Cardon Weavehouse the adventurers see the human cost of the Crown’s invented debts. Jord’s friendship does not erase his complicity, and his commercial interests make him the campaign’s principal antagonist. The Crown acts in its own interests, independently of him.",
+                "Ancient magic is another prize. The Radiant Well holds power connected to Bellweather’s past, and the Crown searches for evidence of unusual magic without knowing the Well is its source. As the adventurers investigate the older city and grapple with the new regime, they must decide whose interests they serve. Their relationships with Bellweather’s people give those decisions weight."
               ]
             },
             {
               "type": "entries",
-              "name": "The Crown and the Council",
+              "name": "The opening adventure",
               "entries": [
-                "The Crown is an independent antagonist, not Jord’s puppet. It purchases the city, imposes a fabricated debt system and profits from coerced labor. The Council accepts the sale and leaves Bellweather. Bishop Brann refuses his payout and remains, ultimately working with Brakkus to resist the new administration."
+                "The storm, a night at Ledger House, the following morning’s jobs and the Slums expedition form the first session for four 3rd-level characters. They can return with recovered property, evidence of the missing workers, or both. An incomplete assignment remains open. {@adventure Begin on the Southern Road|NCFA-RuinsOfBellweather|1}."
               ]
             },
             {
               "type": "entries",
-              "name": "The ancient power",
-              "entries": [
-                "The Radiant Well contains ancient power. The Crown seeks evidence of unusual magic but does not know the Well is its source or that it holds power."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Campaign progression",
-              "entries": [
-                "The early adventures establish relationships through reclamation work in the Slums, Blackstone Temple and Kellan’s Well. The sale changes the city the characters return to. Subsequent adventures expose exploitation and the competing search for ancient magic. Savin’s Keep contains potential evidence of the older city’s fate."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Chapters",
+              "name": "Campaign chapters",
               "entries": [
                 "{@adventure 1. The Storm|NCFA-RuinsOfBellweather|1}",
                 "{@adventure 2. Bellweather|NCFA-RuinsOfBellweather|8}",
@@ -955,23 +949,23 @@
               "type": "entries",
               "name": "Chapter overview",
               "entries": [
-                "Four 3rd-level characters • Roadside rescue: 30–45 minutes; Ledger House roleplay extends the session. No milestone advancement.",
-                "A storm overtakes travelers on the Southern Road. As the party helps stranded people, they meet a merchant whose property is missing and earn a welcome at Ledger House. The following morning brings their first opportunities in the city."
+                "Four 3rd-level characters. The opening session takes about three hours: 40 minutes for the rescue, 15 at Ledger House, 20 choosing and following a lead in town, 85 in the Slums and 20 for the return. The first three chapter headings separate the roadside, town and expedition scenes; they form one session. Characters remain 3rd level.",
+                "A storm overtakes travelers on the Southern Road. Among its victims is Jord Milar, who discovers his property is missing. The Watch directs travelers to Ledger House. By morning, Jord’s property and the Council’s missing survey crew offer independent reasons to explore the ruins."
               ]
             },
             {
               "type": "entries",
               "name": "Objectives",
               "entries": [
-                "Rescue endangered travelers, reach Bellweather, meet Brakkus and choose an undertaking for the following morning."
+                "Rescue endangered travelers and reach Bellweather. At Ledger House establish the first contacts with the townspeople. The next morning the party can take either commission, both, or enter the Slums independently."
               ]
             },
             {
               "type": "entries",
               "name": "Preparation",
               "entries": [
-                "Maps 1 and 2: Southern Road and Ledger House. Handout A: Storm Notice (appendix). Handout B is discovered at Council Hall in Chapter 2.",
-                "Rescue tasks, civilian conditions and the Watch’s arrival are detailed in the roadside scene."
+                "Maps 1–3: Southern Road, Ledger House and Slums. City map: {@adventure Bellweather in the morning|NCFA-RuinsOfBellweather|9}. Handouts: {@adventure Storm Notice|NCFA-RuinsOfBellweather|104} and {@adventure Missing Survey Crew|NCFA-RuinsOfBellweather|105}.",
+                "Miniatures for the rescue: Hesta, Wren, Jord, horse, Sera and Dalen; Watch officer and three guards later. The inn and town use roleplay NPCs; Slums encounter pieces and deployment are in {@adventure The Slums|NCFA-RuinsOfBellweather|12}."
               ]
             },
             {
@@ -979,7 +973,10 @@
               "name": "Where the paths lead",
               "entries": [
                 "{@adventure Roadside rescue setup|NCFA-RuinsOfBellweather|2}",
-                "{@adventure The Southern Road|NCFA-RuinsOfBellweather|3}"
+                "{@adventure The Southern Road|NCFA-RuinsOfBellweather|3}",
+                "{@adventure Ledger House|NCFA-RuinsOfBellweather|5}",
+                "{@adventure Morning jobs|NCFA-RuinsOfBellweather|8}",
+                "{@adventure Slums expedition|NCFA-RuinsOfBellweather|12}"
               ]
             }
           ]
@@ -1016,7 +1013,7 @@
               "type": "entries",
               "name": "Rescue procedure",
               "entries": [
-                "Roll initiative or use fixed clockwise seating order. Civilian turns follow the characters. Each round is approximately 6 seconds. A rescue task takes an Action unless stated otherwise.",
+                "Roll initiative or use fixed clockwise seating order. Civilian turns follow the characters. Each round is approximately 6 seconds. A rescue task takes an Action unless stated otherwise. S1, S2 and S3 are independent emergencies; the party can split up or work together.",
                 "A task succeeds without a check when its method clearly achieves the result. Failed checks leave tasks unfinished; apply listed consequences. Characters can retry. A character holding a load must remain in reach until relieved or it is secured."
               ]
             },
@@ -1105,7 +1102,7 @@
             },
             {
               "type": "entries",
-              "name": "Procedure",
+              "name": "Shelter rescue",
               "entries": [
                 "Evacuate: from the opening, spend an Action to guide both onto the road. Hesta carries Wren. If the exit is blocked, clear debris first.",
                 "Brace: a timber and DC 12 Strength (Athletics) or Intelligence check with Carpenter’s or Mason’s Tools holds the roof while others leave. Failure leaves it unsupported.",
@@ -1121,16 +1118,16 @@
             },
             {
               "type": "entries",
-              "name": "Procedure",
+              "name": "Wagon rescue",
               "entries": [
                 "DC 12 Wisdom (Animal Handling) calms the horse. Cutting the traces frees it; DC 12 Dexterity (Sleight of Hand) avoids a kick while cutting if panicked. At round 2 a still-panicked, harnessed horse kicks the nearest creature within 5 feet of its rear, if any: DC 12 Dexterity save or 1d6 Bludgeoning damage and Prone. Once freed, it bolts west unless secured."
               ]
             },
             {
               "type": "entries",
-              "name": "Developments",
+              "name": "Jord’s property",
               "entries": [
-                "Jord stays beside the wreck until guided to safe ground north of the flood. A lever and two timbers lie beside the wagon. The wagon remains wrecked. Jord discovers his locked strongbox is missing after the emergency."
+                "Jord stays beside the wreck until guided to safe ground north of the flood. A lever and two timbers lie beside the wagon. Once the emergency is over, he checks his broken wagon and discovers his locked strongbox is missing. If his horse escaped, he looks for it without success. He asks anyone still beside him to keep an eye out for his property; the rain and injured travelers make searching tonight impractical."
               ]
             },
             {
@@ -1150,7 +1147,7 @@
             },
             {
               "type": "entries",
-              "name": "Developments",
+              "name": "The Watch arrives",
               "entries": [
                 "At round 6 unsecured workers drift to the southern debris, become Hurt and remain reachable by rope or pole. A Watch officer and three guards arrive with blankets, ropes and a handcart. They finish any remaining rescues, treat and transport the injured."
               ]
@@ -1194,7 +1191,7 @@
                     "Fresh timber braces stand against old stone. A crew clears a drain beside a cart of salvaged bricks. A merchant sweeps water from a doorway. Beyond the repaired roofs, abandoned buildings rise against the sky."
                   ]
                 },
-                "A guard directs travelers along the occupied street to Ledger House, the broad inn with a covered porch."
+                "The Watch directs the surviving travelers along the occupied street to Ledger House, the broad inn with a covered porch. Officers take injured people there or to available shelter. Any adventurer who leaves the rescue early can follow the lantern-lit road to the gate; the same inn is open to them."
               ]
             },
             {
@@ -1302,15 +1299,15 @@
               "type": "entries",
               "name": "People at the tables",
               "entries": [
-                "Jord thanks anyone who helped him. His cloth delivery is delayed; his horse and strongbox are missing unless recovered. Hesta and Wren thank their rescuers; relatives collect them in the morning."
+                "Jord thanks anyone who helped him. His cloth delivery is delayed; the strongbox is missing and his horse is missing unless secured. He describes the iron-bound wooden box with brass lock and his brown draft horse. If asked, he intends to return to the wreck in daylight to look for tracks. Hesta and Wren thank their rescuers; relatives collect them in the morning."
               ]
             },
             {
               "type": "entries",
               "name": "Conversations",
               "entries": [
-                "Sera and Dalen thank those who helped at the drainage. A reclamation mason, lime dust on their sleeves, complains about a blocked drain. The mason explains that surveyors mark hazards before crews enter the ruins and directs anyone seeking paid work to Council Hall.",
-                "A carter waiting for the roads to dry suggests asking merchants near the gate if the characters describe Jord’s missing property."
+                "Sera and Dalen thank those who helped at the drainage. A reclamation mason, lime dust on their sleeves, complains about a blocked drain and explains that surveyors mark hazards before crews enter the ruins. If asked about work, the mason directs the characters to Council Hall, where contracts are posted.",
+                "A carter waiting for the roads to dry suggests asking merchants near the gate if the characters describe Jord’s missing property. A character who wants to follow the trail tonight can examine the wreck or head toward the occupied edge; see {@adventure The occupied edge|NCFA-RuinsOfBellweather|11}."
               ]
             },
             {
@@ -1352,17 +1349,17 @@
                     "The rain has stopped. Outside, a cart rattles over the wet paving stones and workers scrape mud from the drains. Someone has pinned a fresh Council notice near the inn’s door. The smell of bread drifts from the kitchen."
                   ]
                 },
-                "The notice is {@adventure the Storm Notice|NCFA-RuinsOfBellweather|104}. Brakkus reads it and says, “Good to know.”"
+                "The notice at the door is the {@adventure Storm Notice|NCFA-RuinsOfBellweather|104}. Brakkus mentions the Council’s missing survey crew; interested characters can read the {@adventure Missing Survey Crew notice|NCFA-RuinsOfBellweather|105} at Council Hall or on the copy posted outside Ledger House later that day."
               ]
             },
             {
               "type": "entries",
               "name": "Jord’s request",
               "entries": [
-                "Jord joins the characters at breakfast. Brakkus introduces him if necessary. If they have left the inn, find Jord at the wreck.",
-                "“I had a horse and a strongbox before the storm. Now I have a wrecked wagon and a very expensive stretch of mud. You look like people who can improve that arrangement.”",
-                "Adapt his greeting if the horse was secured. Someone stole his strongbox while the wagon lay wrecked; he did not see the theft. His brown draft horse bolted when freed unless secured. Tracks lead from the wreck into the Slums; merchants can identify the route if rain washed them away.",
-                "Jord promises a 20 percent discount on future purchases if both the horse and iron-bound wooden strongbox with brass lock are recovered.",
+                "Jord joins the characters at breakfast. Brakkus introduces him if necessary. If they have left the inn, Jord is examining his wrecked wagon.",
+                "“Someone’s walked off with my strongbox. If you can find it, I’d be grateful. The only thing in better shape than that wagon ought to be my luck.” If his horse escaped, he adds, “And if you see a brown draft horse, I’d be very glad to have him back.”",
+                "Someone stole his strongbox while the wagon lay wrecked; Jord did not see the theft. His horse bolted when freed unless secured. At the wreck, hoofprints and disturbed tracks lead toward the occupied edge and Slums. A character who examines the tracks can follow their general direction without a check; if rain washed them away, carters near the gate can point south. Jord describes the iron-bound wooden strongbox with brass lock.",
+                "Jord promises a 20 percent discount on future purchases if his horse and strongbox are returned. If the horse was already secured during the rescue, recovering the box completes the request.",
                 {
                   "type": "image",
                   "href": {
@@ -1380,8 +1377,8 @@
               "type": "entries",
               "name": "Work in Bellweather",
               "entries": [
-                "Brakkus mentions that the Council is seeking help to find a missing survey crew. He directs interested adventurers to the public offices: follow the occupied streets to Market Road and ask for Council Hall. The tower-and-laurel banner identifies the entrance.",
-                "“If you want Council work, try the Hall. There’s a register for crews and contracts. If you’d rather find Jord’s things, ask at the shops near the Slums.”"
+                "Brakkus mentions the Council’s search for its missing survey crew. Council Hall lies along Market Road; the tower-and-laurel banner marks its entrance. The characters may seek the contract, investigate Jord’s property, take both jobs, or enter the ruins independently.",
+                "“If you want paid work, try Council Hall. If you’re after Jord’s things, the shops near the barricades may have heard something.”"
               ]
             },
             {
@@ -1431,8 +1428,7 @@
               "type": "entries",
               "name": "Market Road",
               "entries": [
-                "Ledger House stands near the Graywater. Market Road crosses the occupied streets to the public offices; southward streets lead to the Watch barricades and the Tiny Mage. Ordinary provisions are available from merchants along the repaired street. Workers know the guarded crossing; Council Hall is marked by the tower-and-laurel banner.",
-                "{@adventure Shop inventories|NCFA-RuinsOfBellweather|102}"
+                "Market Road crosses the occupied streets to the public offices; the southward streets lead to the Watch barricades and Tiera’s Tiny Mage. The tower-and-laurel banner marks Council Hall. Ordinary provisions, repairs and appraisals are available along the occupied street. {@adventure Merchant inventories|NCFA-RuinsOfBellweather|102}."
               ]
             },
             {
@@ -1445,7 +1441,7 @@
             },
             {
               "type": "entries",
-              "name": "Market Road — along the occupied streets",
+              "name": "Merchants and passersby",
               "entries": [
                 {
                   "type": "insetReadaloud",
@@ -1453,7 +1449,8 @@
                     "A bread seller opens her counter beneath a patched awning. Carts of stone and timber leave the north side of the road while a farrier works beside a smithy. A little shop has kept the sign of its former sewing business. People step aside for a pair of Watch officers."
                   ]
                 },
-                "The Spare Button deals in arcane goods and appraisals; Edda Pell, a practical half-orc, keeps a tray of ordinary buttons by the till. At the Two Hammers, Joren Viton sells equipment and Maten handles smithing and repairs. Tiera’s makeshift general store stands toward the damaged district. Carters near the gate can identify where Jord’s wagon overturned and point south toward the Slums. None knows what happened to the surveyors. The Council Hall tower-and-laurel banner is visible from the road.",
+                "At the Spare Button, Edda Pell keeps a tray of ordinary buttons by the till among her arcane goods. Joren Viton sells equipment at the Two Hammers; Maten handles smithing and repairs. Tiera’s makeshift general store stands toward the damaged district. Carters near the gate can identify where Jord’s wagon overturned and point south toward the Slums. None knows what happened to the surveyors.",
+                "Characters who ask about the missing workers are directed to Council Hall; those who ask about Jord’s stolen box are directed toward Tiera or the guards. If they already know the way, they can go directly to the barricades.",
                 "{@adventure Merchant inventories|NCFA-RuinsOfBellweather|102}",
                 "{@adventure Council Hall commission|NCFA-RuinsOfBellweather|10}",
                 "{@adventure The occupied edge and property trail|NCFA-RuinsOfBellweather|11}"
@@ -1557,14 +1554,15 @@
               "name": "The Tiny Mage",
               "entries": [
                 "The general store stands near the Slums boundary, outside Map 3. Tiera Dame is a 48-year-old halfling with curly auburn hair, dark-brown eyes, a green vest and a practical apron. Keys and pouches hang from her belt. Friendly, quick-speaking and observant, she sorts supplies while chatting.",
-                "If asked about Jord’s property, she confirms that thefts and scavenging are common and points toward the ruined storefront (S2). She has not seen the strongbox or the surveyors’ fate."
+                "If asked about Jord’s property, she confirms that thefts and scavenging are common and points toward the ruined storefront (S2). She has not seen the strongbox or the surveyors’ fate.",
+                "Tiera sells ordinary supplies. {@adventure Shop inventory|NCFA-RuinsOfBellweather|102}."
               ]
             },
             {
               "type": "entries",
               "name": "Approaching the crossing",
               "entries": [
-                "Characters seeking the surveyors can proceed straight to S1. Characters following Jord’s trail may ask Tiera or the guards for directions. If they have accepted both leads, the same route serves both."
+                "The last Watch barricade is visible along the southbound street, with two guards between it and the abandoned buildings. The survey party’s last destination and Jord’s property trail both lead past the crossing. Tiera’s directions point to the ruined storefront, S2. Adventurers can cross even if they have not visited the shop or Council Hall."
               ]
             },
             {
@@ -1604,15 +1602,15 @@
               "type": "entries",
               "name": "Chapter overview",
               "entries": [
-                "Four 3rd-level characters • Approximately 3–4 hours, including city scenes • No milestone advancement.",
-                "The morning after the storm, the characters can seek official work, recover Jord’s property, or explore the old district. The first expedition introduces the practical dangers of reclamation and the people living among the ruins."
+                "Four 3rd-level characters. Allow about 85 minutes for the Slums within the first session, plus 20 minutes for the return. Clearing every site is not a condition of either job. The predators are separate encounters; each hunts within its own area.",
+                "Adventurers follow Jord’s property trail or the surveyors into the old district. Open lanes connect the various sites, including a route around the storefront and dye works. The warehouse holds the strongbox, the workshop holds Kaleb, and the sheltered yard holds Jord’s horse if it escaped."
               ]
             },
             {
               "type": "entries",
               "name": "Objectives",
               "entries": [
-                "Investigate the missing surveyors, identify route hazards and recover Jord’s horse and strongbox. The objectives are independent."
+                "Jord’s job: recover the strongbox and horse, if not already secured. Council job: identify hazards and account for the missing surveyors. Kaleb and his notebook provide the first report, but two workers remain missing. The jobs are independent."
               ]
             },
             {
@@ -1631,6 +1629,15 @@
               ]
             },
             "The old district opens just south of the last Watch barricade. Survey ribbon and disturbed bootprints link the dye works to the collapsed workshop; the scavengers, spiders and grick are separate local problems.",
+            {
+              "type": "entries",
+              "name": "Expedition routes",
+              "entries": [
+                "Property: ask Mara at {@adventure S2|NCFA-RuinsOfBellweather|14} or follow the street to the {@adventure warehouse (S3)|NCFA-RuinsOfBellweather|15}. The {@adventure east lane and sheltered yard (S6–S8)|NCFA-RuinsOfBellweather|18} offer access to the horse and a resident who can direct the adventurers. The strongbox can be recovered without killing the spiders if the characters find an unobstructed route.",
+                "Surveyors: follow the street toward the {@adventure dye works (S4)|NCFA-RuinsOfBellweather|16}. Survey ribbon and disturbed tracks lead to the {@adventure workshop (S5)|NCFA-RuinsOfBellweather|17}. Alternatively, ask the {@adventure resident at S7|NCFA-RuinsOfBellweather|18}, who saw armed strangers taking workers and can point out the workshop. The characters need not fight the grick or enter the warehouse to find Kaleb.",
+                "Return via the guarded crossing with any survivors, property and findings. {@adventure Report at Council Hall or Ledger House|NCFA-RuinsOfBellweather|19}. Unexplored buildings and hazards remain in the district."
+              ]
+            },
             {
               "type": "entries",
               "name": "Where the paths lead",
@@ -1712,7 +1719,8 @@
                     "The last repaired paving stones give way to cracked cobbles. Two timber barriers mark the end of the Watch’s patrol. Beyond them, a cart stands abandoned in the road. The upper floors of the buildings have fallen away, exposing the rooms below."
                   ]
                 },
-                "Two Guards at the crossing ask where the adventurers intend to go. They warn that the streets beyond are not regularly patrolled. They do not require a Council commission. They stay at the crossing unless immediate danger reaches it; they do not join the expedition."
+                "Two Guards at the crossing ask where the adventurers intend to go. They warn that the streets beyond are not regularly patrolled. They do not require a Council commission. They stay at the crossing unless immediate danger reaches it; they do not join the expedition.",
+                "If asked where the surveyors went, the guards point toward the old streets beyond the barricade; they know only that the crew entered the Slums. If asked about Jord’s property, they suggest asking the scavengers at the ruined storefront. Either lead can be followed without further questioning."
               ]
             },
             {
@@ -1862,7 +1870,7 @@
               "entries": [
                 "Place the Large spiders with centers at (19,5) and (24,7), occupying 2 × 2 squares each. The first PC approaching from the south starts at (19.5,11.75); other PCs deploy behind. Each is a {@creature Giant Spider|XMM}. If the party is depleted, use one spider, at (24,7).",
                 "Webbing and loose debris in the marked square patch are Difficult Terrain. The spiders’ Web attack can restrain prey.",
-                "The spiders attack creatures entering the nest or disturbing the chest. They do not chase beyond the warehouse if prey retreats. Characters can distract them, use an alternate door, or withdraw and return. An unobstructed route allows the box to be carried out."
+                "The spiders attack creatures entering the nest or disturbing the chest. They do not chase beyond the warehouse if prey retreats. From the south entrance, characters can see the chest and broken timbers. They can distract the spiders, use an alternate door, draw them away, or withdraw and return. An unobstructed route allows the box to be carried out."
               ]
             },
             {
@@ -1979,7 +1987,7 @@
               "type": "entries",
               "name": "Signs of the missing crew",
               "entries": [
-                "A length of Council survey ribbon lies among the disturbed debris near the south doorway of S4. The torn end matches ribbon used to mark survey points. Tracks of several booted people pass toward S5 and the east lane. A DC 12 Wisdom (Survival) check identifies the heavier prints and distinguishes dragging marks from ordinary foot traffic. No check is required to see the ribbon or follow the obvious disturbed route to the workshop.",
+                "A length of Council survey ribbon lies among disturbed debris near the south doorway of S4, visible from that approach without entering the grick’s hunting ground. The torn end matches ribbon used to mark survey points. Tracks of several booted people pass toward S5 and the east lane. A DC 12 Wisdom (Survival) check identifies the heavier prints and distinguishes dragging marks from ordinary foot traffic. No check is required to see the ribbon or follow the obvious disturbed route to the workshop.",
                 "The ribbon is evidence of the survey crew’s passage, not proof of death or allegiance. The strangers’ identity and destination remain unknown. If a character brings the ribbon back, a Council clerk can match it to the crew’s work supplies."
               ]
             },
@@ -2134,7 +2142,7 @@
                     "A blanket hangs beside the doorway. A small cooking pot rests on a flat stone; someone has swept the floor clear of fallen plaster."
                   ]
                 },
-                "A resident with a flour-dusted sleeve watches from the doorway, concerned that armed strangers will drive them out. If treated respectfully, they explain that they saw armed figures take two bound workers toward the east lane. They cannot identify the captors or destination. They point out the workshop and the quiet yard at S8."
+                "A resident with a flour-dusted sleeve watches from the doorway, concerned that armed strangers will drive them out. If treated respectfully, they explain that they saw armed figures take two bound workers toward the east lane. They cannot identify the captors or destination. They point out the workshop and the quiet yard at S8. Someone looking for the third surveyor can follow the resident’s directions directly to the workshop without entering the dye works."
               ]
             },
             {
@@ -2178,7 +2186,7 @@
               "type": "entries",
               "name": "Returning with the property",
               "entries": [
-                "Jord is at Ledger House or supervising repairs to his wagon. He recognizes his horse and the iron-bound box; his key fits the lock. If the characters recover both items, he honors the 20 percent discount on later purchases.",
+                "Jord is at Ledger House or supervising repairs to his wagon. He recognizes his horse and the iron-bound box; his key fits the lock. If both are accounted for (including a horse secured at the storm), he honors the 20 percent discount on later purchases.",
                 "On return of both items, Jord also thanks the group with 50 gp per adventurer and two Potions of Healing for the party. These are his voluntary reward, separate from the Council contract. If only one item is returned, he thanks the rescuers and keeps the remaining request open. He does not know the missing surveyors’ fate.",
                 "“You’ve saved me a great deal of trouble. I won’t forget this.”"
               ]
@@ -2197,7 +2205,7 @@
               "entries": [
                 "Laborers mark cleared buildings and the Watch extends patrols where safe. A repaired doorway and a reopened workshop mark cleared streets; unresolved hazards remain behind barricades. Residents may ask who will own newly habitable property.",
                 "Brakkus recognizes the Council’s satchel if shown it. He asks what the characters found and offers a place to rest; he knows only what they tell or show him.",
-                "Bishop Brann receives separate reports that armed occupants hold Blackstone Temple and its caretakers cannot leave. He asks the characters to investigate on their return or the next morning. Neither the Bishop nor the Council knows the missing surveyors are held there.",
+                "Bishop Brann receives separate reports that armed occupants hold Blackstone Temple and its caretakers cannot leave. He comes to Council Hall after the party reports, or asks Brakkus to pass word that he wants to speak with the adventurers at Ledger House. His request is independent of the property and survey jobs. Neither the Bishop nor the Council knows the missing surveyors are held there.",
                 "Bishop Brann is an older dwarf cleric with a braided gray-white beard, warm eyes and scarred hands; he wears clerical robes over practical mail. He concerns himself with relief, healing, burial rights and the city’s religious sites. The characters can find him at the temporary temple or Council Hall.",
                 "“The caretakers at Blackstone haven’t been able to leave. I need someone to go there and find out what’s happened.”"
               ]
@@ -2221,7 +2229,9 @@
               "type": "entries",
               "name": "Where the paths lead",
               "entries": [
-                "{@adventure Blackstone Temple|NCFA-RuinsOfBellweather|20}"
+                "{@adventure Blackstone Temple|NCFA-RuinsOfBellweather|20}",
+                "{@adventure Ledger House|NCFA-RuinsOfBellweather|7}",
+                "{@adventure Slums map — return for unfinished work|NCFA-RuinsOfBellweather|13}"
               ]
             }
           ]
