@@ -10,21 +10,21 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "dateLastModified": 1798573992,
-        "_dateLastModifiedHash": "publication-v5.69-1798573992"
+        "dateLastModified": 1798810923,
+        "_dateLastModifiedHash": "metadata-normalization-1798810923"
       }
     ],
     "edition": "one",
     "dateAdded": 1789528955,
-    "dateLastModified": 1798573992,
-    "_dateLastModifiedHash": "publication-v5.69-1798573992"
+    "dateLastModified": 1798810923,
+    "_dateLastModifiedHash": "metadata-normalization-1798810923"
   },
   "adventure": [
     {
       "name": "No Cause for Alarm: The Crown, The Magic, and The People",
       "id": "NCFA-RuinsOfBellweather",
       "source": "NCFA",
-      "group": "other",
+      "group": "homebrew",
       "published": "2026-09-15",
       "storyline": "No Cause for Alarm",
       "level": {
